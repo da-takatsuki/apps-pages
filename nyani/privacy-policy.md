@@ -5,7 +5,7 @@ title: Nyani Privacy Policy
 
 # Nyani Privacy Policy
 
-Last updated: 2026-11-27
+Last updated: 2026-11-29
 
 [日本語はこちら](#日本語)
 
@@ -16,17 +16,17 @@ Nyani is published by Daiki Takatsuki. Contact: the feedback form at https://for
 ## The short version
 
 - Your cat, your name and title, your game records and your settings are stored on your iPhone.
-- Nyani asks the App Store whether you own Nyani Plus and which Shop items you have bought, and asks our relay server how your invitations are going (see "Invite friends, get Plus"). On one phone and against the neighbor cats (the computer), these are the only things Nyani does online.
+- Nyani asks the App Store whether you own Nyani Plus and which Shop items you have bought, and asks our relay server how your invitations are going (see "Invite friends, get Plus"). Starting with version 1.4, you can also choose to share play counts when playing on one phone or against a neighbor cat.
 - Rooms (two phones) pass game messages through our small relay server so the two phones can reach each other. **In a room, your name is sent to the other player** after Nyani checks it against the name rules and masks inappropriate words. The relay passes it on and does not store it.
-- The relay keeps the short-lived records and the invitation records described below. We use them only to run the service and stop abuse.
+- The relay keeps short-lived room records and invitation records to run the service and prevent abuse. If you opt in to sharing play counts, the relay counts how often each game is played.
 - Nyani Plus, Shop items and the treats are sold by Apple. Nyani only learns what you own.
 - There is no analytics SDK, no crash-reporting SDK, no advertising and no tracking.
 
 ## What stays on your iPhone
 
 - The cat you chose, the name and title you set, the collar charm your cat wears, and the accessories you chose for your cat.
-- Your settings: music, sound effects, vibration and music volume.
-- Your game records. For each finished game: when it was played, which game, who you played (the other player's name and cat, or which neighbor cat) and the result. Nyani keeps the latest 5,000 games. The Records screen and the friend shown next to your cat on Home are made from these records. They are not sent anywhere.
+- Your settings for music, sound effects, vibration, music volume and sharing play counts. If you turn sharing on, the phone also temporarily stores counts waiting to be sent.
+- Your game records. For each finished game: when it was played, which game, who you played (the other player's name and cat, or which neighbor cat) and the result. Nyani keeps the latest 5,000 games. The Records screen and the friend shown next to your cat on Home are made from these records. These detailed records stay on your phone. Opting in to play counts does not upload your game history.
 - When you last opened the app, so your cat can greet you after a while away.
 - Whether you own Nyani Plus, which Shop items you own and which treats you have given (a copy of what the App Store tells the app).
 - Small markers so the same notice is not shown twice (for example, that you have already seen the Plus offer or a thank-you for an invitation).
@@ -34,6 +34,12 @@ Nyani is published by Daiki Takatsuki. Contact: the feedback form at https://for
 - The invite key (see "Invite friends, get Plus"), kept in the iPhone Keychain.
 
 Deleting the app deletes all of this except the invite key, which iOS keeps in the Keychain.
+
+## Optional play counts
+
+Starting with Nyani 1.4, you can choose in Settings to share play counts. When a game finishes after you opt in, Nyani sends our relay the game, play mode and date it finished (Japan time). It also sends a new random value for that game so a retry counts only once. For room games, only the host’s phone sends a count, and only if the host has opted in. Play counts do not include names, device IDs, room codes or results.
+
+We use daily totals for the past 90 days to see how often each game is played in each mode. The random value expires seven days after receipt and is removed during the next daily cleanup. Cloudflare uses the connection’s IP address to deliver requests and limit their frequency. Our play-count database does not store IP addresses. Sharing is off by default. If your phone is offline, it saves pending counts until it can retry. Turning sharing off clears pending counts. Nyani does not send your past game records.
 
 ## Rooms (playing on two phones)
 
@@ -100,7 +106,7 @@ Purchases are handled by Apple. Nyani never sees your payment details. It only l
 
 ## No third parties in the app
 
-Nyani contains no analytics, advertising, crash-reporting or tracking code.
+Nyani uses its own relay for optional play counts. It contains no third-party analytics SDK and no advertising, crash-reporting or tracking code.
 
 ## If you contact us
 
@@ -114,11 +120,11 @@ Apple gives developers aggregated reports, such as downloads, and crash reports 
 
 ## Your choices
 
-You can play without rooms. Then nothing about your games leaves your iPhone; only the checks with the App Store and with our relay about your invitations go online. If you don't want your name shown in a room, change it on your profile before you join. Deleting the app removes everything stored on it except the invite key in the Keychain.
+You can play without rooms. Sharing play counts is optional for every play mode. You can turn it on or off in Settings at any time. If you don't want your name shown in a room, change it on your profile before you join. Deleting the app removes everything stored on it except the invite key in the Keychain.
 
 ## Children
 
-Nyani does not ask anyone, including children, for a real name, email address, phone number or location. The name you enter is a nickname kept on your iPhone; in a room it is shown to the other player after the name check, and the relay does not store it. Apart from the short-lived room records described above, the only ID the relay keeps is the one-way hash of the invite key described in "Invite friends, get Plus".
+Nyani does not ask anyone, including children, for a real name, email address, phone number or location. The name you enter is a nickname kept on your iPhone; in a room it is shown to the other player after the name check, and the relay does not store it. The relay uses the one-way hash of the invite key for invitations and keeps the short-lived room records described above. If play counts are turned on, the relay also temporarily keeps a random value for each reported game. This value does not identify a child or their device.
 
 ## Changes to this policy
 
@@ -132,7 +138,7 @@ The feedback form at https://forms.gle/GqJSQ4cF1YpSt5vx5 (choose Nyani as the ap
 
 ## 日本語
 
-最終更新日: 2026-11-27
+最終更新日: 2026-11-29
 
 Nyani は猫と遊ぶ 2 人用のボードゲーム集です。アカウントもサインインもなく、広告もトラッキングもありません。何が iPhone の中に残り、何が外へ出て、どのくらいの期間残るのかを、項目ごとに書きます。
 
@@ -141,17 +147,17 @@ Nyani の提供者は Daiki Takatsuki です。連絡先: フォーム https://f
 ### 要約
 
 - 選んだ猫、名前と二つ名、対局の成績、設定は、iPhone の中に置きます。
-- Nyani は、App Store に Nyani Plus とストアの品を持っているかを確かめ、私たちの中継サーバーに招待の進み具合を問い合わせます（「友だちを誘って Plus」を見てください）。1 台で遊ぶとき、近所の猫（コンピューター）と遊ぶときに通信するのは、この 2 つだけです。
+- Nyani は、App Store に Nyani Plus とストアの品を持っているかを確かめ、私たちの中継サーバーに招待の進み具合を問い合わせます（「友だちを誘って Plus」を見てください）。1.4 からは、1 台で遊ぶときも近所の猫（コンピューター）と遊ぶときも、設定で選ぶと対局数の集計に協力できます。
 - 部屋（2 台で遊ぶ）では、2 台がつながるために、私たちの小さな中継サーバーを通して対局の文を受け渡します。**部屋では、あなたの名前を相手に送ります。** 送る前に名前の決まりに通し、不適切な語は伏せ字にします。中継は受け渡すだけで、保存しません。
-- 中継には、下に書く短い期間の記録と、招待の記録が残ります。使うのは、サービスを動かすことと、悪用を止めることだけです。
+- 中継には、サービスの運用と悪用の防止に使う短い期間の部屋の記録と、招待の記録が残ります。対局数の集計への協力を選ぶと、中継でゲームごとに遊ばれた回数を数えます。
 - Nyani Plus、ストアの品、応援のおやつを販売するのは Apple です。Nyani が知るのは、何を持っているかだけです。
 - 分析・クラッシュ報告・広告・トラッキングのための SDK は入っていません。
 
 ### iPhone の中に置くもの
 
 - 選んだ猫、決めた名前と二つ名、猫が着けている首輪のチャーム、猫に着せた小物。
-- 設定（BGM、効果音、振動、BGM の音量）。
-- 対局の成績。終わった 1 局ごとに、遊んだ日時、ゲーム、相手（相手の名前と猫、または近所のどの猫か）、勝敗を残します。残すのは新しいほうから 5,000 局までです。成績の画面と、ホームで猫の隣に出る友だちは、この成績から作ります。どこにも送りません。
+- BGM、効果音、振動、BGM の音量と、対局数の集計に協力するかどうかの設定。協力を選ぶと、送信待ちの局も一時保存します。
+- 対局の成績。終わった 1 局ごとに、遊んだ日時、ゲーム、相手（相手の名前と猫、または近所のどの猫か）、勝敗を残します。残すのは新しいほうから 5,000 局までです。成績の画面と、ホームで猫の隣に出る友だちは、この成績から作ります。この詳しい成績は iPhone に残ります。集計に協力しても、成績をさかのぼって送ることはありません。
 - 最後にアプリを開いた時刻（しばらくぶりに開いたとき、猫があいさつするため）。
 - Nyani Plus を持っているか、どのストアの品を持っているか、どの応援のおやつを差し入れたか（App Store がアプリに伝えた内容の写し）。
 - 同じ知らせを 2 度出さないための小さな印（Plus の案内や、招待のお礼をもう見たか、など）。
@@ -159,6 +165,12 @@ Nyani の提供者は Daiki Takatsuki です。連絡先: フォーム https://f
 - 招待の鍵（「友だちを誘って Plus」を見てください）。iPhone のキーチェーンに置きます。
 
 アプリを削除すると、キーチェーンにある招待の鍵のほかは、すべて消えます。招待の鍵は iOS がキーチェーンに残します。
+
+### 任意の対局数集計
+
+Nyani 1.4 から、設定の「遊ばれ方の集計に協力する」をオンにすると、その後に決着した局について、ゲームの種類、遊び方、決着した日（日本時間）を私たちの中継サーバーに送ります。同じ局を再送したときに一度だけ数えるため、局ごとに作る乱数も送ります。部屋で遊ぶ場合は、協力を選んだ部屋主の端末から送ります。この集計に名前、端末 ID、部屋番号、勝敗は含めません。
+
+ゲームごとにどの遊び方で何局遊ばれたかを知るため、直近 90 日分の日別件数を集計します。乱数は受信から 7 日で期限が切れ、その後の日次処理で消します。Cloudflare は通信と送信回数の制限に IP アドレスを使います。対局数の台帳に IP アドレスは保存しません。協力は初期設定でオフです。通信できないときは端末に一時保存し、設定をオフにすると送信待ちの局を消します。過去の成績をさかのぼって送ることはありません。
 
 ### 部屋（2 台で遊ぶ）
 
@@ -225,7 +237,7 @@ Nyani には、友だちを誘うと Plus が無料になる仕組みがあり�
 
 ### アプリの中の第三者
 
-分析・広告・クラッシュ報告・トラッキングのためのコードは入っていません。
+任意の対局数集計には Nyani の中継を使います。第三者の分析 SDK や、広告・クラッシュ報告・トラッキングのためのコードは入っていません。
 
 ### お問い合わせいただいたとき
 
@@ -239,11 +251,11 @@ Apple は開発者に、ダウンロード数などの集計と、iPhone の設�
 
 ### 選べること
 
-部屋を使わずに遊べば、対局について iPhone の外へ出るものはありません。外へ出るのは、App Store への確認と、中継への招待の問い合わせだけです。部屋で名前を出したくないときは、部屋に入る前にプロフィールで名前を変えてください。アプリを削除すると、キーチェーンにある招待の鍵のほかは、iPhone に置いたものがすべて消えます。
+部屋を使わずに遊ぶこともできます。対局数の集計への協力は、どの遊び方でも任意です。いつでも設定で変更できます。部屋で名前を出したくないときは、部屋に入る前にプロフィールで名前を変えてください。アプリを削除すると、キーチェーンにある招待の鍵のほかは、iPhone に置いたものがすべて消えます。
 
 ### お子さまについて
 
-Nyani は、お子さまを含め誰にも、本名・メールアドレス・電話番号・位置情報を求めません。入力する名前はニックネームで、iPhone の中に置きます。部屋では名前の決まりに通したうえで相手に見せ、中継はそれを保存しません。上に書いた短い期間の部屋の記録のほかに中継が持つ ID は、「友だちを誘って Plus」に書いた招待の鍵のハッシュだけです。
+Nyani は、お子さまを含め誰にも、本名・メールアドレス・電話番号・位置情報を求めません。入力する名前はニックネームで、iPhone の中に置きます。部屋では名前の決まりに通したうえで相手に見せ、中継はそれを保存しません。中継には上に書いた短い期間の部屋の記録が残り、招待の記録には招待の鍵のハッシュを使います。対局数の集計への協力を選んだ場合は、局ごとの乱数も一時保存します。この乱数からお子さまや端末を識別することはできません。
 
 ### このポリシーの変更
 

@@ -80,7 +80,9 @@ Nyani is free to download. Nyani Plus, Shop items and treats are sold by Apple, 
 
 ## Privacy
 
-See the [Privacy Policy](privacy-policy.html). Nyani has no account, no ads and no tracking. Our relay server keeps short-lived records of rooms and a record of invites; the policy explains what it keeps and for how long.
+Nyani has no account, no ads and no tracking. Our relay server keeps short-lived room records and a record of invites.
+
+Starting with Nyani 1.4, you can help us understand how often each game is played. Sharing play counts is off by default. Turn it on in Settings to let our relay count completed games by game, play mode and date. You can turn it off there at any time. The [Privacy Policy](privacy-policy.html) explains what we send and how long we keep it.
 
 ---
 
@@ -159,4 +161,6 @@ Nyani のダウンロードは無料です。Nyani Plus、ストアの品、お�
 
 ### プライバシー
 
-[プライバシーポリシー](privacy-policy.html) をご覧ください。Nyani にアカウントはなく、広告もトラッキングもありません。中継サーバーには、部屋の短い期間の記録と、招待の記録が残ります。何をどのくらいの期間残すかは、ポリシーに書いています。
+Nyani にアカウントはなく、広告もトラッキングもありません。中継サーバーには、部屋の短い期間の記録と、招待の記録が残ります。
+
+どのゲームがどれだけ遊ばれているかを知るため、Nyani 1.4 から対局数の集計に協力できます。設定の「遊ばれ方の集計に協力する」は最初はオフです。オンにすると、決着した局のゲーム、遊び方、日付を中継で数えます。いつでも同じ設定で停止できます。送る項目と保存期間は[プライバシーポリシー](privacy-policy.html)をご覧ください。
