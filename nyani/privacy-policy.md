@@ -5,7 +5,7 @@ title: Nyani Privacy Policy
 
 # Nyani Privacy Policy
 
-Last updated: 2026-11-29
+Last updated: 2026-12-04
 
 [日本語はこちら](#日本語)
 
@@ -37,9 +37,9 @@ Deleting the app deletes all of this except the invite key, which iOS keeps in t
 
 ## Optional play counts
 
-Starting with Nyani 1.4, you can choose in Settings to share play counts. When a game finishes after you opt in, Nyani sends our relay the game, play mode and date it finished (Japan time). It also sends a new random value for that game so a retry counts only once. For room games, only the host’s phone sends a count, and only if the host has opted in. Play counts do not include names, device IDs, room codes or results.
+Starting with Nyani 1.4.1, after you accept the Terms of Use and Privacy Policy, Nyani asks whether you want to share play counts if you have not already made that choice. Sharing is optional, and your previous choice is kept when you update. When a game finishes after you opt in, Nyani sends our relay the game, play mode and date it finished (Japan time). It also sends a new random value for that game so a retry counts only once. For room games, only the host’s phone sends a count, and only if the host has opted in. Play counts do not include names, device IDs, room codes or results.
 
-We use daily totals for the past 90 days to see how often each game is played in each mode. The random value expires seven days after receipt and is removed during the next daily cleanup. Cloudflare uses the connection’s IP address to deliver requests and limit their frequency. Our play-count database does not store IP addresses. Sharing is off by default. If your phone is offline, it saves pending counts until it can retry. Turning sharing off clears pending counts. Nyani does not send your past game records.
+We use daily totals for the past 90 days to see how often each game is played in each mode. The random value expires seven days after receipt and is removed during the next daily cleanup. Cloudflare uses the connection’s IP address to deliver requests and limit their frequency. Our play-count database does not store IP addresses. Nyani only sends play counts after you opt in. If your phone is offline, it saves pending counts until it can retry. In 1.4.1, you can stop sharing at any time under Settings → Privacy Policy → Stop sharing play counts. In 1.4.0, use the play-count switch in Settings. Stopping sharing clears pending counts. Nyani does not send your past game records.
 
 ## Rooms (playing on two phones)
 
@@ -120,7 +120,7 @@ Apple gives developers aggregated reports, such as downloads, and crash reports 
 
 ## Your choices
 
-You can play without rooms. Sharing play counts is optional for every play mode. You can turn it on or off in Settings at any time. If you don't want your name shown in a room, change it on your profile before you join. Deleting the app removes everything stored on it except the invite key in the Keychain.
+You can play without rooms. Sharing play counts is optional for every play mode. In 1.4.1, you can stop sharing at any time under Settings → Privacy Policy → Stop sharing play counts. In 1.4.0, use the play-count switch in Settings. If you don't want your name shown in a room, change it on your profile before you join. Deleting the app removes everything stored on it except the invite key in the Keychain.
 
 ## Children
 
@@ -138,7 +138,7 @@ The feedback form at https://forms.gle/GqJSQ4cF1YpSt5vx5 (choose Nyani as the ap
 
 ## 日本語
 
-最終更新日: 2026-11-29
+最終更新日: 2026-12-04
 
 Nyani は猫と遊ぶ 2 人用のボードゲーム集です。アカウントもサインインもなく、広告もトラッキングもありません。何が iPhone の中に残り、何が外へ出て、どのくらいの期間残るのかを、項目ごとに書きます。
 
@@ -147,7 +147,7 @@ Nyani の提供者は Daiki Takatsuki です。連絡先: フォーム https://f
 ### 要約
 
 - 選んだ猫、名前と二つ名、対局の成績、設定は、iPhone の中に置きます。
-- Nyani は、App Store に Nyani Plus とストアの品を持っているかを確かめ、私たちの中継サーバーに招待の進み具合を問い合わせます（「友だちを誘って Plus」を見てください）。1.4 からは、1 台で遊ぶときも近所の猫（コンピューター）と遊ぶときも、設定で選ぶと対局数の集計に協力できます。
+- Nyani は、App Store に Nyani Plus とストアの品を持っているかを確かめ、私たちの中継サーバーに招待の進み具合を問い合わせます（「友だちを誘って Plus」を見てください）。1.4 からは、1 台で遊ぶときも近所の猫（コンピューター）と遊ぶときも、任意で対局数の集計に協力できます。
 - 部屋（2 台で遊ぶ）では、2 台がつながるために、私たちの小さな中継サーバーを通して対局の文を受け渡します。**部屋では、あなたの名前を相手に送ります。** 送る前に名前の決まりに通し、不適切な語は伏せ字にします。中継は受け渡すだけで、保存しません。
 - 中継には、サービスの運用と悪用の防止に使う短い期間の部屋の記録と、招待の記録が残ります。対局数の集計への協力を選ぶと、中継でゲームごとに遊ばれた回数を数えます。
 - Nyani Plus、ストアの品、応援のおやつを販売するのは Apple です。Nyani が知るのは、何を持っているかだけです。
@@ -168,9 +168,9 @@ Nyani の提供者は Daiki Takatsuki です。連絡先: フォーム https://f
 
 ### 任意の対局数集計
 
-Nyani 1.4 から、設定の「遊ばれ方の集計に協力する」をオンにすると、その後に決着した局について、ゲームの種類、遊び方、決着した日（日本時間）を私たちの中継サーバーに送ります。同じ局を再送したときに一度だけ数えるため、局ごとに作る乱数も送ります。部屋で遊ぶ場合は、協力を選んだ部屋主の端末から送ります。この集計に名前、端末 ID、部屋番号、勝敗は含めません。
+Nyani 1.4.1 からは、利用規約とプライバシーポリシーへの同意後、集計への協力をまだ選んでいない方に、協力するかどうかをお尋ねします。協力は任意で、以前選んだ設定は引き継がれます。「協力する」を選ぶと、その後に決着した局について、ゲームの種類、遊び方、決着した日（日本時間）を私たちの中継サーバーに送ります。同じ局を再送したときに一度だけ数えるため、局ごとに作る乱数も送ります。部屋で遊ぶ場合は、協力を選んだ部屋主の端末から送ります。この集計に名前、端末 ID、部屋番号、勝敗は含めません。
 
-ゲームごとにどの遊び方で何局遊ばれたかを知るため、直近 90 日分の日別件数を集計します。乱数は受信から 7 日で期限が切れ、その後の日次処理で消します。Cloudflare は通信と送信回数の制限に IP アドレスを使います。対局数の台帳に IP アドレスは保存しません。協力は初期設定でオフです。通信できないときは端末に一時保存し、設定をオフにすると送信待ちの局を消します。過去の成績をさかのぼって送ることはありません。
+ゲームごとにどの遊び方で何局遊ばれたかを知るため、直近 90 日分の日別件数を集計します。乱数は受信から 7 日で期限が切れ、その後の日次処理で消します。Cloudflare は通信と送信回数の制限に IP アドレスを使います。対局数の台帳に IP アドレスは保存しません。協力を選ぶまで、集計用のデータは送られません。通信できないときは端末に一時保存します。1.4.1 では「設定 → プライバシーポリシー → 集計への協力を停止」からいつでも停止できます。1.4.0 では設定の「遊ばれ方の集計に協力する」を切り替えます。協力を停止すると送信待ちの局を消します。過去の成績をさかのぼって送ることはありません。
 
 ### 部屋（2 台で遊ぶ）
 
@@ -251,7 +251,7 @@ Apple は開発者に、ダウンロード数などの集計と、iPhone の設�
 
 ### 選べること
 
-部屋を使わずに遊ぶこともできます。対局数の集計への協力は、どの遊び方でも任意です。いつでも設定で変更できます。部屋で名前を出したくないときは、部屋に入る前にプロフィールで名前を変えてください。アプリを削除すると、キーチェーンにある招待の鍵のほかは、iPhone に置いたものがすべて消えます。
+部屋を使わずに遊ぶこともできます。対局数の集計への協力は、どの遊び方でも任意です。1.4.1 では「設定 → プライバシーポリシー → 集計への協力を停止」からいつでも停止できます。1.4.0 では設定の「遊ばれ方の集計に協力する」を使います。部屋で名前を出したくないときは、部屋に入る前にプロフィールで名前を変えてください。アプリを削除すると、キーチェーンにある招待の鍵のほかは、iPhone に置いたものがすべて消えます。
 
 ### お子さまについて
 

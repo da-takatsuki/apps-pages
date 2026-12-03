@@ -82,7 +82,7 @@ Nyani is free to download. Nyani Plus, Shop items and treats are sold by Apple, 
 
 Nyani has no account, no ads and no tracking. Our relay server keeps short-lived room records and a record of invites.
 
-Starting with Nyani 1.4, you can help us understand how often each game is played. Sharing play counts is off by default. Turn it on in Settings to let our relay count completed games by game, play mode and date. You can turn it off there at any time. The [Privacy Policy](privacy-policy.html) explains what we send and how long we keep it.
+In Nyani 1.4.1, if you have not already made a choice, Nyani asks whether you want to share play counts after you accept the Terms of Use and Privacy Policy. If you opt in, our relay counts completed games by game, play mode and date. Your previous choice is kept. You can stop sharing at any time under Settings → Privacy Policy → Stop sharing play counts. In 1.4.0, use the play-count switch in Settings. The [Privacy Policy](privacy-policy.html) explains what we send and how long we keep it.
 
 ---
 
@@ -163,4 +163,4 @@ Nyani のダウンロードは無料です。Nyani Plus、ストアの品、お�
 
 Nyani にアカウントはなく、広告もトラッキングもありません。中継サーバーには、部屋の短い期間の記録と、招待の記録が残ります。
 
-どのゲームがどれだけ遊ばれているかを知るため、Nyani 1.4 から対局数の集計に協力できます。設定の「遊ばれ方の集計に協力する」は最初はオフです。オンにすると、決着した局のゲーム、遊び方、日付を中継で数えます。いつでも同じ設定で停止できます。送る項目と保存期間は[プライバシーポリシー](privacy-policy.html)をご覧ください。
+どのゲームがどれだけ遊ばれているかを知るため、Nyani 1.4.1 では利用規約とプライバシーポリシーへの同意後、集計への協力をまだ選んでいない方にお尋ねします。「協力する」を選ぶと、決着した局のゲーム、遊び方、日付を中継で数えます。以前選んだ設定は引き継がれます。「設定 → プライバシーポリシー → 集計への協力を停止」からいつでも停止できます。1.4.0 では設定の「遊ばれ方の集計に協力する」を使います。送る項目と保存期間は[プライバシーポリシー](privacy-policy.html)をご覧ください。
