@@ -7,7 +7,7 @@ title: Nyani Support
 
 [日本語はこちら](#日本語)
 
-Nyani is a set of 24 two-player games with cats. Nine are free: Cat Tower, Fading Tic-Tac-Toe, Cat Memory, Reversi, Gomoku, Yacht, Mancala, Old Maid and Air Hockey. Fifteen come with Nyani Plus: Cat in a Box, Fish Auction, Four in a Row, Cat Pile-Up, Yarn Curling, Wait & Pounce, Snack or Stack, Hanafuda, Crazy Eights, Chess, Shogi, Checkers, Neko Path, Cat Garden Golf and Billiards.
+Nyani is a set of 28 two-player games with cats. Eleven are free: Cat Tower, Fading Tic-Tac-Toe, Cat Memory, Reversi, Gomoku, Yacht, Mancala, Old Maid, Hare and Hounds, Air Hockey and Speed. Seventeen come with Nyani Plus: Cat in a Box, Fish Auction, Four in a Row, Cat Pile-Up, Yarn Curling, Wait & Pounce, Snack or Stack, Hanafuda, Crazy Eights, Chess, Shogi, Checkers, Neko Path, Baseball, Cat Garden Golf, Billiards and Hit & Blow.
 
 ## Contact
 
@@ -23,7 +23,7 @@ Pick a game, tap Play, then "On this phone". Sit face to face, or pass the phone
 
 ### How do we play on two phones?
 
-On one phone, pick a game and choose "In a room". The other player taps "Join" in the bottom menu (in older versions, "Join a room" on the home screen) and types the 6-digit number or scans the QR code. Both phones need an internet connection and the same version of Nyani.
+On one phone, pick a game and choose "In a room". The other player taps "Rooms" in the bottom menu (in older versions, "Join a room" on the home screen) and types the 6-digit number or scans the QR code. Both phones need an internet connection and the same version of Nyani.
 
 ### What does the other player see in a room?
 
@@ -39,11 +39,15 @@ Yes. Choose "With a neighbor cat" and play against Kitten (easy), Stray (normal)
 
 ### Where is my record?
 
-On your iPhone. Open Profile to see your last 10 games, your win rate and the full record by opponent and by game. Nyani keeps the latest 5,000 games. Deleting the app deletes the record.
+On your iPhone. Open "Record" in the bottom menu to see your last 10 games, your win rate and the full record by opponent and by game. Nyani keeps the latest 5,000 games. Deleting the app deletes the record.
+
+### How do I delete my record?
+
+After you finish at least one game, open "Record" in the bottom menu. Tap "..." at the top right and choose "Reset play history". Pick one opponent, or "All game records", then check the number of games and confirm. Deleted records can't be recovered.
 
 ### What is Nyani Plus?
 
-Plus unlocks the 15 Plus games and every game added later. There are three ways to get it:
+Plus unlocks the 17 Plus games and every game added later. There are three ways to get it:
 
 - Yearly or Monthly: subscriptions that renew automatically. Each comes with a 3-day free trial if you are eligible for it.
 - Forever: a one-time purchase.
@@ -56,7 +60,7 @@ Open the Settings app on your iPhone, tap your name, then Subscriptions, and cho
 
 ### I bought something on another iPhone
 
-In Nyani, tap Restore purchase in the Shop or Restore Purchases in Settings, using the Apple Account you bought with. This brings back Plus and Shop items. Treats are not restored this way.
+In Nyani, tap Restore purchase at the bottom of the Shop or on the Plus screen, using the Apple Account you bought with. The Shop is in the bottom menu. To open the Plus screen, tap Play on a Plus game, then "See Plus". This brings back Plus and Shop items. Treats are not restored this way.
 
 ### What is the Shop?
 
@@ -64,7 +68,7 @@ The Shop sells one-time cosmetic items: a coat, hats, face accessories, charms a
 
 ### What are treats?
 
-Treats support Nyani, which is made by one person. You can bring Kibble, a Creamy treat or Fish as many times as you like. Each kind adds a collar charm and an eating stamp the first time. Treats don't unlock games. Restore Purchases does not bring treats back. On iOS 18 or later, Nyani reads your past treats again when it starts. On iOS 15 to 17, the charms and stamps are lost if you delete the app.
+Treats support Nyani, which is made by one person. You can bring Kibble, a Creamy treat or Fish as many times as you like. Each kind adds a collar charm and an eating stamp the first time. Treats don't unlock games. Restore purchase does not bring treats back. On iOS 18 or later, Nyani reads your past treats again when it starts. On iOS 15 to 17, the charms and stamps are lost if you delete the app.
 
 ### How does "Invite friends" work?
 
@@ -82,13 +86,13 @@ Nyani is free to download. Nyani Plus, Shop items and treats are sold by Apple, 
 
 Nyani has no account, no ads and no tracking. Our relay server keeps short-lived room records and a record of invites.
 
-In Nyani 1.4.1, if you have not already made a choice, Nyani asks whether you want to share play counts after you accept the Terms of Use and Privacy Policy. If you opt in, our relay counts completed games by game, play mode and date. Your previous choice is kept. You can stop sharing at any time under Settings → Privacy Policy → Stop sharing play counts. In 1.4.0, use the play-count switch in Settings. The [Privacy Policy](privacy-policy.html) explains what we send and how long we keep it.
+In Nyani 1.4.1 and later, if you have not already made a choice, Nyani asks whether you want to share play counts after you accept the Terms of Use and Privacy Policy. If you opt in, our relay counts completed games by game, play mode and date. Your previous choice is kept. You can stop sharing at any time under Settings → Privacy Policy → Stop sharing play counts. In 1.4.0, use the play-count switch in Settings. The [Privacy Policy](privacy-policy.html) explains what we send and how long we keep it.
 
 ---
 
 ## 日本語
 
-Nyani は猫と遊ぶ 2 人用のゲーム集で、24 種あります。ねこタワー・まるばつ・神経衰弱・リバーシ・五目並べ・ヨット・マンカラ・ババ抜き・エアホッケーの 9 種は無料で、はこねこ・さかなのせり・四目並べ・かぶせまるばつ・カーリング・瞬間の見切り・よくばりおやつ・花札・クレイジー8・チェス・将棋・チェッカー・ねこみち・猫庭ミニゴルフ・ビリヤードの 15 種は Nyani Plus で遊べます。
+Nyani は猫と遊ぶ 2 人用のゲーム集で、28 種あります。ねこタワー・まるばつ・神経衰弱・リバーシ・五目並べ・ヨット・マンカラ・ババ抜き・猟犬とウサギ・エアホッケー・スピードの 11 種は無料で、はこねこ・さかなのせり・四目並べ・かぶせまるばつ・カーリング・瞬間の見切り・よくばりおやつ・花札・クレイジー8・チェス・将棋・チェッカー・ねこみち・ベースボール・猫庭ミニゴルフ・ビリヤード・ヒット&ブローの 17 種は Nyani Plus で遊べます。
 
 ### お問い合わせ
 
@@ -120,11 +124,15 @@ Nyani は猫と遊ぶ 2 人用のゲーム集で、24 種あります。ねこ�
 
 #### 成績はどこに残りますか
 
-iPhone の中です。プロフィールで、直近 10 局と勝率、相手ごと・ゲームごとの成績を見られます。残すのは新しいほうから 5,000 局までです。アプリを削除すると成績も消えます。
+iPhone の中です。下のメニューの「成績」で、直近 10 局と勝率、相手ごと・ゲームごとの成績を見られます。残すのは新しいほうから 5,000 局までです。アプリを削除すると成績も消えます。
+
+#### 成績を消すには
+
+1 局以上終えたあと、下のメニューの「成績」を開き、右上の「…」から「成績をリセット」を選びます。相手を 1 人選ぶか「すべての成績」を選び、消す局数を確かめてから削除します。削除した記録は元に戻せません。
 
 #### Nyani Plus とは
 
-Plus の 15 種と、今後足すゲームがすべて遊べます。買い方は 3 つです。
+Plus の 17 種と、今後足すゲームがすべて遊べます。買い方は 3 つです。
 
 - 年・月: 自動で更新されるサブスクリプションです。対象の方には、それぞれ 3 日間の無料のお試しがあります
 - ずっと: 1 回きりの購入です
@@ -137,7 +145,7 @@ iPhone の設定アプリで自分の名前を押し、「サブスクリプシ�
 
 #### ほかの iPhone で買った
 
-Nyani のストアか設定で「購入を復元」を押してください。買ったときと同じ Apple アカウントを使ってください。Plus とストアの品が戻ります。おやつはこの方法では戻りません。
+Nyani のストアのいちばん下か、Plus の画面で「購入を復元」を押してください。ストアは下のメニューにあります。Plus のゲームで「遊ぶ」→「Plus を見る」と押すと、Plus の画面が開きます。買ったときと同じ Apple アカウントを使ってください。Plus とストアの品が戻ります。おやつはこの方法では戻りません。
 
 #### ストアとは
 
@@ -163,4 +171,4 @@ Nyani のダウンロードは無料です。Nyani Plus、ストアの品、お�
 
 Nyani にアカウントはなく、広告もトラッキングもありません。中継サーバーには、部屋の短い期間の記録と、招待の記録が残ります。
 
-どのゲームがどれだけ遊ばれているかを知るため、Nyani 1.4.1 では利用規約とプライバシーポリシーへの同意後、集計への協力をまだ選んでいない方にお尋ねします。「協力する」を選ぶと、決着した局のゲーム、遊び方、日付を中継で数えます。以前選んだ設定は引き継がれます。「設定 → プライバシーポリシー → 集計への協力を停止」からいつでも停止できます。1.4.0 では設定の「遊ばれ方の集計に協力する」を使います。送る項目と保存期間は[プライバシーポリシー](privacy-policy.html)をご覧ください。
+どのゲームがどれだけ遊ばれているかを知るため、Nyani 1.4.1 以降では利用規約とプライバシーポリシーへの同意後、集計への協力をまだ選んでいない方にお尋ねします。「協力する」を選ぶと、決着した局のゲーム、遊び方、日付を中継で数えます。以前選んだ設定は引き継がれます。「設定 → プライバシーポリシー → 集計への協力を停止」からいつでも停止できます。1.4.0 では設定の「遊ばれ方の集計に協力する」を使います。送る項目と保存期間は[プライバシーポリシー](privacy-policy.html)をご覧ください。
