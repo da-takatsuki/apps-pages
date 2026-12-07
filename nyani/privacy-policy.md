@@ -5,7 +5,7 @@ title: Nyani Privacy Policy
 
 # Nyani Privacy Policy
 
-Last updated: 2026-12-04
+Last updated: 2026-12-07
 
 [日本語はこちら](#日本語)
 
@@ -21,6 +21,7 @@ Nyani is published by Daiki Takatsuki. Contact: the feedback form at https://for
 - The relay keeps short-lived room records and invitation records to run the service and prevent abuse. If you opt in to sharing play counts, the relay counts how often each game is played.
 - Nyani Plus, Shop items and the treats are sold by Apple. Nyani only learns what you own.
 - There is no analytics SDK, no crash-reporting SDK, no advertising and no tracking.
+- For a game that raised Nyani's age rating, Nyani may ask Apple for your age range. It is used on your iPhone only, and it is not stored or sent anywhere (see "Age checks for games with a higher age rating").
 
 ## What stays on your iPhone
 
@@ -32,6 +33,7 @@ Nyani is published by Daiki Takatsuki. Contact: the feedback form at https://for
 - Small markers so the same notice is not shown twice (for example, that you have already seen the Plus offer or a thank-you for an invitation).
 - A copy of how your invitations are going: the number of friends counted and the offer codes given to you.
 - The invite key (see "Invite friends, get Plus"), kept in the iPhone Keychain.
+- For games that raised Nyani's age rating: whether a parent's OK is needed, whether you asked, whether a parent said yes, or whether an adult acknowledged the update. Not your age or age range.
 
 Deleting the app deletes all of this except the invite key, which iOS keeps in the Keychain.
 
@@ -122,6 +124,16 @@ Apple gives developers aggregated reports, such as downloads, and crash reports 
 
 You can play without rooms. Sharing play counts is optional for every play mode. In 1.4.1, you can stop sharing at any time under Settings → Privacy Policy → Stop sharing play counts. In 1.4.0, use the play-count switch in Settings. If you don't want your name shown in a room, change it on your profile before you join. Deleting the app removes everything stored on it except the invite key in the Keychain.
 
+## Age checks for games with a higher age rating
+
+Laws in some places, such as some U.S. states, require apps to check a user's age category, and to get a parent's consent before a minor uses a significant change to the app. Nyani asks Apple, through Apple's Declared Age Range feature, whether these rules apply to you. It asks when the app starts and when you start a game that raised Nyani's App Store age rating. If the rules apply, Nyani asks Apple for your age range when you start such a game. Apple shows its own screen, and you choose whether to share.
+
+Nyani asks with one age boundary, 18. Depending on where you live, Apple may answer with a narrower range. Nyani turns the answer into "under 18" or "18 or older" on your iPhone and uses it only to decide whether that game needs a parent's OK. Nyani does not store your age range, does not send it to our relay server or anyone else, and does not use it for anything else.
+
+If a parent's OK is needed, you can ask a parent in your Family Sharing group through Apple's PermissionKit. Apple delivers the request and the parent's answer. On newer iOS versions, a parent can also say yes on your iPhone with their Screen Time passcode. If you are an adult and the rules require it, Apple shows a screen about the update once.
+
+Nyani keeps only a small record on your iPhone of where this stands (a parent's OK is needed, you asked, a parent said yes, or an adult acknowledged the update). Deleting the app deletes it. The other games do not use these checks.
+
 ## Children
 
 Nyani does not ask anyone, including children, for a real name, email address, phone number or location. The name you enter is a nickname kept on your iPhone; in a room it is shown to the other player after the name check, and the relay does not store it. The relay uses the one-way hash of the invite key for invitations and keeps the short-lived room records described above. If play counts are turned on, the relay also temporarily keeps a random value for each reported game. This value does not identify a child or their device.
@@ -138,7 +150,7 @@ The feedback form at https://forms.gle/GqJSQ4cF1YpSt5vx5 (choose Nyani as the ap
 
 ## 日本語
 
-最終更新日: 2026-12-04
+最終更新日: 2026-12-07
 
 Nyani は猫と遊ぶ 2 人用のボードゲーム集です。アカウントもサインインもなく、広告もトラッキングもありません。何が iPhone の中に残り、何が外へ出て、どのくらいの期間残るのかを、項目ごとに書きます。
 
@@ -152,6 +164,7 @@ Nyani の提供者は Daiki Takatsuki です。連絡先: フォーム https://f
 - 中継には、サービスの運用と悪用の防止に使う短い期間の部屋の記録と、招待の記録が残ります。対局数の集計への協力を選ぶと、中継でゲームごとに遊ばれた回数を数えます。
 - Nyani Plus、ストアの品、応援のおやつを販売するのは Apple です。Nyani が知るのは、何を持っているかだけです。
 - 分析・クラッシュ報告・広告・トラッキングのための SDK は入っていません。
+- Nyani の年齢区分を上げたゲームでは、Apple に年齢の範囲を尋ねることがあります。答えは iPhone の中だけで使い、保存も送信もしません（「年齢区分を上げたゲームでの年齢の確認」を見てください）。
 
 ### iPhone の中に置くもの
 
@@ -163,6 +176,7 @@ Nyani の提供者は Daiki Takatsuki です。連絡先: フォーム https://f
 - 同じ知らせを 2 度出さないための小さな印（Plus の案内や、招待のお礼をもう見たか、など）。
 - 招待の進み具合の写し（数えた友だちの人数と、あなたに渡されたオファーコード）。
 - 招待の鍵（「友だちを誘って Plus」を見てください）。iPhone のキーチェーンに置きます。
+- Nyani の年齢区分を上げたゲームについて、おうちの人の OK が要るか、頼んだか、おうちの人が認めたか、大人が変更の知らせを確かめたか。年齢や年齢の範囲は置きません。
 
 アプリを削除すると、キーチェーンにある招待の鍵のほかは、すべて消えます。招待の鍵は iOS がキーチェーンに残します。
 
@@ -252,6 +266,16 @@ Apple は開発者に、ダウンロード数などの集計と、iPhone の設�
 ### 選べること
 
 部屋を使わずに遊ぶこともできます。対局数の集計への協力は、どの遊び方でも任意です。1.4.1 では「設定 → プライバシーポリシー → 集計への協力を停止」からいつでも停止できます。1.4.0 では設定の「遊ばれ方の集計に協力する」を使います。部屋で名前を出したくないときは、部屋に入る前にプロフィールで名前を変えてください。アプリを削除すると、キーチェーンにある招待の鍵のほかは、iPhone に置いたものがすべて消えます。
+
+### 年齢区分を上げたゲームでの年齢の確認
+
+一部の地域（米国の一部の州など）の法律は、アプリに、利用者がどの年齢層かを確かめることと、未成年がアプリの重要な変更を使う前に保護者の同意を得ることを求めています。Nyani は Apple の Declared Age Range の仕組みを使って、この決まりがあなたに当てはまるかを Apple に尋ねます。尋ねるのは、アプリを開いたときと、App Store での Nyani の年齢区分を上げたゲームを始めるときです。当てはまる場合は、そのゲームを始めるときに、年齢の範囲を Apple に尋ねます。画面は Apple のもので、共有するかどうかはあなたが選びます。
+
+Nyani が尋ねる境目は 18 歳の 1 つだけです。お住まいの地域によっては、Apple がもっと細かい範囲で答えることがあります。Nyani は答えを iPhone の中で「18 歳未満」か「18 歳以上」かに直し、そのゲームにおうちの人の OK が要るかを決めるためにだけ使います。年齢の範囲は保存せず、私たちの中継サーバーにもほかの誰にも送らず、ほかの目的にも使いません。
+
+おうちの人の OK が要るときは、Apple の PermissionKit を使って、ファミリー共有の保護者に頼めます。頼みと保護者の答えを届けるのは Apple です。新しい iOS では、保護者がスクリーンタイムのパスコードを入れて、その場で認めることもできます。あなたが大人で、決まりがそれを求めるときは、Apple が変更の知らせの画面を 1 度出します。
+
+Nyani が iPhone の中に残すのは、いまの状態を表す小さな記録（おうちの人の OK が要る、頼んだ、おうちの人が認めた、大人が変更の知らせを確かめた）だけです。アプリを削除すると消えます。ほかのゲームではこうした確認をしません。
 
 ### お子さまについて
 
