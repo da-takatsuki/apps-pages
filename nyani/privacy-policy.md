@@ -5,9 +5,9 @@ title: Nyani Privacy Policy
 
 # Nyani Privacy Policy
 
-Last updated: 2026-12-07
+Last updated: 2026-12-18
 
-[日本語はこちら](#日本語)
+[日本語はこちら](#日本語) · [Español: salas y avisos](#salas-y-avisos)
 
 Nyani is a set of two-player board games with cats. It has no account and no sign-in, it shows no ads, and it does not track you. This page explains, item by item, what stays on your iPhone, what leaves it, and how long anything is kept.
 
@@ -60,12 +60,26 @@ What passes through it while you are in a room:
 
 What the relay keeps:
 
-- For each room: the room number, its state, when it was created, and hashed (not readable) seat tokens and room key. If the host's app sent an invite key, the room also keeps its hash and the answers to "was this friend counted". Names, moves and stamps are passed on and not stored.
+- For each room: the room number, its state, when it was created, and hashed (not readable) seat tokens and room key. If the host's app sent an invite key, the room also keeps its hash and the answers to "was this friend counted". Names and stamps are relayed without being stored. The same applies to moves except for the temporary Poker table described below.
 - A room nobody connects to is deleted about 10 minutes after it was created. Otherwise it is deleted within about 30 minutes after the last person disconnects.
 - Your IP address is used for 1 minute to limit how often rooms can be created or joined, how often invitations can be checked, how often a friend can be counted, and how often a player can be removed from a room.
 - Cloudflare, which hosts the relay, processes request data such as the time, the address requested and your IP address to deliver and protect the service, under [its own privacy policy](https://www.cloudflare.com/privacypolicy/). Any request logs we can access are kept for no more than 30 days and are used only to run the service and stop abuse.
 
-We do not connect any of this to your name, Apple ID, email address or contact details, use it for advertising, or share it with anyone else.
+We do not connect any of this to your name, Apple ID, email address or contact details, use it for advertising, or share it beyond the services described here.
+
+### Poker and room alerts by version
+
+The App Store version 1.8.0 has neither Poker nor room alerts. In versions with Poker, both players must agree before our relay deals the cards in a two-player room. It temporarily holds the deck, both hands, actions and chip balances in memory to run the game and allow reconnection. Each phone gets its own cards and public information, including community cards, revealed hands and chip counts. It does not get the other player’s hidden cards or the undealt deck.
+
+The relay clears the table when a player leaves or is removed. The usual timeouts are 90 seconds for a pending offer, a disconnection or a rematch, and five minutes without progress while both players are connected in a match. We do not keep the table as a game history on the server. You can play without a room.
+
+In the standard 1.9.0 configuration, room alerts are local to your iPhone. Nyani does not register a push destination with the relay. The following applies only to internal TestFlight builds with push alerts enabled.
+
+If you choose Room arrivals, confirm that you want notifications and allow them in iOS, leaving Nyani in the background while waiting as the host of a two-player room sends the room code, host credential, sequence number, Apple push notification token and language (English or Japanese) to our Cloudflare relay over HTTPS. When the other player connects, the relay sends the token and a fixed alert, sound setting and room-entry marker to Apple’s push service. The alert contains no names, room codes or cards.
+
+The relay keeps the destination with the waiting connection for one alert within ten minutes of room creation. After an unexpected disconnect it can remain usable in memory for up to 60 seconds within that window. The relay clears it on use, successful cancellation, host reconnection or room cleanup. Expired entries are unusable and may be cleared on the next room event. We do not keep a separate notification database or retry failed deliveries.
+
+Turn off Room arrivals in Nyani under Settings → Notifications or disable Nyani notifications in iOS. Returning to the app or leaving the room requests cancellation. Delivery and cancellation can fail. Alerts already sent to Apple cannot be recalled.
 
 ## Invite friends, get Plus
 
@@ -148,9 +162,23 @@ The feedback form at https://forms.gle/GqJSQ4cF1YpSt5vx5 (choose Nyani as the ap
 
 ---
 
+## Salas y avisos
+
+La versión 1.8.0 del App Store no incluye póker ni avisos de entrada. En las versiones con póker, cuando ambos jugadores aceptan, nuestro servidor en Cloudflare reparte las cartas. Durante la partida guarda en memoria la baraja, ambas manos, las jugadas y las fichas para gestionar el juego y permitir la reconexión. Cada celular recibe sus cartas y los datos públicos, como las cartas comunitarias, las manos reveladas y las fichas. No recibe las cartas ocultas del rival ni las que faltan por repartir.
+
+La mesa se borra si alguien sale o es expulsado. El plazo habitual es de 90 segundos para aceptar una propuesta, reconectarse o iniciar la revancha, o de cinco minutos sin avanzar si ambos siguen conectados durante la partida. El servidor no guarda la mesa como historial. También puedes jugar sin usar una sala.
+
+En la configuración normal de la versión 1.9.0, los avisos de entrada son locales y no se registra un destino de notificación en el servidor. Lo siguiente solo aplica a las pruebas internas de TestFlight con notificaciones push.
+
+Si eliges Room arrivals, confirmas la recepción y das permiso en iOS, al dejar la app en segundo plano mientras esperas como anfitrión de una sala para dos, enviamos por HTTPS al servidor el código de sala, la credencial del anfitrión, un número de secuencia, el token de notificaciones de Apple y el idioma (inglés o japonés). Cuando la otra persona se conecta, el servidor envía al servicio de Apple el token, un mensaje fijo, la opción de sonido y un indicador de entrada. El aviso no incluye nombres, códigos ni cartas.
+
+El destino se conserva con la conexión para un solo aviso durante los primeros diez minutos desde que se crea la sala. Si se pierde la conexión, puede seguir disponible en memoria hasta 60 segundos dentro de ese plazo. Se borra al usarlo, confirmar la cancelación, reconectarse el anfitrión o limpiar la sala. Una vez vencido, ya no se usa y puede borrarse en el siguiente evento. No guardamos una base de datos de avisos ni reintentamos el envío.
+
+Puedes desactivar Room arrivals en Settings → Notifications o apagar las notificaciones de Nyani en iOS. Al volver a la app o salir de la sala se solicita la cancelación. El envío o la cancelación pueden fallar y no se pueden retirar avisos ya enviados a Apple.
+
 ## 日本語
 
-最終更新日: 2026-12-07
+最終更新日: 2026-12-18
 
 Nyani は猫と遊ぶ 2 人用のボードゲーム集です。アカウントもサインインもなく、広告もトラッキングもありません。何が iPhone の中に残り、何が外へ出て、どのくらいの期間残るのかを、項目ごとに書きます。
 
@@ -160,7 +188,7 @@ Nyani の提供者は Daiki Takatsuki です。連絡先: フォーム https://f
 
 - 選んだ猫、名前と二つ名、対局の成績、設定は、iPhone の中に置きます。
 - Nyani は、App Store に Nyani Plus とストアの品を持っているかを確かめ、私たちの中継サーバーに招待の進み具合を問い合わせます（「友だちを誘って Plus」を見てください）。1.4 からは、1 台で遊ぶときも近所の猫（コンピューター）と遊ぶときも、任意で対局数の集計に協力できます。
-- 部屋（2 台で遊ぶ）では、2 台がつながるために、私たちの小さな中継サーバーを通して対局の文を受け渡します。**部屋では、あなたの名前を相手に送ります。** 送る前に名前の決まりに通し、不適切な語は伏せ字にします。中継は受け渡すだけで、保存しません。
+- 部屋（2 台で遊ぶ）では、2 台がつながるために、私たちの小さな中継サーバーを通して対局の文を受け渡します。**部屋では、あなたの名前を相手に送ります。** 送る前に名前の決まりに通し、不適切な語は伏せ字にします。中継は名前を相手に届け、保存しません。
 - 中継には、サービスの運用と悪用の防止に使う短い期間の部屋の記録と、招待の記録が残ります。対局数の集計への協力を選ぶと、中継でゲームごとに遊ばれた回数を数えます。
 - Nyani Plus、ストアの品、応援のおやつを販売するのは Apple です。Nyani が知るのは、何を持っているかだけです。
 - 分析・クラッシュ報告・広告・トラッキングのための SDK は入っていません。
@@ -203,12 +231,26 @@ Nyani 1.4.1 からは、利用規約とプライバシーポリシーへの同�
 
 中継が持つもの:
 
-- 部屋ごとに、部屋の番号・状態・作った時刻と、席の札と部屋の鍵のハッシュ（元に戻せない形）。部屋主のアプリが招待の鍵を送ったときは、そのハッシュと、友だちを数えたかどうかの答えも持ちます。名前、手、スタンプは受け渡すだけで、保存しません。
+- 部屋ごとに、部屋の番号・状態・作った時刻と、席の札と部屋の鍵のハッシュ（元に戻せない形）。部屋主のアプリが招待の鍵を送ったときは、そのハッシュと、友だちを数えたかどうかの答えも持ちます。名前とスタンプは受け渡すだけで、保存しません。対局の手も、下記のポーカーの一時処理を除いて保存しません。
 - 誰もつながらなかった部屋は、作ってから約 10 分で消えます。それ以外の部屋は、最後の人が切れてから約 30 分以内に消えます。
 - IP アドレスは、部屋を作る・入る回数、招待を問い合わせる回数、友だちを数える回数、部屋から相手を退出させる回数を制限するために、1 分間だけ使います。
 - 中継を動かしている Cloudflare は、サービスを届けて守るために、時刻・宛先・IP アドレスなどのリクエストの情報を、[Cloudflare 自身のプライバシーポリシー](https://www.cloudflare.com/ja-jp/privacypolicy/) に沿って扱います。私たちが見られるリクエストの記録は 30 日以内とし、サービスを動かすことと悪用を止めることにだけ使います。
 
-これらを、あなたの名前・Apple ID・メールアドレス・連絡先と結びつけたり、広告に使ったり、ほかの人に渡したりすることはありません。
+これらを、あなたの名前・Apple ID・メールアドレス・連絡先と結びつけたり、広告に使ったり、ここで説明するサービス以外に渡したりすることはありません。
+
+#### ポーカーと入室通知の版ごとの違い
+
+App Store 版 1.8.0 にはポーカーも入室通知もありません。ポーカーを遊べる版の 2 人部屋では、両者が同意すると、中継が札を配ります。試合を進め、再接続できるように、山札、双方の手札、操作、持ち点をメモリに一時的に置きます。各端末には本人の手札と、場の札、公開された手札、持ち点などの公開情報を送ります。相手の伏せ札と未配布の札は送りません。
+
+退室や参加者の退出処理で卓を消します。提案中、切断後、再戦待ちは約 90 秒、両者が接続中の対戦では進行がないまま約 5 分で卓を閉じます。卓を対戦履歴として中継に保存しません。部屋を使わずに遊ぶこともできます。
+
+1.9.0 の通常版の設定では、入室通知は iPhone 内で行い、中継に通知先を登録しません。以下はプッシュ通知を有効にした TestFlight 内部テスト版だけの説明です。
+
+「部屋への入室」を選んで受信を確定し、iPhone で通知を許可した場合、2 人部屋を作って相手を待っている間にアプリを離れると、部屋番号、部屋主の席を確認する札、送信順、Apple の通知先を示す端末トークン、通知の言語（日本語か英語）を、Cloudflare 上の中継に暗号化して送ります。相手が接続すると、中継から Apple の通知サービスに通知先と定型文、音の指定、入室を示す印を送ります。通知に名前、部屋番号、手札は入りません。
+
+通知先は待機中の接続に紐づけ、部屋を作ってから最長 10 分間、1 回だけ使います。突然切断された場合も、この期限内で最長 60 秒、メモリ上の通知先を使えることがあります。送信開始、解除の受付、部屋主の再接続、部屋の整理時に登録を消します。期限切れの登録は使わず、次の入室や整理時に消すことがあります。通知先を別の台帳に残したり、送信に失敗した通知を再送したりしません。
+
+Nyani の「設定」→「通知」→「部屋への入室」、または iPhone の通知設定で停止できます。アプリに戻ったときや退室時にも解除を依頼します。通信状態によっては通知や解除が届かず、すでに Apple に渡った通知は取り消せません。
 
 ### 友だちを誘って Plus
 
