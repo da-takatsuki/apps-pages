@@ -59,7 +59,7 @@ The AI runs on your iPhone, and nothing is sent out for it. Summaries are writte
 Version 1.3.0 saves items on iPhone without in-app sync. In the App Store version of 1.4.0, use the same Apple Account on both devices with iOS or iPadOS 17 or later. Turn on Settings > iCloud Sync on each device and confirm. No Plus purchase is required. Existing regular pouches, links and notes are combined. Edits and deletions sync too.
 
 - Screenshot notes have a separate switch. A note can be stored in iCloud before the same screenshot is available on the other device. Images and recognized text do not sync.
-- Locked and hidden pouches are Plus features. Their contents are excluded from sync in the App Store version. An earlier regular copy can remain visible elsewhere until sync completes. Copies from a test version may remain in iCloud or on another device. Update all devices before syncing.
+- Locked and hidden pouches are Plus features. Their contents are excluded from sync in the App Store version. An earlier regular copy can remain visible elsewhere until sync completes. Copies from a test version may remain in iCloud or on another device. Even a device syncing only regular items in an older test version may have kept hidden URLs, titles and notes in its sync records. Updating, protecting a pouch or stopping and restarting sync does not guarantee removal of earlier copies. Update all devices before syncing.
 - Links can appear before their previews. Each device may fetch previews directly, even over cellular. If changes are missing, check your connection, iCloud storage and account on both devices. Check the sync status in Settings. Before confirming a change of account, check which items are still on the device.
 - Turning sync off leaves saved copies in place. Deleting the app does not remove data from iCloud. Keep a separate backup to recover items you delete or move items that do not sync.
 
@@ -292,7 +292,7 @@ AI はこの iPhone の中で動きます。そのために外へ送ることは
 1.3.0 では iPhone に保存し、アプリ内の同期機能はありません。App Store 版の 1.4.0 では、iOS・iPadOS 17 以降の両方の端末で同じ Apple Account を使います。端末ごとに「設定」の「iCloud 同期」をオンにして確認します。Plus の購入は不要です。保存済みの通常のポーチ、リンク、メモがまとまり、編集や削除も反映されます。
 
 - 「スクショのメモ」は別に選べます。相手の端末に同じスクショがなくても、メモは iCloud に保存されます。画像や読み取った文字は同期しません。
-- ポーチに鍵をかけたり隠したりするには Plus が必要です。App Store 版ではこれらのポーチの中身は同期対象外です。以前は通常の項目だった場合、他の端末では同期が済むまで元の内容が見えることがあります。テスト版で保存した内容が iCloud や他の端末に残ることがあります。同期前にすべての端末を更新してください。
+- ポーチに鍵をかけたり隠したりするには Plus が必要です。App Store 版ではこれらのポーチの中身は同期対象外です。以前は通常の項目だった場合、他の端末では同期が済むまで元の内容が見えることがあります。テスト版で保存した内容が iCloud や他の端末に残ることがあります。古いテスト版では、通常の項目だけを同期していた端末にも、隠しポーチの URL、題、メモが同期記録として残ることがあります。更新やポーチの保護、同期の停止・再開で以前のコピーがすべて消えるとは限りません。同期前にすべての端末を更新してください。
 - リンクが先に届き、あとからプレビューがそろうことがあります。各端末が携帯回線でもリンク先に接続する場合があります。届かないときは両方の端末で通信、iCloud の空き容量、アカウントと「設定」の同期状況を確認してください。別のアカウントで同期を再開する前に、端末に残っている内容も確認してください。
 - オフにしても保存済みの内容は残ります。アプリを消しても iCloud の内容は消えません。削除した項目を戻したい場合や、同期しない内容を移したい場合に備えて、別に控えを取ってください。
 

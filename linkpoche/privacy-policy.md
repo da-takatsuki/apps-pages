@@ -30,7 +30,7 @@ On iOS or iPadOS 17 or later, you can turn on iCloud Sync in Settings on each de
 - Regular links, including their full addresses and query strings, custom titles, notes, dates, placement, read and favorite status, and regular pouch names, hierarchy, order, colors and icon choices. Existing items, edits and deletions are included. The app uses record identifiers, device-generated identifiers and revision numbers to match changes.
 - If you separately enable screenshot notes, the note and a matching identifier derived from the screenshot are stored even if the other device has no matching image yet. Images, text recognized in screenshots, camera photo notes and AI summaries are excluded from this sync.
 - The App Store version excludes locked and hidden pouches and their contents from new uploads. Protecting an already synced item requests withdrawal of its previous regular copy when sync runs. A record identifier and change information remain. Another device may still show the original until it syncs. A pouch lock adds no encryption to iCloud.
-- If you previously used a test version with broader sync, existing copies may remain in iCloud or on devices. Older test versions can retain hidden records received from the same iCloud account. Update all devices before using sync.
+- If you previously used a test version with broader sync, existing copies may remain in iCloud or on devices. Older test versions can retain hidden records received from the same iCloud account. Even a device syncing only regular items in an older test version may have kept hidden URLs, titles and notes in its sync records. Updating, protecting a pouch or stopping and restarting sync does not guarantee removal of earlier copies. Update all devices before using sync.
 
 Your device checks the iCloud account and uses Apple notifications to learn about changes. A receiving device can contact the linked sites and preview services listed below, including over cellular. The share extension can request a preview before you choose a pouch. Requests already sent cannot be recalled.
 
@@ -239,7 +239,7 @@ iOS・iPadOS 17 以降では、端末ごとに「設定」の「iCloud 同期」
 - 通常のリンクのアドレス（パラメータを含む）、自分で付けた題、メモ、日時、保存先、既読、お気に入りと、通常のポーチの名前、親子関係、順番、色、印の設定。保存済みの項目や編集、削除も反映します。変更を照合するため、項目の識別子、端末で生成した識別子、変更番号も使います。
 - 「スクショのメモ」もオンにすると、メモと画像から作った照合用の識別子を保存します。相手の端末に同じ画像がなくても保存されます。画像そのもの、読み取った文字、カメラ写真のメモ、AI の概要はこの同期の対象外です。
 - App Store 版では鍵付き・隠しポーチとその中身を新たに同期先へ送りません。同期済みの通常の項目を保護すると、同期時に以前のコピーの取り下げを求めます。項目の識別子と変更の記録は残ります。他の端末では同期するまで元の内容が見えることがあります。ポーチの鍵で iCloud に暗号化が追加されることはありません。
-- 同期範囲の広いテスト版を使ったことがある場合、以前のコピーが iCloud や端末に残ることがあります。古いテスト版には同じ iCloud アカウントから受け取った隠しポーチの記録が残る場合があります。同期を使う前に各端末を更新してください。
+- 同期範囲の広いテスト版を使ったことがある場合、以前のコピーが iCloud や端末に残ることがあります。古いテスト版には同じ iCloud アカウントから受け取った隠しポーチの記録が残る場合があります。古いテスト版では、通常の項目だけを同期していた端末にも、隠しポーチの URL、題、メモが同期記録として残ることがあります。更新やポーチの保護、同期の停止・再開で以前のコピーがすべて消えるとは限りません。同期を使う前に各端末を更新してください。
 
 端末は iCloud のアカウントを確認し、変更を知るために Apple の通知を使います。受け取った端末が、携帯回線を含め、下記のリンク先やプレビュー用のサービスに接続することがあります。共有画面では保存先を決める前にプレビューを取りにいくことがあります。送信済みのリクエストは取り消せません。
 
