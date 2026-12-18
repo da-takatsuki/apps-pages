@@ -5,6 +5,8 @@ title: Linkpoche Support
 
 # Linkpoche Support
 
+**Available now: 1.3.0.** It saves items on iPhone without in-app sync. **Version 1.4.0 is in preparation.** It will be the first public version with optional iCloud Sync. The sync instructions below apply to 1.4.0.
+
 [日本語はこちら](#日本語)
 
 Linkpoche collects the links and screenshots you share from other apps in one Inbox, so you can put each one away into a pouch with a single swipe.
@@ -56,10 +58,14 @@ The AI runs on your iPhone, and nothing is sent out for it. Summaries are writte
 
 ### How do I use my links on iPhone and iPad?
 
-Version 1.3.0 saves items on iPhone without in-app sync. In the App Store version of 1.4.0, use the same Apple Account on both devices with iOS or iPadOS 17 or later. Turn on Settings > iCloud Sync on each device and confirm. No Plus purchase is required. Existing regular pouches, links and notes are combined. Edits and deletions sync too.
+Version 1.3.0 saves items on iPhone without in-app sync. In the upcoming version 1.4.0, use the same Apple Account on both devices with iOS or iPadOS 17 or later. Turn on Settings > iCloud Sync on each device and confirm. Regular sync is free. Existing regular pouches, links and notes are combined. Edits and deletions sync too.
 
 - Screenshot notes have a separate switch. A note can be stored in iCloud before the same screenshot is available on the other device. Images and recognized text do not sync.
-- Locked and hidden pouches are Plus features. Their contents are excluded from sync in the App Store version. An earlier regular copy can remain visible elsewhere until sync completes. Copies from a test version may remain in iCloud or on another device. Even a device syncing only regular items in an older test version may have kept hidden URLs, titles and notes in its sync records. Updating, protecting a pouch or stopping and restarting sync does not guarantee removal of earlier copies. Update all devices before syncing.
+- With the one-time Plus purchase, you can also sync locked and hidden pouches. Both switches start off. Update every device, set a device passcode and use the same iCloud account. On each device, turn on iCloud Sync, choose Locked pouches or Hidden pouches, then verify your identity for each type you want. If necessary, use Restore Purchases first. Restoring Plus alone grants no permission.
+- After permission, a device can sync existing links and contact linked sites for previews after relaunch, even while pouches stay closed. The name of a locked pouch can be visible. Authenticate to open it or to show hidden pouches. Hidden screenshot notes require both Hidden pouches and Screenshot notes. Screenshot notes in locked pouches do not sync.
+- To stop, switch off the corresponding type on that device. A request already sent may finish. Copies stay on your devices and in iCloud. If Plus cannot be verified, protected sync pauses. After a confirmed loss of Plus or a change of iCloud account, verify your purchase and grant permission again.
+- **Changing accounts.** Return to the original iCloud account, confirm sync and enable each protected type again. Authenticate on each device. Items that cannot be matched stay on the device. Open the locked pouch or reveal hidden pouches and check the sync status. If sync for those items is paused, keep the original device and backup. Repeated permission changes cannot establish which account they came from.
+- **For former internal testers only.** Public version 1.3.0 had no in-app iCloud sync. Updating from older test versions requires fresh permission. Hidden records found only in old sync logs are set aside. After permission, the app checks earlier versions for changes and deletions. Unverified items stay on the original device. An offline device’s unsent changes can only be checked when it reconnects. Do not reinstall an older internal build or give it permission again. It could send hidden items to regular storage. Keep the original device and a secure backup until you have checked your library. Do not continue syncing on the old version. An earlier regular copy can remain visible elsewhere until sync completes. Copies from a test version may remain in iCloud or on another device. Even a device syncing only regular items in an older test version may have kept hidden URLs, titles and notes in its sync records. Updating, protecting a pouch or stopping and restarting sync does not guarantee removal of earlier copies. Update all devices before syncing.
 - Links can appear before their previews. Each device may fetch previews directly, even over cellular. If changes are missing, check your connection, iCloud storage and account on both devices. Check the sync status in Settings. Before confirming a change of account, check which items are still on the device.
 - Turning sync off leaves saved copies in place. Deleting the app does not remove data from iCloud. Keep a separate backup to recover items you delete or move items that do not sync.
 
@@ -68,7 +74,8 @@ Version 1.3.0 saves items on iPhone without in-app sync. In the App Store versio
 Use these options in either version.
 
 - **Export:** Settings > Backup > Export saves everything as one zip file, including screenshots and locked and hidden pouches. The zip file isn't locked, so keep it somewhere you trust, for example in Files.
-- **Import:** Settings > Backup > Import adds links from a zip you exported before. Nothing is overwritten, and links you already have are skipped.
+- **Import:** Settings > Backup > Import adds links from a zip you exported before. Links you already have are skipped.
+- **Before importing an old ZIP:** Deleting an item does not change earlier backups. Importing a ZIP made before deletion on an empty device can add hidden pouches and screenshot notes as new items. If you enable hidden pouches and screenshot notes, other devices with the same permissions may receive links and notes again. This follows a manual import. Skip the ZIP if you do not want those items back.
 
 Your regular iPhone backup (iCloud Backup, or a backup on a computer with Finder or the Apple Devices app) also includes Linkpoche's data, locked and hidden pouches too. A backup on a computer can be read on that computer unless it's protected with a backup password.
 
@@ -90,7 +97,7 @@ Your files are read on your iPhone and are not uploaded. To restore a zip you ex
 ### How do I get a deleted link back?
 
 - Right after deleting, tap **Undo**. It stays on screen for 6 seconds.
-- Later, open the **Pouches** tab, go to **Recently Deleted** under Other places, open the link, and tap Restore. Recently Deleted keeps your last 50 deleted links, pictures included. When a 51st comes in, the oldest one is removed for good.
+- Later, open the **Pouches** tab, go to **Recently Deleted** under Other places, open the link, and tap Restore. Recently Deleted keeps your last 50 deleted links, pictures included. When a 51st comes in, the oldest one leaves this list. Copies may still exist on other devices or in backups.
 - **Delete all permanently** in Recently Deleted cannot be undone.
 
 Deleting a pouch does not delete its links. They move to Read later.
@@ -240,6 +247,8 @@ Linkpoche collects no data about you. Read the full [privacy policy](https://da-
 
 # Linkpoche サポート
 
+**公開中の 1.3.0** は iPhone に保存します。アプリ内の同期機能はありません。**1.4.0 は準備中です。** 一般向けには初めて、希望する方が iCloud 同期を使えるようになります。以下の同期の説明は 1.4.0 が対象です。
+
 Linkpoche は、ほかのアプリから共有したリンクやスクショを 1 つの受信箱に集め、スワイプ 1 回でポーチへ片付けられるようにするアプリです。
 
 ## はじめかた
@@ -289,10 +298,14 @@ AI はこの iPhone の中で動きます。そのために外へ送ることは
 
 ### iPhone と iPad で同じリンクを使いたい
 
-1.3.0 では iPhone に保存し、アプリ内の同期機能はありません。App Store 版の 1.4.0 では、iOS・iPadOS 17 以降の両方の端末で同じ Apple Account を使います。端末ごとに「設定」の「iCloud 同期」をオンにして確認します。Plus の購入は不要です。保存済みの通常のポーチ、リンク、メモがまとまり、編集や削除も反映されます。
+1.3.0 では iPhone に保存し、アプリ内の同期機能はありません。準備中の 1.4.0 では、iOS・iPadOS 17 以降の両方の端末で同じ Apple Account を使います。端末ごとに「設定」の「iCloud 同期」をオンにして確認します。通常の同期は無料です。保存済みの通常のポーチ、リンク、メモがまとまり、編集や削除も反映されます。
 
 - 「スクショのメモ」は別に選べます。相手の端末に同じスクショがなくても、メモは iCloud に保存されます。画像や読み取った文字は同期しません。
-- ポーチに鍵をかけたり隠したりするには Plus が必要です。App Store 版ではこれらのポーチの中身は同期対象外です。以前は通常の項目だった場合、他の端末では同期が済むまで元の内容が見えることがあります。テスト版で保存した内容が iCloud や他の端末に残ることがあります。古いテスト版では、通常の項目だけを同期していた端末にも、隠しポーチの URL、題、メモが同期記録として残ることがあります。更新やポーチの保護、同期の停止・再開で以前のコピーがすべて消えるとは限りません。同期前にすべての端末を更新してください。
+- 買い切りの Plus では鍵つき・隠しポーチも同期できます。初めはどちらもオフです。すべての端末を更新し、パスコードを設定して同じ iCloud アカウントでサインインします。各端末の「設定」で「iCloud 同期」をオンにし、「鍵つきポーチ」「隠しポーチ」のうち使うものを選んで、それぞれ本人確認をしてください。必要に応じて先に「購入を復元」を押します。復元だけで許可されることはありません。
+- 許可した端末は、再起動後もポーチを閉じたまま保存済みのリンクを同期し、リンク先に接続してプレビューを取得できます。鍵つきポーチの名前は一覧に表示されます。開くときや隠しポーチを表示するときには本人確認が必要です。隠しポーチのスクショのメモには、隠しと「スクショのメモ」の両方の許可が必要です。鍵つきポーチのスクショのメモは同期しません。
+- 止めるには、その端末で該当のスイッチをオフにします。送信済みの要求は完了することがあります。端末や iCloud のコピーは残ります。Plus を確認できない間は保護対象の同期を休止します。失効が確定した場合や iCloud アカウントが変わった場合は、購入を確認して改めて許可してください。
+- **アカウントを変えたとき。** 元の iCloud アカウントに戻り、同期を確認して、各端末で種類ごとに許可し直して本人確認してください。以前の記録と照合できない項目は端末に残ります。鍵つきポーチを開くか隠しポーチを表示して、同期の状態を確認してください。保留の案内が出たら、元の端末と控えを残してください。許可を繰り返しても、元のアカウントは判別できません。
+- **旧内部テストに参加した方へ。** 公開版 1.3.0 にはアプリ内の iCloud 同期はありません。旧試験版からの更新時は改めて許可が必要です。以前の同期記録だけに残る隠しデータは隔離されます。許可後に以前の記録と照合し、削除や変更の有無を確認できない項目は元の端末に残して同期を保留します。圏外の端末だけに残る変更は、その端末が同期するまで分かりません。旧内部版に戻したり、旧版で許可し直したりしないでください。隠しの内容が通常の保存先に送られるおそれがあります。内容を確かめるまでは元の端末と安全な控えを残し、旧版での同期を続けないでください。以前は通常の項目だった場合、他の端末では同期が済むまで元の内容が見えることがあります。テスト版で保存した内容が iCloud や他の端末に残ることがあります。古いテスト版では、通常の項目だけを同期していた端末にも、隠しポーチの URL、題、メモが同期記録として残ることがあります。更新やポーチの保護、同期の停止・再開で以前のコピーがすべて消えるとは限りません。同期前にすべての端末を更新してください。
 - リンクが先に届き、あとからプレビューがそろうことがあります。各端末が携帯回線でもリンク先に接続する場合があります。届かないときは両方の端末で通信、iCloud の空き容量、アカウントと「設定」の同期状況を確認してください。別のアカウントで同期を再開する前に、端末に残っている内容も確認してください。
 - オフにしても保存済みの内容は残ります。アプリを消しても iCloud の内容は消えません。削除した項目を戻したい場合や、同期しない内容を移したい場合に備えて、別に控えを取ってください。
 
@@ -301,7 +314,8 @@ AI はこの iPhone の中で動きます。そのために外へ送ることは
 どちらの版でも次の方法を使えます。
 
 - **書き出す:** 「設定」の「バックアップ」の「書き出す」で、スクショや鍵付き・隠しのポーチも含めて、保存したものを 1 つの zip にまとめます。zip には鍵がかからないので、「ファイル」など安心できる場所に置いてください。
-- **取り込む:** 「設定」の「バックアップ」の「取り込む」で、前に書き出した zip からリンクを足します。今あるものは消えず、保存済みのリンクは飛ばします。
+- **取り込む:** 「設定」の「バックアップ」の「取り込む」で、前に書き出した zip からリンクを足します。保存済みのリンクは飛ばします。
+- **古い ZIP を取り込む前に。** 項目を削除しても、それ以前のバックアップには残ります。削除前の ZIP を空の端末に自分で取り込むと、隠しポーチとスクショメモが新しい項目として追加されることがあります。隠しとスクショメモの同期を許可すると、同じ種類を許可した別の端末にもリンクやメモが再び届くことがあります。自動同期だけで戻った場合とは区別してください。戻したくない内容がある場合は、その ZIP を取り込まないでください。
 
 iPhone のふだんのバックアップ（iCloud バックアップ、または Finder や Apple デバイスアプリでのパソコンへのバックアップ）にも、鍵付き・隠しのポーチを含めて Linkpoche のデータが入ります。パソコンへのバックアップは、バックアップのパスワードで保護していなければ、そのパソコンで読めます。
 
@@ -323,7 +337,7 @@ Linkpoche Plus は「購入を復元」で戻ります。リンクは一緒に�
 ### 削除したリンクを戻したい
 
 - 削除した直後なら「取り消す」を押します。6 秒間出ています。
-- あとからなら、「ポーチ」タブの「ほかの置き場」にある「最近削除した項目」を開き、リンクを開いて「元に戻す」を押します。直近 50 件まで画像ごと残ります。51 件目が入ると、いちばん古いものが完全に消えます。
+- あとからなら、「ポーチ」タブの「ほかの置き場」にある「最近削除した項目」を開き、リンクを開いて「元に戻す」を押します。直近 50 件まで画像ごと残ります。51 件目が入ると、いちばん古いものがこの一覧から外れます。他の端末やバックアップに控えが残ることがあります。
 - 「最近削除した項目」の「すべて完全に削除」は取り消せません。
 
 ポーチを削除しても、中のリンクは消えません。「あとで見る」に移ります。

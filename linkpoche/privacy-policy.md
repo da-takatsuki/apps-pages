@@ -5,6 +5,8 @@ title: Linkpoche Privacy Policy
 
 # Linkpoche Privacy Policy
 
+**Available now: 1.3.0.** It saves items on iPhone without in-app sync. **Version 1.4.0 is in preparation.** It will be the first public version with optional iCloud Sync. The sync instructions below apply to 1.4.0.
+
 Last updated: 2026-12-18
 
 Linkpoche saves links on your device, and it does not collect any data about you: not for analytics, not for advertising, not in anonymized or aggregated form. It does connect to the internet, though. To show a title and a picture for each link, your iPhone fetches them directly from the sites you saved. This page explains exactly what that involves, item by item, because a sentence saying we care about your privacy doesn't tell you anything.
@@ -29,12 +31,16 @@ On iOS or iPadOS 17 or later, you can turn on iCloud Sync in Settings on each de
 
 - Regular links, including their full addresses and query strings, custom titles, notes, dates, placement, read and favorite status, and regular pouch names, hierarchy, order, colors and icon choices. Existing items, edits and deletions are included. The app uses record identifiers, device-generated identifiers and revision numbers to match changes.
 - If you separately enable screenshot notes, the note and a matching identifier derived from the screenshot are stored even if the other device has no matching image yet. Images, text recognized in screenshots, camera photo notes and AI summaries are excluded from this sync.
-- The App Store version excludes locked and hidden pouches and their contents from new uploads. Protecting an already synced item requests withdrawal of its previous regular copy when sync runs. A record identifier and change information remain. Another device may still show the original until it syncs. A pouch lock adds no encryption to iCloud.
+- With Plus, locked and hidden pouches each have a separate switch, off by default. After you opt in and authenticate on a device, Linkpoche verifies Plus and the iCloud account before syncing that type of pouch and its links, including the fields described above, in its own private CloudKit zone. Hidden screenshot notes also require the screenshot notes switch. Locked screenshot notes are excluded.
+- Permission is tied to this device, the iCloud account and the verified purchase. The app matches a local permission record to a device-only Keychain entry. Restoring a purchase or copying the library to another device does not grant permission. If verification is unavailable, protected sync pauses. Revocation, confirmed loss of Plus or a detected account change ends permission. Existing copies and local history may remain.
+- After permission, even after relaunch and while a pouch is closed, the device can contact linked sites and preview services as described below. Opening locked contents or revealing hidden pouches still requires authentication. Locked pouch names can appear in the list.
+- **For former internal testers only.** Old test versions stored hidden records alongside regular records. The updated app filters those records after CloudKit delivers zone changes and isolates old local sync entries. Old sync logs alone do not create items in your library. With fresh permission, the app reads earlier hidden records to check for changes and deletions. Verified items in your library can sync to a separate zone along with their earlier revision information. Items that cannot be verified stay on your device. Reinstalling and authorizing an older internal build could send hidden items to regular storage again.
+- Protecting an already synced item requests withdrawal of its previous regular copy when sync runs. A record identifier and change information remain. Another device may still show the original until it syncs. A pouch lock adds no encryption to iCloud.
 - If you previously used a test version with broader sync, existing copies may remain in iCloud or on devices. Older test versions can retain hidden records received from the same iCloud account. Even a device syncing only regular items in an older test version may have kept hidden URLs, titles and notes in its sync records. Updating, protecting a pouch or stopping and restarting sync does not guarantee removal of earlier copies. Update all devices before using sync.
 
 Your device checks the iCloud account and uses Apple notifications to learn about changes. A receiving device can contact the linked sites and preview services listed below, including over cellular. The share extension can request a preview before you choose a pouch. Requests already sent cannot be recalled.
 
-Turning sync off stops further syncing on that device. It does not erase saved copies. Deleting the app does not clear iCloud. After changing Apple Accounts, check your local library before confirming sync again. Items left on the device may be sent to the new account.
+Turning sync off stops further syncing on that device. It does not erase saved copies. Deleting the app does not clear iCloud. After changing Apple Accounts, check your local library before confirming sync again. Regular items left on the device may be sent to the new account. Protected items that cannot be matched stay on the device. Importing a ZIP made before deletion can add hidden pouches and screenshot notes as new items. Once you allow both types, links and notes may reach other authorized devices. This is a manual restore.
 
 ## What the app stores on your device
 
@@ -142,7 +148,7 @@ Linkpoche Plus is an optional one-time purchase. Apple sells it and handles the 
 ## Home Screen widget and Spotlight
 
 - **Widget.** For the Today's rediscoveries widget, the app writes a copy of the upcoming picks into storage that the app shares with the widget. For each link, the copy holds the title, the site's host name, the pouch name, the date you saved it and a small picture. It does not include the link's address, your notes, the description or the AI summary. For a screenshot, the small picture is a reduced copy of the screenshot. Anyone who can see your Home Screen can see what the widget shows.
-- **Spotlight.** Linkpoche adds your saved links to iOS's on-device search, but not the ones in Recently Deleted. Each entry holds the title (or host name), pouch name, site name or host name, author, the short AI summary if one exists, and a small picture. It does not include the link's address or your notes. Apple says this index stays on your device, is not shared with Apple and is not synced to your other devices. When you delete a link, its entry is removed.
+- **Spotlight.** Linkpoche adds your saved links to iOS's on-device search, excluding locked or hidden links and those in Recently Deleted. Each entry holds the title (or host name), pouch name, site name or host name, author, the short AI summary if one exists, and a small picture. It does not include the link's address or your notes. Apple says this index stays on your device, is not shared with Apple and is not synced to your other devices. When you delete a link, its entry is removed.
 
 ## Clipboard
 
@@ -214,6 +220,8 @@ Feedback form: https://forms.gle/GqJSQ4cF1YpSt5vx5
 
 ## 日本語
 
+**公開中の 1.3.0** は iPhone に保存します。アプリ内の同期機能はありません。**1.4.0 は準備中です。** 一般向けには初めて、希望する方が iCloud 同期を使えるようになります。以下の同期の説明は 1.4.0 が対象です。
+
 最終更新日: 2026-12-18
 
 Linkpoche はリンクを端末に保存します。お使いの方に関するデータは集めていません。分析のためにも、広告のためにも集めず、匿名化や集計をした形でも集めません。ただし、インターネットにはつながります。リンクごとに題と絵を出すため、保存したサイトから iPhone が直接取りにいきます。それが何を意味するのかを、以下に項目ごとに書きます。「プライバシーを大切にしています」という一文では、何も伝わらないからです。
@@ -238,12 +246,16 @@ iOS・iPadOS 17 以降では、端末ごとに「設定」の「iCloud 同期」
 
 - 通常のリンクのアドレス（パラメータを含む）、自分で付けた題、メモ、日時、保存先、既読、お気に入りと、通常のポーチの名前、親子関係、順番、色、印の設定。保存済みの項目や編集、削除も反映します。変更を照合するため、項目の識別子、端末で生成した識別子、変更番号も使います。
 - 「スクショのメモ」もオンにすると、メモと画像から作った照合用の識別子を保存します。相手の端末に同じ画像がなくても保存されます。画像そのもの、読み取った文字、カメラ写真のメモ、AI の概要はこの同期の対象外です。
-- App Store 版では鍵付き・隠しポーチとその中身を新たに同期先へ送りません。同期済みの通常の項目を保護すると、同期時に以前のコピーの取り下げを求めます。項目の識別子と変更の記録は残ります。他の端末では同期するまで元の内容が見えることがあります。ポーチの鍵で iCloud に暗号化が追加されることはありません。
+- Plus では鍵つきと隠しを別々に選べます。初めはどちらもオフです。端末ごとに本人確認をして許可すると、Plus と iCloud アカウントを確認したうえで、その種類のポーチとリンクについて、上記の項目を種類ごとに独立した CloudKit の非公開領域で同期します。隠しポーチのスクショのメモには「スクショのメモ」の許可も必要です。鍵つきポーチのスクショのメモは対象外です。
+- 許可は端末、iCloud アカウント、確認した購入に結び付きます。端末内の許可記録と、その端末だけに残るキーチェーンの記録を照合します。購入の復元や別端末へのデータのコピーだけでは許可されません。確認できない間は保護対象の同期を休止します。許可の撤回、Plus の失効確定、アカウント変更の検知で許可は終了します。既存のコピーや端末内の履歴が残る場合があります。
+- 許可した端末は、再起動後やポーチを閉じている間も、下記のリンク先やプレビュー用サービスに接続することがあります。鍵つきの中身を開くときや隠しポーチを表示するときは本人確認が必要です。鍵つきポーチの名前は一覧に表示されます。
+- **旧内部テストに参加した方へ。** 旧試験版では隠しの記録を通常の記録と同じ場所に保存していました。更新後のアプリは CloudKit の変更通知に伴って取得した差分から旧記録を除外し、端末に残る以前の隠しの同期記録を隔離します。同期記録だけからポーチやリンクを作ることはありません。改めて許可した後に以前の記録を読み、変更や削除の有無を照合します。端末のポーチで確認できた項目は、以前の更新情報とともに専用の保存先に同期できます。照合できない項目は端末に残します。旧内部版に戻して許可し直すと、旧版が隠しの内容を通常の保存先に再送するおそれがあります。
+- 同期済みの通常の項目を保護すると、同期時に以前のコピーの取り下げを求めます。項目の識別子と変更の記録は残ります。他の端末では同期するまで元の内容が見えることがあります。ポーチの鍵で iCloud に暗号化が追加されることはありません。
 - 同期範囲の広いテスト版を使ったことがある場合、以前のコピーが iCloud や端末に残ることがあります。古いテスト版には同じ iCloud アカウントから受け取った隠しポーチの記録が残る場合があります。古いテスト版では、通常の項目だけを同期していた端末にも、隠しポーチの URL、題、メモが同期記録として残ることがあります。更新やポーチの保護、同期の停止・再開で以前のコピーがすべて消えるとは限りません。同期を使う前に各端末を更新してください。
 
 端末は iCloud のアカウントを確認し、変更を知るために Apple の通知を使います。受け取った端末が、携帯回線を含め、下記のリンク先やプレビュー用のサービスに接続することがあります。共有画面では保存先を決める前にプレビューを取りにいくことがあります。送信済みのリクエストは取り消せません。
 
-オフにするとその端末の同期は止まります。保存済みの内容は残り、アプリを削除しても iCloud の内容は消えません。Apple Account を切り替えて同期を再開すると、端末に残った内容が新しいアカウントに送られる場合があります。確認画面で続ける前に保存内容を確かめてください。
+オフにするとその端末の同期は止まります。保存済みの内容は残り、アプリを削除しても iCloud の内容は消えません。Apple Account を切り替えて同期を再開すると、端末に残った通常の項目が新しいアカウントに送られる場合があります。確認画面で続ける前に保存内容を確かめてください。以前の記録と照合できない保護項目は端末に残ります。削除前の ZIP を手動で取り込むと、隠しポーチとスクショメモが新しい項目として追加されることがあります。両方の同期を許可すると、同じ種類を許可した別の端末にもリンクやメモが届く場合があります。
 
 ### 端末の中に置くもの
 
@@ -351,7 +363,7 @@ Linkpoche Plus は、必要な人だけが買う 1 回きりの購入です。�
 ### ホーム画面のウィジェットと Spotlight
 
 - **ウィジェット。** 「今日の再会」ウィジェットのために、アプリはこの先のおすすめの写しを、ウィジェットと一緒に使う置き場に書きます。写しに入るのは、リンクごとの題、サイトのホスト名、ポーチ名、保存した日付、小さな絵です。リンクのアドレス、メモ、説明文、AI の概要は入れません。スクショの場合、小さな絵はスクショを縮めた写しです。ウィジェットの中身は、ホーム画面が見える人なら誰でも見られます。
-- **Spotlight。** Linkpoche は保存したリンクを iOS の端末内検索に載せます。「最近削除した項目」のリンクは載せません。1 件に入るのは、題（なければホスト名）、ポーチ名、サイト名またはホスト名、著者、短い AI の概要（あれば）、小さな絵です。リンクのアドレスとメモは入れません。Apple によると、この検索用のデータは端末の中にとどまり、Apple には共有されず、ほかの端末とも同期されません。リンクを削除すると、Spotlight からも外れます。
+- **Spotlight。** Linkpoche は保存したリンクを iOS の端末内検索に載せます。鍵つき・隠しポーチや「最近削除した項目」のリンクは載せません。1 件に入るのは、題（なければホスト名）、ポーチ名、サイト名またはホスト名、著者、短い AI の概要（あれば）、小さな絵です。リンクのアドレスとメモは入れません。Apple によると、この検索用のデータは端末の中にとどまり、Apple には共有されず、ほかの端末とも同期されません。リンクを削除すると、Spotlight からも外れます。
 
 ### クリップボード
 
