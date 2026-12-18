@@ -5,9 +5,18 @@ title: Nyani Support
 
 # Nyani Support
 
-[日本語はこちら](#日本語)
+[日本語はこちら](#日本語) · [Español](#espanol)
 
-Nyani is a set of 28 two-player games with cats. Eleven are free: Cat Tower, Fading Tic-Tac-Toe, Cat Memory, Reversi, Gomoku, Yacht, Mancala, Old Maid, Hare and Hounds, Air Hockey and Speed. Seventeen come with Nyani Plus: Cat in a Box, Fish Auction, Four in a Row, Cat Pile-Up, Yarn Curling, Wait & Pounce, Snack or Stack, Hanafuda, Crazy Eights, Chess, Shogi, Checkers, Neko Path, Baseball, Cat Garden Golf, Billiards and Hit & Blow.
+Nyani 1.8.0 has 32 games. You can always play 13 for free. The other 19 are included in Nyani Plus. Today’s pick opens one Plus game for the day, excluding Cat Survivor.
+
+**What changes in 1.9.0?** This version is in preparation. The three new games are not in 1.8.0. Hex will always be free. Toy Soccer and Poker will be included in Plus. That brings the total to 35 games, with 14 always free and 21 included in Plus. Poker depends on the App Store region and age checks. Parental approval may be required even with Plus or free access. Chips are points for one match and cannot be bought or redeemed.
+
+**Game access without a subscription**
+
+- In both versions, Cat Survivor has a separate 168-hour window from your first App Store acquisition on iOS 16 or later, or your first installation on this device on iOS 15. If both the device record and installation date are missing on iOS 15, the first launch is used. Updating does not restart it. If the window ends or the date cannot be verified, you need Plus.
+- In 1.9.0, Toy Soccer and Poker share 168 hours. If there is a record of previous use on this device, the clock starts when you first open 1.9.0 or later. Otherwise it starts at the estimated time of installation, or first launch if that time is unavailable. After that, play with Plus or on the day the game is Today’s pick.
+
+These windows do not start a subscription or use up your subscription trial.
 
 ## Contact
 
@@ -47,12 +56,12 @@ After you finish at least one game, open "Record" in the bottom menu. Tap "..." 
 
 ### What is Nyani Plus?
 
-Plus unlocks the 17 Plus games and every game added later. There are three ways to get it:
+Plus includes all Plus games, including future additions. In supported rooms, the host’s Plus lets both players play. Access restrictions still apply.
 
-- Yearly or Monthly: subscriptions that renew automatically. Each comes with a 3-day free trial if you are eligible for it.
-- Forever: a one-time purchase.
+- Monthly and Yearly renew automatically. The introductory trial is for eligible Apple Accounts and can be used only once across these two plans. In participating App Store regions, the yearly plan has offered a one-week trial since December 13, 2026. The monthly trial changes from three days to one week starting December 19, 2026. Timing can vary by region.
+- Forever is a one-time purchase with no automatic renewal.
 
-On one phone, the phone needs Plus. In a room, if the host has Plus, both players can play the Plus games.
+Before confirming, check Apple’s purchase sheet for your price, trial if offered, first charge and renewal terms. If no trial is shown, do not assume one applies. The trial change does not restart or extend an existing subscription or trial. Check active subscriptions in iPhone Settings under your name → Subscriptions.
 
 ### How do I cancel a subscription?
 
@@ -92,7 +101,18 @@ In Nyani 1.4.1 and later, if you have not already made a choice, Nyani asks whet
 
 ## 日本語
 
-Nyani は猫と遊ぶ 2 人用のゲーム集で、28 種あります。ねこタワー・まるばつ・神経衰弱・リバーシ・五目並べ・ヨット・マンカラ・ババ抜き・猟犬とウサギ・エアホッケー・スピードの 11 種は無料で、はこねこ・さかなのせり・四目並べ・かぶせまるばつ・カーリング・瞬間の見切り・よくばりおやつ・花札・クレイジー8・チェス・将棋・チェッカー・ねこみち・ベースボール・猫庭ミニゴルフ・ビリヤード・ヒット&ブローの 17 種は Nyani Plus で遊べます。
+Nyani 1.8.0は32作です。いつでも無料が13作、Nyani Plusの対象が19作です。「今日の1本」では、猫サバイバーを除くPlus作品のうち毎日1作をその日だけ無料で遊べます。
+
+**準備中の1.9.0では何が変わりますか**
+
+1.8.0にはない新作が3つ加わります。ヘックスはいつでも無料、トイサッカーとポーカーはPlus対象です。合計35作で、いつでも無料が14作、Plus対象が21作です。ポーカーにはApp Storeの地域や年齢による制限があり、無料期間中もPlus加入中も保護者の同意が必要な場合があります。チップは対局中だけの点数で、購入や換金はできません。
+
+**購読しなくても遊べる期間**
+
+- 猫サバイバーは両バージョンとも、iOS 16以降はApp Storeでの初回取得、iOS 15はこの端末への初回インストールから168時間です。iOS 15で記録もインストール日時もない場合は初回起動から数えます。更新では延長されません。期間後や日時を確認できない場合はPlusが必要です。
+- 1.9.0のトイサッカーとポーカーは共通で168時間です。この端末に以前の利用記録がある場合は、1.9.0以降を初めて開いたときからです。記録がなければインストール相当の時刻から、その時刻が分からなければ初回起動から数えます。期間後はPlusか「今日の1本」の対象日に遊べます。
+
+これらの期間が始まっても自動で購読が始まることはなく、購読のお試しを使ったことにもなりません。
 
 ### お問い合わせ
 
@@ -132,12 +152,12 @@ iPhone の中です。下のメニューの「成績」で、直近 10 局と勝
 
 #### Nyani Plus とは
 
-Plus の 17 種と、今後足すゲームがすべて遊べます。買い方は 3 つです。
+Plusでは、今後追加する作品も含め、Plusの対象作品をすべて遊べます。対応する部屋では部屋主がPlusなら相手も遊べます。地域や年齢などの制限はそのままです。
 
-- 年・月: 自動で更新されるサブスクリプションです。対象の方には、それぞれ 3 日間の無料のお試しがあります
-- ずっと: 1 回きりの購入です
+- 月額・年額は自動更新です。無料お試しはAppleが対象と判定した方に限り、月額・年額を合わせて1回です。対象のApp Store地域で、年額は2026年12月13日から1週間、月額は従来の3日間から2026年12月19日に1週間へ切り替わります。反映時刻は地域により異なります。
+- 「ずっと」は買い切りで、自動更新はありません。
 
-1 台で遊ぶときはその iPhone が、部屋で遊ぶときは部屋主が Plus を持っていれば、ふたりとも Plus のゲームを遊べます。
+購入を確定する前に、Appleの購入確認画面で料金、お試しの有無と期間、最初の請求日、更新条件をご確認ください。お試しの表示がない場合は、無料で始められると判断しないでください。今回の変更で利用中の購読やお試しが始め直しになったり延長されたりすることはありません。現在の契約はiPhoneの「設定」→自分の名前→「サブスクリプション」で確認できます。
 
 #### サブスクリプションを解約するには
 
@@ -172,3 +192,33 @@ Nyani のダウンロードは無料です。Nyani Plus、ストアの品、お�
 Nyani にアカウントはなく、広告もトラッキングもありません。中継サーバーには、部屋の短い期間の記録と、招待の記録が残ります。
 
 どのゲームがどれだけ遊ばれているかを知るため、Nyani 1.4.1 以降では利用規約とプライバシーポリシーへの同意後、集計への協力をまだ選んでいない方にお尋ねします。「協力する」を選ぶと、決着した局のゲーム、遊び方、日付を中継で数えます。以前選んだ設定は引き継がれます。「設定 → プライバシーポリシー → 集計への協力を停止」からいつでも停止できます。1.4.0 では設定の「遊ばれ方の集計に協力する」を使います。送る項目と保存期間は[プライバシーポリシー](privacy-policy.html)をご覧ください。
+
+---
+
+<a id="espanol"></a>
+
+## Español
+
+Nyani 1.8.0 incluye 32 juegos. Hay 13 siempre gratis y 19 con Nyani Plus. Cada día, Today’s pick te permite jugar gratis uno de los títulos de Plus, excepto Cat Survivor. La app está disponible en japonés e inglés.
+
+**¿Qué cambia en la versión 1.9.0?** Esta versión está en preparación. Hex será siempre gratis y Toy Soccer y Poker formarán parte de Plus. Estos tres juegos no están en 1.8.0. Habrá 35 en total, 14 siempre gratis y 21 con Plus. Poker tiene restricciones por región del App Store y edad. Puede requerir permiso de tus padres incluso con Plus o durante el acceso gratuito. Las fichas solo cuentan en esa partida. No se compran ni se canjean por dinero.
+
+### ¿Cuándo puedo jugar sin suscribirme?
+
+- En ambas versiones, Cat Survivor tiene un periodo de 168 horas desde la primera adquisición en el App Store en iOS 16 o posterior, o desde la primera instalación en este dispositivo en iOS 15. Si en iOS 15 faltan el registro y la fecha de instalación, se usa el primer inicio. Una actualización no reinicia el periodo. Si ya terminó o no se puede verificar la fecha, necesitas Plus.
+- En 1.9.0, Toy Soccer y Poker comparten 168 horas de acceso gratuito. Si ya usaste Nyani en este dispositivo y hay un registro, empiezan cuando abres la versión 1.9.0 o posterior por primera vez. Si no hay registro, se cuentan desde la hora estimada de instalación o, si se desconoce, desde el primer inicio. Después puedes jugar con Plus o cuando el juego sea la selección del día.
+
+Estos periodos no inician una suscripción ni consumen la prueba de una suscripción.
+
+### ¿Qué incluye Nyani Plus?
+
+Plus incluye todos los juegos de Plus, incluidos los que se agreguen en el futuro. En las salas compatibles, si quien crea la sala tiene Plus, su invitado también puede jugar. Se mantienen las restricciones de acceso.
+
+- Los planes mensual y anual se renuevan automáticamente. Si Apple determina que cumples los requisitos, puedes usar una sola prueba gratuita entre los dos planes. En las regiones participantes del App Store, el plan anual ofrece una semana desde el 13 de diciembre de 2026. La prueba mensual pasa de tres días a una semana a partir del 19 de diciembre de 2026. El momento del cambio puede variar según la región.
+- Forever es un pago único sin renovación automática.
+
+Antes de confirmar, revisa en la pantalla de compra de Apple el precio, si hay una prueba y cuánto dura, la fecha del primer cobro y las condiciones de renovación. Si no se indica una prueba, no des por hecho que habrá una. El cambio no reinicia ni alarga las suscripciones o pruebas activas. Para consultar o cancelar una suscripción, abre Configuración en el iPhone, toca tu nombre y elige Suscripciones. Para restaurar Plus, usa la misma Cuenta de Apple y toca Restore purchase en Shop.
+
+### Ayuda
+
+En Settings puedes abrir el formulario de contacto. No podemos responder de forma individual. Si deseas cancelar, hazlo al menos 24 horas antes de que termine la prueba o el periodo actual para evitar el siguiente cobro. Para conocer cómo se tratan los datos, consulta la [política de privacidad](privacy-policy.html).
