@@ -9,7 +9,7 @@ title: Nyani Support
 
 Nyani 1.8.0 has 32 games. You can always play 13 for free. The other 19 are included in Nyani Plus. Today’s pick opens one Plus game for the day, excluding Cat Survivor.
 
-**What changes in 1.9.0?** This version is in preparation. The three new games are not in 1.8.0. Hex will always be free. Toy Soccer and Poker will be included in Plus. That brings the total to 35 games, with 14 always free and 21 included in Plus. Poker depends on the App Store region and age checks. Parental approval may be required even with Plus or free access. Chips are points for one match and cannot be bought or redeemed.
+**What changes in 1.9.0?** This version is in preparation. The three new games are not in 1.8.0. Hex will always be free. Toy Soccer and Poker will be included in Plus. That brings the total to 35 games, with 14 always free and 21 included in Plus. Poker depends on the App Store region and age checks. In 1.9.0, minors who need parental consent cannot play Poker, even with Plus or free access. Nyani cannot request that consent for Poker. Approval for another game does not carry over. Chips are points for one match and cannot be bought or redeemed.
 
 **Game access without a subscription**
 
@@ -105,7 +105,7 @@ Nyani 1.8.0は32作です。いつでも無料が13作、Nyani Plusの対象が1
 
 **準備中の1.9.0では何が変わりますか**
 
-1.8.0にはない新作が3つ加わります。ヘックスはいつでも無料、トイサッカーとポーカーはPlus対象です。合計35作で、いつでも無料が14作、Plus対象が21作です。ポーカーにはApp Storeの地域や年齢による制限があり、無料期間中もPlus加入中も保護者の同意が必要な場合があります。チップは対局中だけの点数で、購入や換金はできません。
+1.8.0にはない新作が3つ加わります。ヘックスはいつでも無料、トイサッカーとポーカーはPlus対象です。合計35作で、いつでも無料が14作、Plus対象が21作です。ポーカーにはApp Storeの地域や年齢による制限があり、保護者の同意が必要な未成年の方は、無料期間中もPlus加入中もポーカーを遊べません。1.9.0ではポーカーの同意を依頼する機能がなく、ほかのゲームで得た同意も引き継ぎません。チップは対局中だけの点数で、購入や換金はできません。
 
 **購読しなくても遊べる期間**
 
@@ -201,7 +201,7 @@ Nyani にアカウントはなく、広告もトラッキングもありませ�
 
 Nyani 1.8.0 incluye 32 juegos. Hay 13 siempre gratis y 19 con Nyani Plus. Cada día, Today’s pick te permite jugar gratis uno de los títulos de Plus, excepto Cat Survivor. La app está disponible en japonés e inglés.
 
-**¿Qué cambia en la versión 1.9.0?** Esta versión está en preparación. Hex será siempre gratis y Toy Soccer y Poker formarán parte de Plus. Estos tres juegos no están en 1.8.0. Habrá 35 en total, 14 siempre gratis y 21 con Plus. Poker tiene restricciones por región del App Store y edad. Puede requerir permiso de tus padres incluso con Plus o durante el acceso gratuito. Las fichas solo cuentan en esa partida. No se compran ni se canjean por dinero.
+**¿Qué cambia en la versión 1.9.0?** Esta versión está en preparación. Hex será siempre gratis y Toy Soccer y Poker formarán parte de Plus. Estos tres juegos no están en 1.8.0. Habrá 35 en total, 14 siempre gratis y 21 con Plus. Poker tiene restricciones por región del App Store y edad. En 1.9.0, los menores que necesitan permiso de sus padres no pueden jugar Poker, ni con Plus ni durante el acceso gratuito. Nyani no permite pedir ese permiso para Poker. El permiso para otro juego no se aplica a Poker. Las fichas solo cuentan en esa partida. No se compran ni se canjean por dinero.
 
 ### ¿Cuándo puedo jugar sin suscribirme?
 

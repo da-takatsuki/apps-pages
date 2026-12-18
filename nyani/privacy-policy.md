@@ -144,9 +144,11 @@ Laws in some places, such as some U.S. states, require apps to check a user's ag
 
 Nyani asks with one age boundary, 18. Depending on where you live, Apple may answer with a narrower range. Nyani turns the answer into "under 18" or "18 or older" on your iPhone and uses it only to decide whether that game needs a parent's OK. Nyani does not store your age range, does not send it to our relay server or anyone else, and does not use it for anything else.
 
-If a parent's OK is needed, you can ask a parent in your Family Sharing group through Apple's PermissionKit. Apple delivers the request and the parent's answer. On newer iOS versions, a parent can also say yes on your iPhone with their Screen Time passcode. If you are an adult and the rules require it, Apple shows a screen about the update once.
+In version 1.9.0, Poker is checked separately. Minors who need parental consent cannot play Poker. Nyani cannot request that consent for Poker, and approval for another game does not carry over.
 
-Nyani keeps only a small record on your iPhone of where this stands (a parent's OK is needed, you asked, a parent said yes, or an adult acknowledged the update). Deleting the app deletes it. The other games do not use these checks.
+For other games that require a parent’s OK, you can ask a parent in your Family Sharing group through Apple's PermissionKit. Apple delivers the request and the parent's answer. On newer iOS versions, a parent can also say yes on your iPhone with their Screen Time passcode. If you are an adult and the rules require it, Apple shows a screen about the update once.
+
+For those other games, Nyani keeps only a small record on your iPhone of where this stands (a parent's OK is needed, you asked, a parent said yes, or an adult acknowledged the update). Deleting the app deletes it. Games without age restrictions do not use these checks.
 
 ## Children
 
@@ -163,6 +165,8 @@ The feedback form at https://forms.gle/GqJSQ4cF1YpSt5vx5 (choose Nyani as the ap
 ---
 
 ## Salas y avisos
+
+En la versión 1.9.0, la edad se comprueba por separado para el póker. Los menores que necesitan permiso de sus padres no pueden jugar al póker. Nyani no permite pedir ese permiso para el póker. El permiso para otro juego no se aplica al póker.
 
 La versión 1.8.0 del App Store no incluye póker ni avisos de entrada. En las versiones con póker, cuando ambos jugadores aceptan, nuestro servidor en Cloudflare reparte las cartas. Durante la partida guarda en memoria la baraja, ambas manos, las jugadas y las fichas para gestionar el juego y permitir la reconexión. Cada celular recibe sus cartas y los datos públicos, como las cartas comunitarias, las manos reveladas y las fichas. No recibe las cartas ocultas del rival ni las que faltan por repartir.
 
@@ -315,9 +319,11 @@ Apple は開発者に、ダウンロード数などの集計と、iPhone の設�
 
 Nyani が尋ねる境目は 18 歳の 1 つだけです。お住まいの地域によっては、Apple がもっと細かい範囲で答えることがあります。Nyani は答えを iPhone の中で「18 歳未満」か「18 歳以上」かに直し、そのゲームにおうちの人の OK が要るかを決めるためにだけ使います。年齢の範囲は保存せず、私たちの中継サーバーにもほかの誰にも送らず、ほかの目的にも使いません。
 
-おうちの人の OK が要るときは、Apple の PermissionKit を使って、ファミリー共有の保護者に頼めます。頼みと保護者の答えを届けるのは Apple です。新しい iOS では、保護者がスクリーンタイムのパスコードを入れて、その場で認めることもできます。あなたが大人で、決まりがそれを求めるときは、Apple が変更の知らせの画面を 1 度出します。
+1.9.0のポーカーでは、年齢に関する条件を個別に確認します。保護者の同意が必要な未成年の方はポーカーを遊べません。ポーカーの同意を依頼する機能がなく、ほかのゲームで得た同意も引き継ぎません。
 
-Nyani が iPhone の中に残すのは、いまの状態を表す小さな記録（おうちの人の OK が要る、頼んだ、おうちの人が認めた、大人が変更の知らせを確かめた）だけです。アプリを削除すると消えます。ほかのゲームではこうした確認をしません。
+ポーカー以外でおうちの人の OK が要るゲームでは、Apple の PermissionKit を使って、ファミリー共有の保護者に頼めます。頼みと保護者の答えを届けるのは Apple です。新しい iOS では、保護者がスクリーンタイムのパスコードを入れて、その場で認めることもできます。あなたが大人で、決まりがそれを求めるときは、Apple が変更の知らせの画面を 1 度出します。
+
+この場合に Nyani が iPhone の中に残すのは、いまの状態を表す小さな記録（おうちの人の OK が要る、頼んだ、おうちの人が認めた、大人が変更の知らせを確かめた）だけです。アプリを削除すると消えます。年齢制限のないゲームではこうした確認をしません。
 
 ### お子さまについて
 
