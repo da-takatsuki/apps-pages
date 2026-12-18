@@ -54,9 +54,18 @@ Without it, everything else still works. Articles still show a read time and the
 
 The AI runs on your iPhone, and nothing is sent out for it. Summaries are written on the device and may not be accurate. Posts, videos, and home pages have no article text, so they get no summary.
 
-### How do I back up my links or move them to a new iPhone?
+### How do I use my links on iPhone and iPad?
 
-There is no account and no sync. Your links and screenshots are stored on your iPhone.
+Version 1.3.0 saves items on iPhone without in-app sync. In the App Store version of 1.4.0, use the same Apple Account on both devices with iOS or iPadOS 17 or later. Turn on Settings > iCloud Sync on each device and confirm. No Plus purchase is required. Existing regular pouches, links and notes are combined. Edits and deletions sync too.
+
+- Screenshot notes have a separate switch. A note can be stored in iCloud before the same screenshot is available on the other device. Images and recognized text do not sync.
+- Locked and hidden pouches are Plus features. Their contents are excluded from sync in the App Store version. An earlier regular copy can remain visible elsewhere until sync completes. Copies from a test version may remain in iCloud or on another device. Update all devices before syncing.
+- Links can appear before their previews. Each device may fetch previews directly, even over cellular. If changes are missing, check your connection, iCloud storage and account on both devices. Check the sync status in Settings. Before confirming a change of account, check which items are still on the device.
+- Turning sync off leaves saved copies in place. Deleting the app does not remove data from iCloud. Keep a separate backup to recover items you delete or move items that do not sync.
+
+### How do I back up or transfer my library?
+
+Use these options in either version.
 
 - **Export:** Settings > Backup > Export saves everything as one zip file, including screenshots and locked and hidden pouches. The zip file isn't locked, so keep it somewhere you trust, for example in Files.
 - **Import:** Settings > Backup > Import adds links from a zip you exported before. Nothing is overwritten, and links you already have are skipped.
@@ -194,7 +203,7 @@ Open Settings and tap the Linkpoche Plus card at the top, or tap anything marked
 
 ### How do I get Plus back on a new iPhone or after reinstalling?
 
-Sign in with the Apple Account you used to buy Plus, then go to Settings > Restore Purchases. Plus comes back, but your links don't come with it, because Linkpoche has no sync. To move your links, use Export and Import in Settings, or your iPhone backup.
+Sign in with the Apple Account you used to buy Plus, then go to Settings > Restore Purchases. Restoring Plus does not restore links or turn on sync. Use your backup, or enable iCloud Sync for eligible items in 1.4.0.
 
 Apple's help: [If you can't find or use your Apple In-App Purchases](https://support.apple.com/en-us/108096)
 
@@ -278,9 +287,18 @@ Linkpoche の「設定」の「端末内 AI」に、使えるかどうかと、�
 
 AI はこの iPhone の中で動きます。そのために外へ送ることはありません。概要は端末内で作ったもので、内容が正しいとは限りません。投稿・動画・トップページには本文が無いので、概要は出ません。
 
-### バックアップを取りたい、新しい iPhone に移したい
+### iPhone と iPad で同じリンクを使いたい
 
-アカウントも同期もありません。リンクとスクショは iPhone の中に置かれています。
+1.3.0 では iPhone に保存し、アプリ内の同期機能はありません。App Store 版の 1.4.0 では、iOS・iPadOS 17 以降の両方の端末で同じ Apple Account を使います。端末ごとに「設定」の「iCloud 同期」をオンにして確認します。Plus の購入は不要です。保存済みの通常のポーチ、リンク、メモがまとまり、編集や削除も反映されます。
+
+- 「スクショのメモ」は別に選べます。相手の端末に同じスクショがなくても、メモは iCloud に保存されます。画像や読み取った文字は同期しません。
+- ポーチに鍵をかけたり隠したりするには Plus が必要です。App Store 版ではこれらのポーチの中身は同期対象外です。以前は通常の項目だった場合、他の端末では同期が済むまで元の内容が見えることがあります。テスト版で保存した内容が iCloud や他の端末に残ることがあります。同期前にすべての端末を更新してください。
+- リンクが先に届き、あとからプレビューがそろうことがあります。各端末が携帯回線でもリンク先に接続する場合があります。届かないときは両方の端末で通信、iCloud の空き容量、アカウントと「設定」の同期状況を確認してください。別のアカウントで同期を再開する前に、端末に残っている内容も確認してください。
+- オフにしても保存済みの内容は残ります。アプリを消しても iCloud の内容は消えません。削除した項目を戻したい場合や、同期しない内容を移したい場合に備えて、別に控えを取ってください。
+
+### バックアップを取りたい、新しい端末に移したい
+
+どちらの版でも次の方法を使えます。
 
 - **書き出す:** 「設定」の「バックアップ」の「書き出す」で、スクショや鍵付き・隠しのポーチも含めて、保存したものを 1 つの zip にまとめます。zip には鍵がかからないので、「ファイル」など安心できる場所に置いてください。
 - **取り込む:** 「設定」の「バックアップ」の「取り込む」で、前に書き出した zip からリンクを足します。今あるものは消えず、保存済みのリンクは飛ばします。
@@ -418,7 +436,7 @@ Linkpoche Plus は、必要な人だけが買う App 内課金です。支払い
 
 ### 新しい iPhone や入れ直したあとに Plus を戻すには
 
-Plus を買った Apple アカウントでサインインし、「設定」の「購入を復元」を押してください。戻るのは Plus で、リンクは戻りません（Linkpoche には同期がありません）。リンクを移すには、「設定」の書き出しと取り込み、または iPhone のバックアップを使ってください。
+Plus を買った Apple アカウントでサインインし、「設定」の「購入を復元」を押してください。購入を復元してもリンクは戻らず、同期も始まりません。バックアップを使うか、1.4.0 では対象の項目に iCloud 同期を使えます。
 
 Apple の案内: [AppleのApp内課金が見つからない／使えない場合](https://support.apple.com/ja-jp/108096)
 

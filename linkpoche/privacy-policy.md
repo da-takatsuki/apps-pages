@@ -5,15 +5,15 @@ title: Linkpoche Privacy Policy
 
 # Linkpoche Privacy Policy
 
-Last updated: 2026-10-11
+Last updated: 2026-12-18
 
-Linkpoche keeps the links you save on your iPhone, and it does not collect any data about you: not for analytics, not for advertising, not in anonymized or aggregated form. It does connect to the internet, though. To show a title and a picture for each link, your iPhone fetches them directly from the sites you saved. This page explains exactly what that involves, item by item, because a sentence saying we care about your privacy doesn't tell you anything.
+Linkpoche saves links on your device, and it does not collect any data about you: not for analytics, not for advertising, not in anonymized or aggregated form. It does connect to the internet, though. To show a title and a picture for each link, your iPhone fetches them directly from the sites you saved. This page explains exactly what that involves, item by item, because a sentence saying we care about your privacy doesn't tell you anything.
 
 Linkpoche is published by Daiki Takatsuki. Contact: the feedback form at https://forms.gle/GqJSQ4cF1YpSt5vx5
 
 ## The short version
 
-- Everything you save is stored on your iPhone. That includes links, screenshots, titles, pictures, notes, pouches and summaries. There is no Linkpoche server, no account and no sign-in.
+- Linkpoche 1.3.0 stores your library on your iPhone. Version 1.4.0 also supports iPad and offers optional iCloud Sync. It uses your Apple Account. There is no Linkpoche account or developer-operated sync server.
 - To build a preview, your iPhone contacts the site behind each link you save, plus a few services listed below. Links you bring in from other apps are fetched the same way, without reading the article text. Those sites receive the request, including your IP address, as they would if you opened the link yourself. Nothing passes through us.
 - The AI features use only Apple's on-device model. They do not use Private Cloud Compute.
 - Screenshots you add are read on your iPhone and are not uploaded.
@@ -23,9 +23,22 @@ Linkpoche is published by Daiki Takatsuki. Contact: the feedback form at https:/
 - Linkpoche contains no analytics SDK, no crash-reporting SDK and no advertising, and it does no tracking.
 - The app sends us nothing about you. There are two exceptions: a message you choose to send through the feedback form, and the reports Apple itself gives developers. See "If you contact us" and "What Apple tells us".
 
-## What stays on your iPhone
+## Optional iCloud Sync in 1.4.0
 
-The app stores the following in its own storage on your iPhone:
+On iOS or iPadOS 17 or later, you can turn on iCloud Sync in Settings on each device. Apple stores the following in your private iCloud database (CloudKit). We cannot read that database. Version 1.3.0 has no in-app sync.
+
+- Regular links, including their full addresses and query strings, custom titles, notes, dates, placement, read and favorite status, and regular pouch names, hierarchy, order, colors and icon choices. Existing items, edits and deletions are included. The app uses record identifiers, device-generated identifiers and revision numbers to match changes.
+- If you separately enable screenshot notes, the note and a matching identifier derived from the screenshot are stored even if the other device has no matching image yet. Images, text recognized in screenshots, camera photo notes and AI summaries are excluded from this sync.
+- The App Store version excludes locked and hidden pouches and their contents from new uploads. Protecting an already synced item requests withdrawal of its previous regular copy when sync runs. A record identifier and change information remain. Another device may still show the original until it syncs. A pouch lock adds no encryption to iCloud.
+- If you previously used a test version with broader sync, existing copies may remain in iCloud or on devices. Older test versions can retain hidden records received from the same iCloud account. Update all devices before using sync.
+
+Your device checks the iCloud account and uses Apple notifications to learn about changes. A receiving device can contact the linked sites and preview services listed below, including over cellular. The share extension can request a preview before you choose a pouch. Requests already sent cannot be recalled.
+
+Turning sync off stops further syncing on that device. It does not erase saved copies. Deleting the app does not clear iCloud. After changing Apple Accounts, check your local library before confirming sync again. Items left on the device may be sent to the new account.
+
+## What the app stores on your device
+
+The app stores the following on your device. References to iPhone also apply to iPad in 1.4.0 where supported.
 
 - The links you save, exactly as they arrived.
 - What the app fetched for each link: a title, a description (for an X post, the post text), the site name, the author, the publication date, an estimated reading time, one preview picture and the site's icon.
@@ -59,7 +72,7 @@ If you back up your iPhone with iCloud Backup or to a computer, iOS includes thi
 - When you open Linkpoche, at most once a day, to check whether a newer version is on the App Store (see item 6 under "To whom").
 - Never automatically: links to devices on your own network (such as a router's page, an IP address, a name ending in .local, or a name that leads to an address on your own network), whether you save them one at a time or bring them in; and brought-in links whose address looks like it does something when opened (such as unsubscribe, confirm or sign-in links) or marks the recipient of an email. These links are saved as plain addresses. Tapping Fetch again still fetches them.
 
-Saving a link is what starts the fetch, except for the links described at the end of this list, which are never fetched automatically. There is no setting to save a link without fetching its preview.
+Saving or syncing a link can start the fetch, except for the links described at the end of this list, which are never fetched automatically. There is no setting to save a link without fetching its preview.
 
 ### To whom
 
@@ -78,7 +91,7 @@ Saving a link is what starts the fetch, except for the links described at the en
 - Your IP address, as with any internet connection.
 - Standard request headers. The User-Agent describes the software making the request, and some requests name Linkpoche in it. Requests for pages also send Accept-Language, which lists the languages set on your iPhone so the site can answer in your language.
 
-They do not receive an account, an identifier, your notes, your other links or anything else you saved, because the app does not send them. What a site does with a request it receives is up to that site and its own privacy policy. It is the same kind of request a browser makes when you open the link.
+Linked sites do not receive an account, an identifier, your notes, your other links or anything else you saved, because the app does not send them. What a site does with a request it receives is up to that site and its own privacy policy. It is the same kind of request a browser makes when you open the link.
 
 "No tracking" on this page means that we, the developer, do not track you. We cannot control what a site, X, Google (YouTube) or Meta (Instagram and Threads) keeps in its own server logs.
 
@@ -178,7 +191,7 @@ The app collects nothing from anyone, at any age.
 
 ## Your rights
 
-Everything the app stores is on your iPhone, and you can view, change, export or delete it in the app. We hold nothing from the app, so there is nothing for us to access, correct or delete. The one thing we may hold is a message you sent through the feedback form. If you ask us to delete it, we will. For what a website did with a request from your iPhone, contact that website.
+You can view, edit, export or delete saved items in the app. If you use sync, changes are also sent to iCloud. We hold nothing from the app, so there is nothing for us to access, correct or delete. The one thing we may hold is a message you sent through the feedback form. If you ask us to delete it, we will. For what a website did with a request from your iPhone, contact that website.
 
 ## This website (linkpoche.pages.dev)
 
@@ -201,15 +214,15 @@ Feedback form: https://forms.gle/GqJSQ4cF1YpSt5vx5
 
 ## 日本語
 
-最終更新日: 2026-10-11
+最終更新日: 2026-12-18
 
-Linkpoche は、保存したリンクを iPhone の中に置いておくアプリです。お使いの方に関するデータは集めていません。分析のためにも、広告のためにも集めず、匿名化や集計をした形でも集めません。ただし、インターネットにはつながります。リンクごとに題と絵を出すため、保存したサイトから iPhone が直接取りにいきます。それが何を意味するのかを、以下に項目ごとに書きます。「プライバシーを大切にしています」という一文では、何も伝わらないからです。
+Linkpoche はリンクを端末に保存します。お使いの方に関するデータは集めていません。分析のためにも、広告のためにも集めず、匿名化や集計をした形でも集めません。ただし、インターネットにはつながります。リンクごとに題と絵を出すため、保存したサイトから iPhone が直接取りにいきます。それが何を意味するのかを、以下に項目ごとに書きます。「プライバシーを大切にしています」という一文では、何も伝わらないからです。
 
 公開者: Daiki Takatsuki。連絡先: ご意見フォーム https://forms.gle/GqJSQ4cF1YpSt5vx5
 
 ### 要約
 
-- 保存したものは、すべて iPhone の中にあります。リンク、スクショ、題、絵、メモ、ポーチ、概要が含まれます。Linkpoche のサーバーはなく、アカウントもサインインもありません。
+- 1.3.0 は iPhone に保存します。1.4.0 は iPad にも対応し、希望する方はご自身の Apple Account で iCloud 同期を使えます。Linkpoche 独自のアカウントや開発者の同期サーバーはありません。
 - プレビューを作るため、保存したリンクのサイトと、下に挙げるいくつかのサービスに iPhone が直接つなぎます。ほかのアプリから入れたリンクも同じように取りにいきます。そのときは記事の本文を読みません。相手のサイトには、ご自分でリンクを開いたときと同じように、IP アドレスを含むリクエストが届きます。私たちを経由するものはありません。
 - AI の機能が使うのは、Apple の端末内のモデルだけです。Private Cloud Compute は使いません。
 - 入れたスクショは iPhone の中で読み取り、アップロードしません。
@@ -219,9 +232,22 @@ Linkpoche は、保存したリンクを iPhone の中に置いておくアプ�
 - 分析の SDK、クラッシュ報告の SDK、広告は入っておらず、トラッキングもしません。
 - アプリからあなたの情報が私たちに届くことはありません。例外は 2 つです。ご自分でフォームから送ったお便りと、Apple が開発者に渡す報告です（「お問い合わせについて」「Apple から届くもの」を参照）。
 
-### iPhone の中に置くもの
+### 1.4.0 の iCloud 同期（任意）
 
-アプリは、iPhone 上のアプリ専用の置き場に次のものを保存します。
+iOS・iPadOS 17 以降では、端末ごとに「設定」の「iCloud 同期」をオンにできます。Apple が次の情報をご自身の iCloud の非公開領域（CloudKit）に保存します。開発者はその内容を見ることができません。1.3.0 にアプリ内の同期機能はありません。
+
+- 通常のリンクのアドレス（パラメータを含む）、自分で付けた題、メモ、日時、保存先、既読、お気に入りと、通常のポーチの名前、親子関係、順番、色、印の設定。保存済みの項目や編集、削除も反映します。変更を照合するため、項目の識別子、端末で生成した識別子、変更番号も使います。
+- 「スクショのメモ」もオンにすると、メモと画像から作った照合用の識別子を保存します。相手の端末に同じ画像がなくても保存されます。画像そのもの、読み取った文字、カメラ写真のメモ、AI の概要はこの同期の対象外です。
+- App Store 版では鍵付き・隠しポーチとその中身を新たに同期先へ送りません。同期済みの通常の項目を保護すると、同期時に以前のコピーの取り下げを求めます。項目の識別子と変更の記録は残ります。他の端末では同期するまで元の内容が見えることがあります。ポーチの鍵で iCloud に暗号化が追加されることはありません。
+- 同期範囲の広いテスト版を使ったことがある場合、以前のコピーが iCloud や端末に残ることがあります。古いテスト版には同じ iCloud アカウントから受け取った隠しポーチの記録が残る場合があります。同期を使う前に各端末を更新してください。
+
+端末は iCloud のアカウントを確認し、変更を知るために Apple の通知を使います。受け取った端末が、携帯回線を含め、下記のリンク先やプレビュー用のサービスに接続することがあります。共有画面では保存先を決める前にプレビューを取りにいくことがあります。送信済みのリクエストは取り消せません。
+
+オフにするとその端末の同期は止まります。保存済みの内容は残り、アプリを削除しても iCloud の内容は消えません。Apple Account を切り替えて同期を再開すると、端末に残った内容が新しいアカウントに送られる場合があります。確認画面で続ける前に保存内容を確かめてください。
+
+### 端末の中に置くもの
+
+アプリは端末内の専用の置き場に次のものを保存します。以下の iPhone の説明は、1.4.0 では対応する機能について iPad にも当てはまります。
 
 - 保存したリンク（届いたままの形）
 - リンクごとに取得したもの: 題、説明文（X の投稿なら本文）、サイト名、著者、公開日、読む時間の目安、プレビューの絵 1 枚、サイトのアイコン
@@ -255,7 +281,7 @@ iCloud バックアップやコンピュータで iPhone をバックアップ�
 - Linkpoche を開いたとき（1 日 1 回まで）。App Store に新しい版が出ているかを確かめます（「どこへ」の 6）
 - 自動では取りにいかないリンク: 家の中の機器へのリンク（ルーターの設定画面、IP アドレス、.local で終わる名前、引くと家の中のアドレスになる名前など。1 件ずつ保存しても、まとめて入れても同じ）と、入れたリンクのうち、開くと何かが起きそうなアドレス（配信停止・確認・サインインのリンクなど）や、メールの受け手を表す印が付いたもの。これらはアドレスのまま保存します。「取り直す」を押せば取りにいきます
 
-取得のきっかけはリンクの保存です。ただし、この箇条の最後に書いたリンクは自動では取りにいきません。プレビューを取らずにリンクだけ保存する設定はありません。
+リンクの保存や同期が取得のきっかけになります。ただし、この箇条の最後に書いたリンクは自動では取りにいきません。プレビューを取らずにリンクだけ保存する設定はありません。
 
 #### どこへ
 
@@ -274,7 +300,7 @@ iCloud バックアップやコンピュータで iPhone をバックアップ�
 - IP アドレス。インターネットにつなぐときは、どの通信でも届くものです。
 - 通信の標準のヘッダ。User-Agent にはリクエストを送るソフトウェアの名前が入り、リクエストによっては Linkpoche の名前も入ります。ページを取るリクエストには Accept-Language も付けます。iPhone に設定している言語の一覧で、相手がその言語で返せるようにするためのものです。
 
-アカウント、識別子、メモ、ほかのリンクなど、保存したものは相手に届きません。アプリが送っていないからです。届いたリクエストを相手のサイトがどう扱うかは、そのサイトとそのサイトのプライバシーポリシーによります。ブラウザでリンクを開いたときと同じ種類のリクエストです。
+アカウント、識別子、メモ、ほかのリンクなど、保存したものはプレビューの取得先には届きません。アプリが送っていないからです。届いたリクエストを相手のサイトがどう扱うかは、そのサイトとそのサイトのプライバシーポリシーによります。ブラウザでリンクを開いたときと同じ種類のリクエストです。
 
 このページの「トラッキングしません」は、開発者である私たちがあなたを追跡しないという意味です。相手のサイトや、X・Google（YouTube）・Meta（Instagram・Threads）が自分のサーバーの記録に何を残すかは、私たちには決められません。
 
@@ -374,7 +400,7 @@ iOS アプリとして一般的な、オープンソースの Flutter パッケ�
 
 ### あなたの権利
 
-アプリが保存するものはすべて iPhone の中にあり、アプリの中で見る・直す・書き出す・消すことができます。アプリから私たちが預かっているものはないので、開示・訂正・削除の対象もありません。例外は、フォームから送られたお便りです。削除をご希望の場合は削除します。iPhone から届いたリクエストをサイトがどう扱ったかについては、そのサイトにお問い合わせください。
+保存した項目はアプリの中で見る・直す・書き出す・消すことができます。同期を使う場合、変更は iCloud にも送られます。アプリから私たちが預かっているものはないので、開示・訂正・削除の対象もありません。例外は、フォームから送られたお便りです。削除をご希望の場合は削除します。iPhone から届いたリクエストをサイトがどう扱ったかについては、そのサイトにお問い合わせください。
 
 ### この Web サイト（linkpoche.pages.dev）
 
