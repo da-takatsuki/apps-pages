@@ -5,7 +5,7 @@ title: Nyani Privacy Policy
 
 # Nyani Privacy Policy
 
-Last updated: 2026-12-18
+Last updated: 2026-12-21
 
 [日本語はこちら](#日本語) · [Español: salas y avisos](#salas-y-avisos)
 
@@ -60,16 +60,16 @@ What passes through it while you are in a room:
 
 What the relay keeps:
 
-- For each room: the room number, its state, when it was created, and hashed (not readable) seat tokens and room key. If the host's app sent an invite key, the room also keeps its hash and the answers to "was this friend counted". Names and stamps are relayed without being stored. The same applies to moves except for the temporary Poker table described below.
+- For each room: the room number, its state, when it was created, and hashed (not readable) seat tokens and room key. If the host's app sent an invite key, the room also keeps its hash and the answers to "was this friend counted". Names and stamps are relayed without being stored. The same applies to moves except for the temporary processing in older test builds described below.
 - A room nobody connects to is deleted about 10 minutes after it was created. Otherwise it is deleted within about 30 minutes after the last person disconnects.
 - Your IP address is used for 1 minute to limit how often rooms can be created or joined, how often invitations can be checked, how often a friend can be counted, and how often a player can be removed from a room.
 - Cloudflare, which hosts the relay, processes request data such as the time, the address requested and your IP address to deliver and protect the service, under [its own privacy policy](https://www.cloudflare.com/privacypolicy/). Any request logs we can access are kept for no more than 30 days and are used only to run the service and stop abuse.
 
 We do not connect any of this to your name, Apple ID, email address or contact details, use it for advertising, or share it beyond the services described here.
 
-### Poker and room alerts by version
+### Older test builds and room alerts
 
-The App Store version 1.8.0 has neither Poker nor room alerts. In versions with Poker, both players must agree before our relay deals the cards in a two-player room. It temporarily holds the deck, both hands, actions and chip balances in memory to run the game and allow reconnection. Each phone gets its own cards and public information, including community cards, revealed hands and chip counts. It does not get the other player’s hidden cards or the undealt deck.
+App Store version 1.8.0 does not have room alerts. Some earlier test builds included a card game that is absent from the App Store versions of 1.8.0 and 1.9.0. In those test builds, both players must agree before our relay deals the cards in a two-player room. It temporarily holds the deck, both hands, actions and scores in memory to run the game and allow reconnection. Each phone gets its own cards and public information, including community cards, revealed hands and scores. It does not get the other player’s hidden cards or the undealt deck.
 
 The relay clears the table when a player leaves or is removed. The usual timeouts are 90 seconds for a pending offer, a disconnection or a rematch, and five minutes without progress while both players are connected in a match. We do not keep the table as a game history on the server. You can play without a room.
 
@@ -144,11 +144,11 @@ Laws in some places, such as some U.S. states, require apps to check a user's ag
 
 Nyani asks with one age boundary, 18. Depending on where you live, Apple may answer with a narrower range. Nyani turns the answer into "under 18" or "18 or older" on your iPhone and uses it only to decide whether that game needs a parent's OK. Nyani does not store your age range, does not send it to our relay server or anyone else, and does not use it for anything else.
 
-In version 1.9.0, Poker is checked separately. Minors who need parental consent cannot play Poker. Nyani cannot request that consent for Poker, and approval for another game does not carry over.
+In older test builds, the card game described above had a separate age check. Minors who needed parental consent could not play it. The app could not request that consent or use permission granted for another game.
 
-For other games that require a parent’s OK, you can ask a parent in your Family Sharing group through Apple's PermissionKit. Apple delivers the request and the parent's answer. On newer iOS versions, a parent can also say yes on your iPhone with their Screen Time passcode. If you are an adult and the rules require it, Apple shows a screen about the update once.
+For games that require a parent’s OK, you can ask a parent in your Family Sharing group through Apple's PermissionKit. Apple delivers the request and the parent's answer. On newer iOS versions, a parent can also say yes on your iPhone with their Screen Time passcode. If you are an adult and the rules require it, Apple shows a screen about the update once.
 
-For those other games, Nyani keeps only a small record on your iPhone of where this stands (a parent's OK is needed, you asked, a parent said yes, or an adult acknowledged the update). Deleting the app deletes it. Games without age restrictions do not use these checks.
+For those games, Nyani keeps only a small record on your iPhone of where this stands (a parent's OK is needed, you asked, a parent said yes, or an adult acknowledged the update). Deleting the app deletes it. Games without age restrictions do not use these checks.
 
 ## Children
 
@@ -166,9 +166,9 @@ The feedback form at https://forms.gle/GqJSQ4cF1YpSt5vx5 (choose Nyani as the ap
 
 ## Salas y avisos
 
-En la versión 1.9.0, la edad se comprueba por separado para el póker. Los menores que necesitan permiso de sus padres no pueden jugar al póker. Nyani no permite pedir ese permiso para el póker. El permiso para otro juego no se aplica al póker.
+Algunas versiones de prueba anteriores incluían un juego de cartas con una verificación de edad independiente. Los menores que necesitaban permiso de sus padres no podían jugar. La app no podía solicitar ese permiso ni usar el de otro juego.
 
-La versión 1.8.0 del App Store no incluye póker ni avisos de entrada. En las versiones con póker, cuando ambos jugadores aceptan, nuestro servidor en Cloudflare reparte las cartas. Durante la partida guarda en memoria la baraja, ambas manos, las jugadas y las fichas para gestionar el juego y permitir la reconexión. Cada celular recibe sus cartas y los datos públicos, como las cartas comunitarias, las manos reveladas y las fichas. No recibe las cartas ocultas del rival ni las que faltan por repartir.
+La versión 1.8.0 del App Store no incluye avisos de entrada. El juego de cartas mencionado no se incluye en las versiones 1.8.0 ni 1.9.0 del App Store. En esas versiones de prueba, cuando ambos jugadores aceptan, nuestro servidor en Cloudflare reparte las cartas. Durante la partida guarda en memoria la baraja, ambas manos, las jugadas y la puntuación para gestionar el juego y permitir la reconexión. Cada celular recibe sus cartas y los datos públicos, como las cartas comunitarias, las manos reveladas y la puntuación. No recibe las cartas ocultas del rival ni las que faltan por repartir.
 
 La mesa se borra si alguien sale o es expulsado. El plazo habitual es de 90 segundos para aceptar una propuesta, reconectarse o iniciar la revancha, o de cinco minutos sin avanzar si ambos siguen conectados durante la partida. El servidor no guarda la mesa como historial. También puedes jugar sin usar una sala.
 
@@ -182,7 +182,7 @@ Puedes desactivar Room arrivals en Settings → Notifications o apagar las notif
 
 ## 日本語
 
-最終更新日: 2026-12-18
+最終更新日: 2026-12-21
 
 Nyani は猫と遊ぶ 2 人用のボードゲーム集です。アカウントもサインインもなく、広告もトラッキングもありません。何が iPhone の中に残り、何が外へ出て、どのくらいの期間残るのかを、項目ごとに書きます。
 
@@ -235,16 +235,16 @@ Nyani 1.4.1 からは、利用規約とプライバシーポリシーへの同�
 
 中継が持つもの:
 
-- 部屋ごとに、部屋の番号・状態・作った時刻と、席の札と部屋の鍵のハッシュ（元に戻せない形）。部屋主のアプリが招待の鍵を送ったときは、そのハッシュと、友だちを数えたかどうかの答えも持ちます。名前とスタンプは受け渡すだけで、保存しません。対局の手も、下記のポーカーの一時処理を除いて保存しません。
+- 部屋ごとに、部屋の番号・状態・作った時刻と、席の札と部屋の鍵のハッシュ（元に戻せない形）。部屋主のアプリが招待の鍵を送ったときは、そのハッシュと、友だちを数えたかどうかの答えも持ちます。名前とスタンプは受け渡すだけで、保存しません。対局の手も、下記の旧テスト版での一時処理を除いて保存しません。
 - 誰もつながらなかった部屋は、作ってから約 10 分で消えます。それ以外の部屋は、最後の人が切れてから約 30 分以内に消えます。
 - IP アドレスは、部屋を作る・入る回数、招待を問い合わせる回数、友だちを数える回数、部屋から相手を退出させる回数を制限するために、1 分間だけ使います。
 - 中継を動かしている Cloudflare は、サービスを届けて守るために、時刻・宛先・IP アドレスなどのリクエストの情報を、[Cloudflare 自身のプライバシーポリシー](https://www.cloudflare.com/ja-jp/privacypolicy/) に沿って扱います。私たちが見られるリクエストの記録は 30 日以内とし、サービスを動かすことと悪用を止めることにだけ使います。
 
 これらを、あなたの名前・Apple ID・メールアドレス・連絡先と結びつけたり、広告に使ったり、ここで説明するサービス以外に渡したりすることはありません。
 
-#### ポーカーと入室通知の版ごとの違い
+#### 旧テスト版の処理と入室通知
 
-App Store 版 1.8.0 にはポーカーも入室通知もありません。ポーカーを遊べる版の 2 人部屋では、両者が同意すると、中継が札を配ります。試合を進め、再接続できるように、山札、双方の手札、操作、持ち点をメモリに一時的に置きます。各端末には本人の手札と、場の札、公開された手札、持ち点などの公開情報を送ります。相手の伏せ札と未配布の札は送りません。
+App Store 版 1.8.0 には入室通知がありません。以前の一部のテスト版には、App Store 版 1.8.0 と 1.9.0 には含まれないカードゲームがありました。このゲームの 2 人部屋では、両者が同意すると、中継が札を配ります。試合を進め、再接続できるように、山札、双方の手札、操作、持ち点をメモリに一時的に置きます。各端末には本人の手札と、場の札、公開された手札、持ち点などの公開情報を送ります。相手の伏せ札と未配布の札は送りません。
 
 退室や参加者の退出処理で卓を消します。提案中、切断後、再戦待ちは約 90 秒、両者が接続中の対戦では進行がないまま約 5 分で卓を閉じます。卓を対戦履歴として中継に保存しません。部屋を使わずに遊ぶこともできます。
 
@@ -319,9 +319,9 @@ Apple は開発者に、ダウンロード数などの集計と、iPhone の設�
 
 Nyani が尋ねる境目は 18 歳の 1 つだけです。お住まいの地域によっては、Apple がもっと細かい範囲で答えることがあります。Nyani は答えを iPhone の中で「18 歳未満」か「18 歳以上」かに直し、そのゲームにおうちの人の OK が要るかを決めるためにだけ使います。年齢の範囲は保存せず、私たちの中継サーバーにもほかの誰にも送らず、ほかの目的にも使いません。
 
-1.9.0のポーカーでは、年齢に関する条件を個別に確認します。保護者の同意が必要な未成年の方はポーカーを遊べません。ポーカーの同意を依頼する機能がなく、ほかのゲームで得た同意も引き継ぎません。
+上記の旧テスト版のカードゲームでは年齢の条件を個別に確認していました。保護者の同意が必要な未成年の方は遊べず、同意を依頼したり、他のゲームで得た同意を使ったりすることもできませんでした。
 
-ポーカー以外でおうちの人の OK が要るゲームでは、Apple の PermissionKit を使って、ファミリー共有の保護者に頼めます。頼みと保護者の答えを届けるのは Apple です。新しい iOS では、保護者がスクリーンタイムのパスコードを入れて、その場で認めることもできます。あなたが大人で、決まりがそれを求めるときは、Apple が変更の知らせの画面を 1 度出します。
+おうちの人の OK が要るゲームでは、Apple の PermissionKit を使って、ファミリー共有の保護者に頼めます。頼みと保護者の答えを届けるのは Apple です。新しい iOS では、保護者がスクリーンタイムのパスコードを入れて、その場で認めることもできます。あなたが大人で、決まりがそれを求めるときは、Apple が変更の知らせの画面を 1 度出します。
 
 この場合に Nyani が iPhone の中に残すのは、いまの状態を表す小さな記録（おうちの人の OK が要る、頼んだ、おうちの人が認めた、大人が変更の知らせを確かめた）だけです。アプリを削除すると消えます。年齢制限のないゲームではこうした確認をしません。
 

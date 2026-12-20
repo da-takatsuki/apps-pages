@@ -9,12 +9,12 @@ title: Nyani Support
 
 Nyani 1.8.0 has 32 games. You can always play 13 for free. The other 19 are included in Nyani Plus. Today’s pick opens one Plus game for the day, excluding Cat Survivor.
 
-**What changes in 1.9.0?** This version is in preparation. The three new games are not in 1.8.0. Hex will always be free. Toy Soccer and Poker will be included in Plus. That brings the total to 35 games, with 14 always free and 21 included in Plus. Poker depends on the App Store region and age checks. In 1.9.0, minors who need parental consent cannot play Poker, even with Plus or free access. Nyani cannot request that consent for Poker. Approval for another game does not carry over. Chips are points for one match and cannot be bought or redeemed.
+**What changes in 1.9.0?** This update is in preparation. It adds two games to the 1.8.0 lineup. Hex is always free. Toy Soccer is included in Plus. That brings the total to 34 games, with 14 always free and 20 included in Plus.
 
 **Game access without a subscription**
 
 - In both versions, Cat Survivor has a separate 168-hour window from your first App Store acquisition on iOS 16 or later, or your first installation on this device on iOS 15. If both the device record and installation date are missing on iOS 15, the first launch is used. Updating does not restart it. If the window ends or the date cannot be verified, you need Plus.
-- In 1.9.0, Toy Soccer and Poker share 168 hours. If there is a record of previous use on this device, the clock starts when you first open 1.9.0 or later. Otherwise it starts at the estimated time of installation, or first launch if that time is unavailable. After that, play with Plus or on the day the game is Today’s pick.
+- In 1.9.0, Toy Soccer is free for 168 hours. If there is a record of previous use on this device, the clock starts when you first open 1.9.0 or later. Otherwise it starts at the estimated time of installation, or first launch if that time is unavailable. After that, play with Plus or on the day the game is Today’s pick.
 
 These windows do not start a subscription or use up your subscription trial.
 
@@ -105,12 +105,12 @@ Nyani 1.8.0は32作です。いつでも無料が13作、Nyani Plusの対象が1
 
 **準備中の1.9.0では何が変わりますか**
 
-1.8.0にはない新作が3つ加わります。ヘックスはいつでも無料、トイサッカーとポーカーはPlus対象です。合計35作で、いつでも無料が14作、Plus対象が21作です。ポーカーにはApp Storeの地域や年齢による制限があり、保護者の同意が必要な未成年の方は、無料期間中もPlus加入中もポーカーを遊べません。1.9.0ではポーカーの同意を依頼する機能がなく、ほかのゲームで得た同意も引き継ぎません。チップは対局中だけの点数で、購入や換金はできません。
+1.8.0に新作が2つ加わります。ヘックスはいつでも無料、トイサッカーはPlus対象です。合計34作で、いつでも無料が14作、Plus対象が20作です。
 
 **購読しなくても遊べる期間**
 
 - 猫サバイバーは両バージョンとも、iOS 16以降はApp Storeでの初回取得、iOS 15はこの端末への初回インストールから168時間です。iOS 15で記録もインストール日時もない場合は初回起動から数えます。更新では延長されません。期間後や日時を確認できない場合はPlusが必要です。
-- 1.9.0のトイサッカーとポーカーは共通で168時間です。この端末に以前の利用記録がある場合は、1.9.0以降を初めて開いたときからです。記録がなければインストール相当の時刻から、その時刻が分からなければ初回起動から数えます。期間後はPlusか「今日の1本」の対象日に遊べます。
+- 1.9.0のトイサッカーは168時間無料です。この端末に以前の利用記録がある場合は、1.9.0以降を初めて開いたときからです。記録がなければインストール相当の時刻から、その時刻が分からなければ初回起動から数えます。期間後はPlusか「今日の1本」の対象日に遊べます。
 
 これらの期間が始まっても自動で購読が始まることはなく、購読のお試しを使ったことにもなりません。
 
@@ -201,12 +201,12 @@ Nyani にアカウントはなく、広告もトラッキングもありませ�
 
 Nyani 1.8.0 incluye 32 juegos. Hay 13 siempre gratis y 19 con Nyani Plus. Cada día, Today’s pick te permite jugar gratis uno de los títulos de Plus, excepto Cat Survivor. La app está disponible en japonés e inglés.
 
-**¿Qué cambia en la versión 1.9.0?** Esta versión está en preparación. Hex será siempre gratis y Toy Soccer y Poker formarán parte de Plus. Estos tres juegos no están en 1.8.0. Habrá 35 en total, 14 siempre gratis y 21 con Plus. Poker tiene restricciones por región del App Store y edad. En 1.9.0, los menores que necesitan permiso de sus padres no pueden jugar Poker, ni con Plus ni durante el acceso gratuito. Nyani no permite pedir ese permiso para Poker. El permiso para otro juego no se aplica a Poker. Las fichas solo cuentan en esa partida. No se compran ni se canjean por dinero.
+**¿Qué cambia en la versión 1.9.0?** Estamos preparando dos juegos nuevos que no están en la versión 1.8.0. Hex será siempre gratis y Toy Soccer formará parte de Plus. Habrá 34 juegos en total, 14 siempre gratis y 20 con Plus.
 
 ### ¿Cuándo puedo jugar sin suscribirme?
 
 - En ambas versiones, Cat Survivor tiene un periodo de 168 horas desde la primera adquisición en el App Store en iOS 16 o posterior, o desde la primera instalación en este dispositivo en iOS 15. Si en iOS 15 faltan el registro y la fecha de instalación, se usa el primer inicio. Una actualización no reinicia el periodo. Si ya terminó o no se puede verificar la fecha, necesitas Plus.
-- En 1.9.0, Toy Soccer y Poker comparten 168 horas de acceso gratuito. Si ya usaste Nyani en este dispositivo y hay un registro, empiezan cuando abres la versión 1.9.0 o posterior por primera vez. Si no hay registro, se cuentan desde la hora estimada de instalación o, si se desconoce, desde el primer inicio. Después puedes jugar con Plus o cuando el juego sea la selección del día.
+- En 1.9.0, Toy Soccer incluye 168 horas de acceso gratuito. Si ya usaste Nyani en este dispositivo y hay un registro, empiezan cuando abres la versión 1.9.0 o posterior por primera vez. Si no hay registro, se cuentan desde la hora estimada de instalación o, si se desconoce, desde el primer inicio. Después puedes jugar con Plus o cuando el juego sea la selección del día.
 
 Estos periodos no inician una suscripción ni consumen la prueba de una suscripción.
 
