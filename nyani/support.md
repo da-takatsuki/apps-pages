@@ -32,7 +32,7 @@ Pick a game, tap Play, then "On this phone". Sit face to face, or pass the phone
 
 ### How do we play on two phones?
 
-On one phone, pick a game and choose "In a room". The other player taps "Rooms" in the bottom menu (in older versions, "Join a room" on the home screen) and types the 6-digit number or scans the QR code. Both phones need an internet connection and the same version of Nyani.
+On one phone, pick a game and choose "In a room". The other player taps "Rooms" in the bottom menu (in older versions, "Join a room" on the home screen) and types the 6-digit number or scans the QR code. Both phones need an internet connection and the same version of Nyani. If the versions differ, Nyani shows a screen telling you who needs to update. Older versions don't have this screen.
 
 ### What does the other player see in a room?
 
@@ -45,6 +45,10 @@ Open the menu during the game. The host can remove a player, and that player can
 ### Can I play alone?
 
 Yes. Choose "With a neighbor cat" and play against Kitten (easy), Stray (normal) or Boss Cat (hard). No internet connection is needed.
+
+### What are online rankings?
+
+In versions with online rankings, choose "Online" in Cat Tiles, 2048, Solitaire or Cat Bubbles to compare your best score with other players. Your name, title and best score appear in that game's ranking, and people around the world who also chose "Online" in that game can see them. To delete them, open Settings and tap "Delete ranking records". Deleting the app does not remove them. If you don't want to appear, choose "Offline". Tap a name in the ranking to report it or hide it on your iPhone. The [Privacy Policy](privacy-policy.html#online-rankings) explains what is sent and how long it is kept.
 
 ### Where is my record?
 
@@ -93,7 +97,7 @@ Nyani is free to download. Nyani Plus, Shop items and treats are sold by Apple, 
 
 ## Privacy
 
-Nyani has no account, no ads and no tracking. Our relay server keeps short-lived room records and a record of invites.
+Nyani has no account, no ads and no tracking. Our relay server keeps short-lived room records and a record of invites. If you choose Online in a ranked game, our ranking server keeps your name, title and best score.
 
 In Nyani 1.4.1 and later, if you have not already made a choice, Nyani asks whether you want to share play counts after you accept the Terms of Use and Privacy Policy. If you opt in, our relay counts completed games by game, play mode and date. Your previous choice is kept. You can stop sharing at any time under Settings → Privacy Policy → Stop sharing play counts. In 1.4.0, use the play-count switch in Settings. The [Privacy Policy](privacy-policy.html) explains what we send and how long we keep it.
 
@@ -128,7 +132,7 @@ Nyani 1.8.0は32作です。いつでも無料が13作、Nyani Plusの対象が1
 
 #### 2 台で遊ぶには
 
-片方の iPhone でゲームを選び「部屋で」を選びます。もう片方は下のメニューの「部屋」（前の版はホームの「部屋に入る」）から 6 桁の番号を打つか、QR コードを読みます。2 台ともインターネットにつながっていて、同じバージョンの Nyani にしてください。
+片方の iPhone でゲームを選び「部屋で」を選びます。もう片方は下のメニューの「部屋」（前の版はホームの「部屋に入る」）から 6 桁の番号を打つか、QR コードを読みます。2 台ともインターネットにつながっていて、同じバージョンの Nyani にしてください。バージョンが違うと、だれの更新が必要かを知らせる画面が出ます（古い版の Nyani では出ません）。
 
 #### 部屋で相手に見えるもの
 
@@ -141,6 +145,10 @@ Nyani 1.8.0は32作です。いつでも無料が13作、Nyani Plusの対象が1
 #### ひとりでも遊べますか
 
 遊べます。「近所の猫と」を選ぶと、こねこ（よわい）・のらねこ（ふつう）・ボスねこ（つよい）と対局できます。インターネットはいりません。
+
+#### オンラインのランキングとは
+
+オンラインのランキングがある版で、ねこタイル、2048、ソリティア、ねこしゃぼんの「オンライン」を選ぶと、ほかの人と最高点を競えます。名前、二つ名、最高点がそのゲームのランキングに載り、同じゲームで「オンライン」を選んだ世界中の人に見えます。載った記録は「設定」の「ランキングの記録を削除」で消せます。アプリを削除しただけでは消えません。載せたくないときは「オフライン」を選んでください。ランキングで名前を押すと、その名前を通報したり、自分の iPhone で隠したりできます。送る内容と残す期間は[プライバシーポリシー](privacy-policy.html#オンラインのランキング)をご覧ください。
 
 #### 成績はどこに残りますか
 
@@ -189,7 +197,7 @@ Nyani のダウンロードは無料です。Nyani Plus、ストアの品、お�
 
 ### プライバシー
 
-Nyani にアカウントはなく、広告もトラッキングもありません。中継サーバーには、部屋の短い期間の記録と、招待の記録が残ります。
+Nyani にアカウントはなく、広告もトラッキングもありません。中継サーバーには、部屋の短い期間の記録と、招待の記録が残ります。ランキングのあるゲームで「オンライン」を選ぶと、名前、二つ名、最高点がランキングのサーバーに残ります。
 
 どのゲームがどれだけ遊ばれているかを知るため、Nyani 1.4.1 以降では利用規約とプライバシーポリシーへの同意後、集計への協力をまだ選んでいない方にお尋ねします。「協力する」を選ぶと、決着した局のゲーム、遊び方、日付を中継で数えます。以前選んだ設定は引き継がれます。「設定 → プライバシーポリシー → 集計への協力を停止」からいつでも停止できます。1.4.0 では設定の「遊ばれ方の集計に協力する」を使います。送る項目と保存期間は[プライバシーポリシー](privacy-policy.html)をご覧ください。
 

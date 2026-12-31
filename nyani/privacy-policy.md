@@ -5,9 +5,9 @@ title: Nyani Privacy Policy
 
 # Nyani Privacy Policy
 
-Last updated: 2026-12-21
+Last updated: 2026-12-31
 
-[日本語はこちら](#日本語) · [Español: salas y avisos](#salas-y-avisos)
+[日本語はこちら](#日本語) · [Español: salas, avisos y clasificaciones](#salas-avisos-y-clasificaciones)
 
 Nyani is a set of two-player board games with cats. It has no account and no sign-in, it shows no ads, and it does not track you. This page explains, item by item, what stays on your iPhone, what leaves it, and how long anything is kept.
 
@@ -18,6 +18,8 @@ Nyani is published by Daiki Takatsuki. Contact: the feedback form at https://for
 - Your cat, your name and title, your game records and your settings are stored on your iPhone.
 - Nyani asks the App Store whether you own Nyani Plus and which Shop items you have bought, and asks our relay server how your invitations are going (see "Invite friends, get Plus"). Starting with version 1.4, you can also choose to share play counts when playing on one phone or against a neighbor cat.
 - Rooms (two phones) pass game messages through our small relay server so the two phones can reach each other. **In a room, your name is sent to the other player** after Nyani checks it against the name rules and masks inappropriate words. The relay passes it on and does not store it.
+- In versions with online rankings, choosing Online shows your name, title and best score to people around the world who also chose Online in that game. Our ranking server keeps them (see "Online rankings").
+- In versions with Popular on Home, Nyani may contact our relay while Home is visible to update the list (see "Popular games on Home").
 - The relay keeps short-lived room records and invitation records to run the service and prevent abuse. If you opt in to sharing play counts, the relay counts how often each game is played.
 - Nyani Plus, Shop items and the treats are sold by Apple. Nyani only learns what you own.
 - There is no analytics SDK, no crash-reporting SDK, no advertising and no tracking.
@@ -33,15 +35,41 @@ Nyani is published by Daiki Takatsuki. Contact: the feedback form at https://for
 - Small markers so the same notice is not shown twice (for example, that you have already seen the Plus offer or a thank-you for an invitation).
 - A copy of how your invitations are going: the number of friends counted and the offer codes given to you.
 - The invite key (see "Invite friends, get Plus"), kept in the iPhone Keychain.
+- For online rankings: your participation number, a best score waiting to be sent with its name and title, and the names you chose to hide.
+- The order of games in Popular on Home and the time of the next update.
+- If you share Nyani on social media for a Kitty Ticket: whether you received the ticket and which game you used it on. Nyani keeps this in the iPhone Keychain.
 - For games that raised Nyani's age rating: whether a parent's OK is needed, whether you asked, whether a parent said yes, or whether an adult acknowledged the update. Not your age or age range.
 
-Deleting the app deletes all of this except the invite key, which iOS keeps in the Keychain.
+Deleting the app deletes all of this except the invite key and the Kitty Ticket record, which iOS keeps in the Keychain. It does not remove your name or score from online rankings.
 
 ## Optional play counts
 
 Starting with Nyani 1.4.1, after you accept the Terms of Use and Privacy Policy, Nyani asks whether you want to share play counts if you have not already made that choice. Sharing is optional, and your previous choice is kept when you update. When a game finishes after you opt in, Nyani sends our relay the game, play mode and date it finished (Japan time). It also sends a new random value for that game so a retry counts only once. For room games, only the host’s phone sends a count, and only if the host has opted in. Play counts do not include names, device IDs, room codes or results.
 
 We use daily totals for the past 90 days to see how often each game is played in each mode. The random value expires seven days after receipt and is removed during the next daily cleanup. Cloudflare uses the connection’s IP address to deliver requests and limit their frequency. Our play-count database does not store IP addresses. Nyani only sends play counts after you opt in. If your phone is offline, it saves pending counts until it can retry. In 1.4.1, you can stop sharing at any time under Settings → Privacy Policy → Stop sharing play counts. In 1.4.0, use the play-count switch in Settings. Stopping sharing clears pending counts. Nyani does not send your past game records.
+
+## Online rankings
+
+This section applies to versions of Nyani that have online rankings.
+
+In Cat Tiles, 2048, Solitaire and Cat Bubbles, you can choose Online to compare your best score with other players. It is optional. Scores you get Offline are not sent.
+
+- Other players see your name and title from Profile, your best score in that game and your rank. Anyone who chose Online in the same game, in any country, can see them. The name and title are the ones you had when you started playing Online. If you change your profile later, the ranking keeps the old ones until you beat your best score.
+- When you play Online, Nyani sends the game, your score, your name and title, and your participation number (a number the server makes when you join) to our ranking server on Cloudflare Workers. It also sends a proof signed by Apple that your copy of Nyani came from the App Store or TestFlight. Once you have chosen Online in a game, opening its ranking also sends the game, your participation number and the proof.
+- Nyani checks your name against the name rules before sending it, and the server checks it again. You can't play Online with a name that breaks the rules.
+- For each game, the server keeps an ID made from the identifier in Apple's proof and a secret key (so that each person has one place), your participation number, your best score, the name and title shown with it, the time of your last request to the minute, and the number of requests in that minute (to limit abuse). If we take a name down, we also keep an ID for that person so that their name stays off that game's ranking.
+- The server does not keep Apple's proof, your moves or your lower scores. Cloudflare uses your IP address to deliver requests. The ranking records do not include IP addresses.
+- We keep these records for as long as the ranking runs. To delete them, open Settings in Nyani, tap "Delete ranking records" and confirm. This deletes your records from the rankings of all four games. If we took your name down, we keep the ID that keeps it off the ranking. If you play Online again, your new score appears.
+- Deleting Nyani does not delete these records. Delete them in Settings before you delete Nyani. If you have already deleted Nyani, install it again with the same Apple Account and delete them in Settings. If you don't want your name and score shown, play Offline.
+- Tap a name in a ranking to report it or to hide it on your iPhone. We take down names that break the rules.
+
+## Popular games on Home
+
+This section applies to versions of Nyani that show Popular on Home.
+
+We also use shared play counts to rank games in Popular on Home. We count completed games over the previous seven full days in Japan, separately for the App Store and TestFlight versions. The relay returns the order of the games without showing play counts.
+
+After you accept the terms and privacy policy, Nyani may contact our relay while Home is visible to refresh Popular, even if you decline or stop sharing play counts. The request indicates whether you use the App Store or TestFlight version. It includes no play history, player ID or device ID. Cloudflare uses your IP address to deliver the response. Nyani saves the order and the next refresh time on your phone for each version.
 
 ## Rooms (playing on two phones)
 
@@ -122,7 +150,7 @@ Purchases are handled by Apple. Nyani never sees your payment details. It only l
 
 ## No third parties in the app
 
-Nyani uses its own relay for optional play counts. It contains no third-party analytics SDK and no advertising, crash-reporting or tracking code.
+Nyani uses its own servers for optional play counts, Popular and online rankings. It contains no third-party analytics SDK and no advertising, crash-reporting or tracking code.
 
 ## If you contact us
 
@@ -130,13 +158,15 @@ The feedback form is a Google Form. It does not ask for your name or email addre
 
 If you report a player from a room, the form opens with the room number, that player's name (or title, if no name was shown), their cat and the time already filled in, so we can look into it. Your own name is not included. You can see and change it before you send. We use reports only to deal with abuse, and delete them when they are no longer needed for that.
 
+If you report a name from a ranking, the form opens with the game, rank, name, title, score and time already filled in. You can see and change it before you send. We use and delete these reports in the same way as reports from a room.
+
 ## What Apple tells us
 
 Apple gives developers aggregated reports, such as downloads, and crash reports from people who chose to share them with developers in their iPhone settings. These do not identify you to us.
 
 ## Your choices
 
-You can play without rooms. Sharing play counts is optional for every play mode. In 1.4.1, you can stop sharing at any time under Settings → Privacy Policy → Stop sharing play counts. In 1.4.0, use the play-count switch in Settings. If you don't want your name shown in a room, change it on your profile before you join. Deleting the app removes everything stored on it except the invite key in the Keychain.
+You can play without rooms. Sharing play counts is optional for every play mode. In 1.4.1, you can stop sharing at any time under Settings → Privacy Policy → Stop sharing play counts. In 1.4.0, use the play-count switch in Settings. If you don't want your name shown in a room, change it on your profile before you join. If you don't want your name and best score shown in a ranking, play Offline. To delete ranking records, open Settings and tap "Delete ranking records". Deleting the app removes everything stored on your iPhone except the invite key and the Kitty Ticket record in the Keychain. It does not remove your name or score from online rankings.
 
 ## Age checks for games with a higher age rating
 
@@ -152,7 +182,7 @@ For those games, Nyani keeps only a small record on your iPhone of where this st
 
 ## Children
 
-Nyani does not ask anyone, including children, for a real name, email address, phone number or location. The name you enter is a nickname kept on your iPhone; in a room it is shown to the other player after the name check, and the relay does not store it. The relay uses the one-way hash of the invite key for invitations and keeps the short-lived room records described above. If play counts are turned on, the relay also temporarily keeps a random value for each reported game. This value does not identify a child or their device.
+Nyani does not ask anyone, including children, for a real name, email address, phone number or location. The name you enter is a nickname kept on your iPhone; in a room it is shown to the other player after the name check, and the relay does not store it. If you choose Online in a ranked game, other players see the nickname with your title and best score, and our ranking server keeps it. The relay uses the one-way hash of the invite key for invitations and keeps the short-lived room records described above. If play counts are turned on, the relay also temporarily keeps a random value for each reported game. This value does not identify a child or their device.
 
 ## Changes to this policy
 
@@ -164,7 +194,7 @@ The feedback form at https://forms.gle/GqJSQ4cF1YpSt5vx5 (choose Nyani as the ap
 
 ---
 
-## Salas y avisos
+## Salas, avisos y clasificaciones
 
 Algunas versiones de prueba anteriores incluían un juego de cartas con una verificación de edad independiente. Los menores que necesitaban permiso de sus padres no podían jugar. La app no podía solicitar ese permiso ni usar el de otro juego.
 
@@ -180,9 +210,27 @@ El destino se conserva con la conexión para un solo aviso durante los primeros 
 
 Puedes desactivar Room arrivals en Settings → Notifications o apagar las notificaciones de Nyani en iOS. Al volver a la app o salir de la sala se solicita la cancelación. El envío o la cancelación pueden fallar y no se pueden retirar avisos ya enviados a Apple.
 
+### Clasificaciones en línea
+
+En las versiones de Nyani con clasificaciones en línea, Cat Tiles, 2048, Solitaire y Cat Bubbles te permiten elegir Online para comparar tu mejor puntuación con la de otras personas. Es opcional. Las puntuaciones que consigues en Offline no se envían.
+
+Quienes eligen Online en el mismo juego, desde cualquier país, pueden ver tu nombre, tu título, tu mejor puntuación y tu posición. El nombre y el título son los que tenías al empezar a jugar en Online y no cambian hasta que superas tu mejor puntuación.
+
+Al jugar en Online, Nyani envía a nuestro servidor en Cloudflare el juego, la puntuación, el nombre, el título, un número de participación y una prueba firmada por Apple de que tu copia procede del App Store o de TestFlight. Después de elegir Online en un juego, al abrir su clasificación también se envían el juego, el número de participación y la prueba.
+
+Por cada juego, el servidor guarda un identificador creado con esa prueba y una clave secreta, el número de participación, la mejor puntuación con su nombre y título, la hora de la última solicitud (con precisión de minutos) y el número de solicitudes en ese minuto para evitar abusos. Si retiramos un nombre, también guardamos un identificador de esa persona para que su nombre no vuelva a aparecer en esa clasificación. No guarda la prueba de Apple, tus jugadas ni las puntuaciones más bajas. Los registros de la clasificación no incluyen direcciones IP.
+
+Los datos se conservan mientras exista la clasificación. Para eliminarlos, abre Settings en Nyani, toca Delete ranking records y confirma. Se borran tus registros de las clasificaciones de los cuatro juegos. Si retiramos tu nombre, conservamos el identificador que evita que vuelva a aparecer. Borrar la app no elimina los datos. Si ya la borraste, instálala de nuevo con la misma Cuenta de Apple y elimínalos en Settings. Si no quieres que aparezcan, juega en Offline. Toca un nombre en la clasificación para denunciarlo u ocultarlo en tu iPhone.
+
+### Juegos populares en la pantalla de inicio
+
+En las versiones que muestran los juegos populares en la pantalla de inicio, también usamos los recuentos compartidos para ordenarlos. Contamos las partidas terminadas en los siete días completos anteriores según la hora de Japón, por separado para las versiones de App Store y TestFlight. El servidor devuelve el orden de los juegos sin publicar las cifras.
+
+Después de aceptar las condiciones y la política de privacidad, Nyani puede conectarse a nuestro servidor mientras se muestra la pantalla de inicio para actualizar el orden, incluso si decides no compartir los recuentos o dejas de hacerlo. La solicitud indica si usas la versión de App Store o TestFlight. No incluye tu historial de juego ni identificadores de jugador o dispositivo. Cloudflare usa tu dirección IP para entregar la respuesta. Nyani guarda en tu teléfono el orden y la hora de la próxima actualización por separado para cada versión.
+
 ## 日本語
 
-最終更新日: 2026-12-21
+最終更新日: 2026-12-31
 
 Nyani は猫と遊ぶ 2 人用のボードゲーム集です。アカウントもサインインもなく、広告もトラッキングもありません。何が iPhone の中に残り、何が外へ出て、どのくらいの期間残るのかを、項目ごとに書きます。
 
@@ -193,6 +241,8 @@ Nyani の提供者は Daiki Takatsuki です。連絡先: フォーム https://f
 - 選んだ猫、名前と二つ名、対局の成績、設定は、iPhone の中に置きます。
 - Nyani は、App Store に Nyani Plus とストアの品を持っているかを確かめ、私たちの中継サーバーに招待の進み具合を問い合わせます（「友だちを誘って Plus」を見てください）。1.4 からは、1 台で遊ぶときも近所の猫（コンピューター）と遊ぶときも、任意で対局数の集計に協力できます。
 - 部屋（2 台で遊ぶ）では、2 台がつながるために、私たちの小さな中継サーバーを通して対局の文を受け渡します。**部屋では、あなたの名前を相手に送ります。** 送る前に名前の決まりに通し、不適切な語は伏せ字にします。中継は名前を相手に届け、保存しません。
+- オンラインのランキングがある版で「オンライン」を選ぶと、名前、二つ名、最高点が、同じゲームで「オンライン」を選んだ世界中の人に見えます。これらは私たちのランキングのサーバーに残ります（「オンラインのランキング」を見てください）。
+- ホームに「人気」が出る版では、その並びを更新するため、ホームの表示中に私たちの中継に接続することがあります（「ホームの人気のゲーム」を見てください）。
 - 中継には、サービスの運用と悪用の防止に使う短い期間の部屋の記録と、招待の記録が残ります。対局数の集計への協力を選ぶと、中継でゲームごとに遊ばれた回数を数えます。
 - Nyani Plus、ストアの品、応援のおやつを販売するのは Apple です。Nyani が知るのは、何を持っているかだけです。
 - 分析・クラッシュ報告・広告・トラッキングのための SDK は入っていません。
@@ -208,15 +258,41 @@ Nyani の提供者は Daiki Takatsuki です。連絡先: フォーム https://f
 - 同じ知らせを 2 度出さないための小さな印（Plus の案内や、招待のお礼をもう見たか、など）。
 - 招待の進み具合の写し（数えた友だちの人数と、あなたに渡されたオファーコード）。
 - 招待の鍵（「友だちを誘って Plus」を見てください）。iPhone のキーチェーンに置きます。
+- オンラインのランキングの参加番号、送信を待っている最高点とその名前・二つ名、隠すことにした名前。
+- ホームの「人気」の並びと、次に更新する時刻。
+- Nyani を SNS で紹介するともらえる、にゃんこチケットの記録（受け取ったか、どのゲームに使ったか）。iPhone のキーチェーンに置きます。
 - Nyani の年齢区分を上げたゲームについて、おうちの人の OK が要るか、頼んだか、おうちの人が認めたか、大人が変更の知らせを確かめたか。年齢や年齢の範囲は置きません。
 
-アプリを削除すると、キーチェーンにある招待の鍵のほかは、すべて消えます。招待の鍵は iOS がキーチェーンに残します。
+アプリを削除すると、キーチェーンにある招待の鍵とにゃんこチケットの記録のほかは、すべて消えます。この 2 つは iOS がキーチェーンに残します。ランキングに出した名前と得点は、アプリを削除しても消えません。
 
 ### 任意の対局数集計
 
 Nyani 1.4.1 からは、利用規約とプライバシーポリシーへの同意後、集計への協力をまだ選んでいない方に、協力するかどうかをお尋ねします。協力は任意で、以前選んだ設定は引き継がれます。「協力する」を選ぶと、その後に決着した局について、ゲームの種類、遊び方、決着した日（日本時間）を私たちの中継サーバーに送ります。同じ局を再送したときに一度だけ数えるため、局ごとに作る乱数も送ります。部屋で遊ぶ場合は、協力を選んだ部屋主の端末から送ります。この集計に名前、端末 ID、部屋番号、勝敗は含めません。
 
 ゲームごとにどの遊び方で何局遊ばれたかを知るため、直近 90 日分の日別件数を集計します。乱数は受信から 7 日で期限が切れ、その後の日次処理で消します。Cloudflare は通信と送信回数の制限に IP アドレスを使います。対局数の台帳に IP アドレスは保存しません。協力を選ぶまで、集計用のデータは送られません。通信できないときは端末に一時保存します。1.4.1 では「設定 → プライバシーポリシー → 集計への協力を停止」からいつでも停止できます。1.4.0 では設定の「遊ばれ方の集計に協力する」を切り替えます。協力を停止すると送信待ちの局を消します。過去の成績をさかのぼって送ることはありません。
+
+### オンラインのランキング
+
+オンラインのランキングがある版の Nyani についての説明です。
+
+ねこタイル、2048、ソリティア、ねこしゃぼんでは、「オンライン」を選ぶと、ほかの人と最高点を競えます。選ぶかどうかは自由です。「オフライン」で遊んだ得点は送りません。
+
+- ほかの人に見えるのは、プロフィールの名前と二つ名、そのゲームの最高点、順位です。同じゲームで「オンライン」を選んだ人なら、どの国の人でも見られます。名前と二つ名は「オンライン」で遊び始めたときのもので、あとでプロフィールを変えても、最高点を更新するまで変わりません。
+- 「オンライン」で遊ぶと、ゲームの種類、得点、名前と二つ名、参加番号（参加したときにサーバーが作る番号）を、私たちが Cloudflare Workers で動かしているランキングのサーバーに送ります。App Store か TestFlight から入れた Nyani であることを示す、Apple の署名付きの証明も送ります。一度「オンライン」を選んだゲームでは、ランキングを開いたときにも、ゲームの種類、参加番号、証明を送ります。
+- 名前は送る前に名前の決まりに通し、サーバーでももう一度確かめます。決まりに外れる名前では「オンライン」で遊べません。
+- サーバーには、ゲームごとに、Apple の証明に入っている識別子と秘密の鍵から作った ID（1 人の順位を 1 つにするため）、参加番号、最高点、一緒に出す名前と二つ名、最後に通信した時刻（分まで）、その 1 分間の通信の回数（悪用を防ぐため）を残します。私たちが名前を外した人については、その後もランキングに名前を出さないための ID も残します。
+- Apple の証明、1 手ずつの手、最高点より低い得点は残しません。Cloudflare は通信を届けるために IP アドレスを使いますが、ランキングの記録に IP アドレスは保存しません。
+- 記録は、ランキングを続けているあいだ残します。消すには、Nyani の「設定」にある「ランキングの記録を削除」を押し、確認の窓で「削除する」を押してください。4 つのゲームのランキングから、あなたの記録がすべて消えます。私たちが名前を外した人については、名前を出さないための ID だけが残ります。もう一度「オンライン」で遊ぶと、新しい得点が載ります。
+- アプリを削除しても、ランキングの記録は消えません。アプリを削除する前に「設定」から消してください。もうアプリを削除してしまったときは、同じ Apple アカウントで入れ直すと「設定」から消せます。名前と得点を出したくないときは「オフライン」で遊んでください。
+- ランキングで名前を押すと、その名前を通報するか、自分の iPhone で隠すかを選べます。決まりに外れる名前は、私たちがランキングから外します。
+
+### ホームの人気のゲーム
+
+ホームに「人気」が出る版の Nyani についての説明です。
+
+集計にご協力いただいた対局数は「人気」の並びにも使います。日本時間の昨日までの 7 日間に決着した対局を、App Store 公開版と TestFlight 版で分けて数えます。中継はゲームの並びを返し、対局数は公開しません。
+
+規約とプライバシーポリシーに同意したあと、ホームの表示中に「人気」を更新するため中継に接続することがあります。集計への協力を断った場合や停止した場合も同じです。この問い合わせでは公開版か TestFlight 版かを伝えます。プレイ履歴、プレイヤー ID、端末 ID は送りません。Cloudflare は応答を届けるために接続元の IP アドレスを使います。受け取った並びと次の更新時刻は配布元ごとに端末に保存します。
 
 ### 部屋（2 台で遊ぶ）
 
@@ -297,7 +373,7 @@ Nyani には、友だちを誘うと Plus が無料になる仕組みがあり�
 
 ### アプリの中の第三者
 
-任意の対局数集計には Nyani の中継を使います。第三者の分析 SDK や、広告・クラッシュ報告・トラッキングのためのコードは入っていません。
+任意の対局数集計、ホームの「人気」、オンラインのランキングには、私たちが動かしているサーバーを使います。第三者の分析 SDK や、広告・クラッシュ報告・トラッキングのためのコードは入っていません。
 
 ### お問い合わせいただいたとき
 
@@ -305,13 +381,15 @@ Nyani には、友だちを誘うと Plus が無料になる仕組みがあり�
 
 部屋で相手を通報すると、調べられるよう、部屋の番号・相手の名前（名前が出ていなければ二つ名）と猫・日時が入った状態でフォームが開きます。あなたの名前は入りません。送る前に確かめて、書き換えられます。通報は悪用への対応にだけ使い、要らなくなったら消します。
 
+ランキングの名前を通報すると、ゲーム・順位・名前と二つ名・得点・日時が入った状態でフォームが開きます。送る前に確かめて、書き換えられます。使いみちと消す時期は、部屋で通報したときと同じです。
+
 ### Apple から届くもの
 
 Apple は開発者に、ダウンロード数などの集計と、iPhone の設定で開発者との共有を選んだ人のクラッシュの記録を渡します。私たちがそこからあなたを特定することはできません。
 
 ### 選べること
 
-部屋を使わずに遊ぶこともできます。対局数の集計への協力は、どの遊び方でも任意です。1.4.1 では「設定 → プライバシーポリシー → 集計への協力を停止」からいつでも停止できます。1.4.0 では設定の「遊ばれ方の集計に協力する」を使います。部屋で名前を出したくないときは、部屋に入る前にプロフィールで名前を変えてください。アプリを削除すると、キーチェーンにある招待の鍵のほかは、iPhone に置いたものがすべて消えます。
+部屋を使わずに遊ぶこともできます。対局数の集計への協力は、どの遊び方でも任意です。1.4.1 では「設定 → プライバシーポリシー → 集計への協力を停止」からいつでも停止できます。1.4.0 では設定の「遊ばれ方の集計に協力する」を使います。部屋で名前を出したくないときは、部屋に入る前にプロフィールで名前を変えてください。ランキングに名前と最高点を出したくないときは「オフライン」で遊んでください。載せた記録は「設定」の「ランキングの記録を削除」で消せます。アプリを削除すると、キーチェーンにある招待の鍵とにゃんこチケットの記録のほかは、iPhone に置いたものがすべて消えます。ランキングに出した名前と得点は消えません。
 
 ### 年齢区分を上げたゲームでの年齢の確認
 
@@ -327,7 +405,7 @@ Nyani が尋ねる境目は 18 歳の 1 つだけです。お住まいの地域�
 
 ### お子さまについて
 
-Nyani は、お子さまを含め誰にも、本名・メールアドレス・電話番号・位置情報を求めません。入力する名前はニックネームで、iPhone の中に置きます。部屋では名前の決まりに通したうえで相手に見せ、中継はそれを保存しません。中継には上に書いた短い期間の部屋の記録が残り、招待の記録には招待の鍵のハッシュを使います。対局数の集計への協力を選んだ場合は、局ごとの乱数も一時保存します。この乱数からお子さまや端末を識別することはできません。
+Nyani は、お子さまを含め誰にも、本名・メールアドレス・電話番号・位置情報を求めません。入力する名前はニックネームで、iPhone の中に置きます。部屋では名前の決まりに通したうえで相手に見せ、中継はそれを保存しません。ランキングのあるゲームで「オンライン」を選ぶと、ニックネームは二つ名と最高点と一緒にほかの人に見えるようになり、ランキングのサーバーに残ります。中継には上に書いた短い期間の部屋の記録が残り、招待の記録には招待の鍵のハッシュを使います。対局数の集計への協力を選んだ場合は、局ごとの乱数も一時保存します。この乱数からお子さまや端末を識別することはできません。
 
 ### このポリシーの変更
 
