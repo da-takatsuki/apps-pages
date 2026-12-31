@@ -9,12 +9,15 @@ title: Nyani Support
 
 Nyani 1.8.0 has 32 games. You can always play 13 for free. The other 19 are included in Nyani Plus. Today’s pick opens one Plus game for the day, excluding Cat Survivor.
 
-**What changes in 1.9.0?** This update is in preparation. It adds two games to the 1.8.0 lineup. Hex is always free. Toy Soccer is included in Plus. That brings the total to 34 games, with 14 always free and 20 included in Plus.
+**What changes in 2.0.0?** This update is in preparation. It adds seven games to the 1.8.0 lineup. Hex, Cat Tiles, 2048, Solitaire and Cat Bubbles are always free. Toy Soccer and Paint & Hide are included in Plus. That brings the total to 39 games, with 18 always free and 21 included in Plus.
+
+After you update to 2.0.0, everyone you play with in a room needs 2.0.0 or later too. Daifugo and Sevens take up to four people in a room. Other room games are for two.
 
 **Game access without a subscription**
 
 - In both versions, Cat Survivor has a separate 168-hour window from your first App Store acquisition on iOS 16 or later, or your first installation on this device on iOS 15. If both the device record and installation date are missing on iOS 15, the first launch is used. Updating does not restart it. If the window ends or the date cannot be verified, you need Plus.
-- In 1.9.0, Toy Soccer is free for 168 hours. If there is a record of previous use on this device, the clock starts when you first open 1.9.0 or later. Otherwise it starts at the estimated time of installation, or first launch if that time is unavailable. After that, play with Plus or on the day the game is Today’s pick.
+- In 2.0.0, Toy Soccer and Paint & Hide are each free for 168 hours. If there is a record of previous use on this device, the clock starts when you first open 2.0.0 or later. Otherwise it starts at the estimated time of installation, or first launch if that time is unavailable. After that, play with Plus or on the day the game is Today’s pick.
+- In 2.0.0, your first finished match in each Plus game is also free, including Cat Survivor. A match you quit does not count.
 
 These windows do not start a subscription or use up your subscription trial.
 
@@ -28,7 +31,7 @@ The form does not ask for your name or email address, so **we cannot reply to yo
 
 ### How do we play on one phone?
 
-Pick a game, tap Play, then "On this phone". Sit face to face, or pass the phone, depending on the game. In Wait & Pounce, sit side by side and each press your own side. In some games the phone shows a cover so the other player can't see your hand.
+Pick a game, tap Play, then "On this phone". Sit face to face, or pass the phone, depending on the game. In Wait & Pounce, each press your own side. Sit side by side in 1.8.0, or face to face in 2.0.0. In some games the phone shows a cover so the other player can't see your hand.
 
 ### How do we play on two phones?
 
@@ -36,7 +39,7 @@ On one phone, pick a game and choose "In a room". The other player taps "Rooms" 
 
 ### What does the other player see in a room?
 
-Your name, your title, your cat (including a coat from the Shop), its collar charm, and the accessories it wears. Before your name is sent, Nyani checks it (12 characters at most, no links, no run of 4 or more digits) and masks inappropriate words. If your name doesn't pass, the other player sees your title instead. To use a different name, change it in Profile before you join.
+Your name, your title, your cat (including one from the Shop), its collar charm, and the accessories it wears. Before your name is sent, Nyani checks it (12 characters at most, no links, no run of 4 or more digits) and masks inappropriate words. If your name doesn't pass, the other player sees your title instead. To use a different name, change it in Profile before you join.
 
 ### Someone in a room made me uncomfortable
 
@@ -44,7 +47,7 @@ Open the menu during the game. The host can remove a player, and that player can
 
 ### Can I play alone?
 
-Yes. Choose "With a neighbor cat" and play against Kitten (easy), Stray (normal) or Boss Cat (hard). No internet connection is needed.
+Yes. Choose "With a neighbor cat" and play against Kitten (easy), Stray (normal) or Boss Cat (hard). In 2.0.0, beat Boss Cat to unlock Oni Cat (hardest) in that game. In games for three or more, finish 1st. No internet connection is needed. In 2.0.0, Cat Tiles, 2048, Solitaire and Cat Bubbles are made for one player.
 
 ### What are online rankings?
 
@@ -60,7 +63,7 @@ After you finish at least one game, open "Record" in the bottom menu. Tap "..." 
 
 ### What is Nyani Plus?
 
-Plus includes all Plus games, including future additions. In supported rooms, the host’s Plus lets both players play. Access restrictions still apply.
+Plus includes all Plus games. In supported rooms, the host’s Plus lets both players play. Access restrictions still apply.
 
 - Monthly and Yearly renew automatically. The introductory trial is for eligible Apple Accounts and can be used only once across these two plans. In participating App Store regions, the yearly plan has offered a one-week trial since December 13, 2026. The monthly trial changes from three days to one week starting December 19, 2026. Timing can vary by region.
 - Forever is a one-time purchase with no automatic renewal.
@@ -77,7 +80,7 @@ In Nyani, tap Restore purchase at the bottom of the Shop or on the Plus screen, 
 
 ### What is the Shop?
 
-The Shop sells one-time cosmetic items: a coat, hats, face accessories, charms and match stamps. They change how your cat looks or add stamps. They don't unlock games.
+The Shop sells one-time cosmetic items: cats, hats, face accessories, charms and match stamps. They change how your cat looks or add stamps. They don't unlock games.
 
 ### What are treats?
 
@@ -89,7 +92,7 @@ When a friend who is new to Nyani finishes one game in a room you created, they 
 
 ### Can I turn off the sound or vibration?
 
-Yes. Settings has switches for music, sound effects and vibration, and a music volume slider. During a game, open the "..." menu. Nyani stays silent when your iPhone is in silent mode.
+Yes. Settings has switches for music, sound effects and vibration, and a music volume slider. In 2.0.0, you can also set the sound effects volume. During a game, open the "..." menu. Nyani stays silent when your iPhone is in silent mode.
 
 ## Refunds
 
@@ -107,14 +110,17 @@ In Nyani 1.4.1 and later, if you have not already made a choice, Nyani asks whet
 
 Nyani 1.8.0は32作です。いつでも無料が13作、Nyani Plusの対象が19作です。「今日の1本」では、猫サバイバーを除くPlus作品のうち毎日1作をその日だけ無料で遊べます。
 
-**準備中の1.9.0では何が変わりますか**
+**準備中の2.0.0では何が変わりますか**
 
-1.8.0に新作が2つ加わります。ヘックスはいつでも無料、トイサッカーはPlus対象です。合計34作で、いつでも無料が14作、Plus対象が20作です。
+1.8.0に新作が7つ加わります。ヘックス、ねこタイル、2048、ソリティア、ねこしゃぼんはいつでも無料で、トイサッカーとぬりかくれんぼはPlus対象です。合計39作で、いつでも無料が18作、Plus対象が21作です。
+
+2.0.0にしたあとは、部屋でいっしょに遊ぶ全員が2.0.0以降のNyaniを使う必要があります。部屋で遊べるゲームのうち、大富豪と七並べは4人まで、ほかは2人で遊べます。
 
 **購読しなくても遊べる期間**
 
 - 猫サバイバーは両バージョンとも、iOS 16以降はApp Storeでの初回取得、iOS 15はこの端末への初回インストールから168時間です。iOS 15で記録もインストール日時もない場合は初回起動から数えます。更新では延長されません。期間後や日時を確認できない場合はPlusが必要です。
-- 1.9.0のトイサッカーは168時間無料です。この端末に以前の利用記録がある場合は、1.9.0以降を初めて開いたときからです。記録がなければインストール相当の時刻から、その時刻が分からなければ初回起動から数えます。期間後はPlusか「今日の1本」の対象日に遊べます。
+- 2.0.0のトイサッカーとぬりかくれんぼは、それぞれ168時間無料です。この端末に以前の利用記録がある場合は、2.0.0以降を初めて開いたときからです。記録がなければインストール相当の時刻から、その時刻が分からなければ初回起動から数えます。期間後はPlusで、または「今日の1本」の対象日に遊べます。
+- 2.0.0では、猫サバイバーを含むどのPlus対象作品も、はじめの1局を無料で遊べます。途中でやめた局は数えません。
 
 これらの期間が始まっても自動で購読が始まることはなく、購読のお試しを使ったことにもなりません。
 
@@ -128,7 +134,7 @@ Nyani 1.8.0は32作です。いつでも無料が13作、Nyani Plusの対象が1
 
 #### 1 台で遊ぶには
 
-ゲームを選んで「遊ぶ」→「この 1 台で」。ゲームに合わせて、向かい合うか、手渡しで交代します。瞬間の見切りは横に並んで、それぞれ自分の側を押します。手札を隠すゲームでは、相手に見えないよう幕が出ます。
+ゲームを選んで「遊ぶ」→「この 1 台で」。ゲームに合わせて、向かい合うか、手渡しで交代します。瞬間の見切りでは、それぞれ自分の側を押します。1.8.0では横に並び、2.0.0では向かい合って座ります。手札を隠すゲームでは、相手に見えないよう幕が出ます。
 
 #### 2 台で遊ぶには
 
@@ -136,7 +142,7 @@ Nyani 1.8.0は32作です。いつでも無料が13作、Nyani Plusの対象が1
 
 #### 部屋で相手に見えるもの
 
-名前、二つ名、猫（ストアで買った毛色を含みます）、首輪のチャーム、猫が身に着けている小物です。名前は、送る前に決まり（12 文字まで、リンクを含まない、4 桁以上の数字が並ばない）に通し、不適切な語を伏せ字にします。決まりに外れる名前は送らず、相手には二つ名が見えます。別の名前にしたいときは、部屋に入る前にプロフィールで変えてください。
+名前、二つ名、猫（ストアで買った猫を含みます）、首輪のチャーム、猫が身に着けている小物です。名前は、送る前に決まり（12 文字まで、リンクを含まない、4 桁以上の数字が並ばない）に通し、不適切な語を伏せ字にします。決まりに外れる名前は送らず、相手には二つ名が見えます。別の名前にしたいときは、部屋に入る前にプロフィールで変えてください。
 
 #### 部屋で嫌な思いをした
 
@@ -144,7 +150,7 @@ Nyani 1.8.0は32作です。いつでも無料が13作、Nyani Plusの対象が1
 
 #### ひとりでも遊べますか
 
-遊べます。「近所の猫と」を選ぶと、こねこ（よわい）・のらねこ（ふつう）・ボスねこ（つよい）と対局できます。インターネットはいりません。
+遊べます。「近所の猫と」を選ぶと、こねこ（よわい）・のらねこ（ふつう）・ボスねこ（つよい）と対局できます。2.0.0では、ボスねこに勝つと（3人以上のゲームでは1位になると）、そのゲームで鬼ねこ（さいきょう）も選べます。インターネットはいりません。2.0.0のねこタイル、2048、ソリティア、ねこしゃぼんは、ひとり用のゲームです。
 
 #### オンラインのランキングとは
 
@@ -160,7 +166,7 @@ iPhone の中です。下のメニューの「成績」で、直近 10 局と勝
 
 #### Nyani Plus とは
 
-Plusでは、今後追加する作品も含め、Plusの対象作品をすべて遊べます。対応する部屋では部屋主がPlusなら相手も遊べます。地域や年齢などの制限はそのままです。
+Plusでは対象作品をすべて遊べます。対応する部屋では部屋主がPlusなら相手も遊べます。地域や年齢などの制限はそのままです。
 
 - 月額・年額は自動更新です。無料お試しはAppleが対象と判定した方に限り、月額・年額を合わせて1回です。対象のApp Store地域で、年額は2026年12月13日から1週間、月額は従来の3日間から2026年12月19日に1週間へ切り替わります。反映時刻は地域により異なります。
 - 「ずっと」は買い切りで、自動更新はありません。
@@ -177,7 +183,7 @@ Nyani のストアのいちばん下か、Plus の画面で「購入を復元」
 
 #### ストアとは
 
-1 回きりの購入で使える品を売っています。毛色、帽子、顔まわりの小物、チャーム、対戦スタンプです。猫の見た目が変わるか、スタンプが増えるだけで、ゲームは増えません。
+1 回きりの購入で使える品を売っています。猫、帽子、顔まわりの小物、チャーム、対戦スタンプです。猫の見た目が変わるか、スタンプが増えるだけで、ゲームは増えません。
 
 #### おやつとは
 
@@ -189,7 +195,7 @@ Nyani を初めて使う友だちが、あなたの作った部屋で 1 局を�
 
 #### 音や振動を切りたい
 
-設定に、音楽・効果音・振動の切り替えと、音楽の音量があります。対局中は「…」のメニューから開けます。iPhone が消音モードのときは鳴りません。
+設定に、音楽・効果音・振動の切り替えと、音楽の音量があります。2.0.0では効果音の音量も変えられます。対局中は「…」のメニューから開けます。iPhone が消音モードのときは鳴りません。
 
 ### 返金
 
@@ -209,18 +215,21 @@ Nyani にアカウントはなく、広告もトラッキングもありませ�
 
 Nyani 1.8.0 incluye 32 juegos. Hay 13 siempre gratis y 19 con Nyani Plus. Cada día, Today’s pick te permite jugar gratis uno de los títulos de Plus, excepto Cat Survivor. La app está disponible en japonés e inglés.
 
-**¿Qué cambia en la versión 1.9.0?** Estamos preparando dos juegos nuevos que no están en la versión 1.8.0. Hex será siempre gratis y Toy Soccer formará parte de Plus. Habrá 34 juegos en total, 14 siempre gratis y 20 con Plus.
+**¿Qué cambia en la versión 2.0.0?** Estamos preparando siete juegos nuevos que no están en la versión 1.8.0. Hex, Cat Tiles, 2048, Solitaire y Cat Bubbles serán siempre gratis. Toy Soccer y Paint & Hide formarán parte de Plus. Habrá 39 juegos en total, 18 siempre gratis y 21 con Plus.
+
+Cuando actualices a la versión 2.0.0, todas las personas de la sala también necesitarán esa versión o una posterior. Daifugo y Sevens admitirán hasta cuatro personas por sala. Los demás juegos con sala son para dos.
 
 ### ¿Cuándo puedo jugar sin suscribirme?
 
 - En ambas versiones, Cat Survivor tiene un periodo de 168 horas desde la primera adquisición en el App Store en iOS 16 o posterior, o desde la primera instalación en este dispositivo en iOS 15. Si en iOS 15 faltan el registro y la fecha de instalación, se usa el primer inicio. Una actualización no reinicia el periodo. Si ya terminó o no se puede verificar la fecha, necesitas Plus.
-- En 1.9.0, Toy Soccer incluye 168 horas de acceso gratuito. Si ya usaste Nyani en este dispositivo y hay un registro, empiezan cuando abres la versión 1.9.0 o posterior por primera vez. Si no hay registro, se cuentan desde la hora estimada de instalación o, si se desconoce, desde el primer inicio. Después puedes jugar con Plus o cuando el juego sea la selección del día.
+- En 2.0.0, Toy Soccer y Paint & Hide incluyen 168 horas de acceso gratuito cada uno. Si ya usaste Nyani en este dispositivo y hay un registro, empiezan cuando abres la versión 2.0.0 o posterior por primera vez. Si no hay registro, se cuentan desde la hora estimada de instalación o, si se desconoce, desde el primer inicio. Después puedes jugar con Plus o cuando el juego sea la selección del día.
+- En 2.0.0, la primera partida que termines en cada juego de Plus también es gratis, incluido Cat Survivor. Las partidas que abandones no cuentan.
 
 Estos periodos no inician una suscripción ni consumen la prueba de una suscripción.
 
 ### ¿Qué incluye Nyani Plus?
 
-Plus incluye todos los juegos de Plus, incluidos los que se agreguen en el futuro. En las salas compatibles, si quien crea la sala tiene Plus, su invitado también puede jugar. Se mantienen las restricciones de acceso.
+Plus incluye todos los juegos de Plus. En las salas compatibles, si quien crea la sala tiene Plus, su invitado también puede jugar. Se mantienen las restricciones de acceso.
 
 - Los planes mensual y anual se renuevan automáticamente. Si Apple determina que cumples los requisitos, puedes usar una sola prueba gratuita entre los dos planes. En las regiones participantes del App Store, el plan anual ofrece una semana desde el 13 de diciembre de 2026. La prueba mensual pasa de tres días a una semana a partir del 19 de diciembre de 2026. El momento del cambio puede variar según la región.
 - Forever es un pago único sin renovación automática.
