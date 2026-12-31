@@ -35,12 +35,13 @@ Nyani is published by Daiki Takatsuki. Contact: the feedback form at https://for
 - Small markers so the same notice is not shown twice (for example, that you have already seen the Plus offer or a thank-you for an invitation).
 - A copy of how your invitations are going: the number of friends counted and the offer codes given to you.
 - The invite key (see "Invite friends, get Plus"), kept in the iPhone Keychain.
+- On iOS 15 only, in 2.0.0 or later: the date and time you first installed Nyani, used to count free periods. Nyani keeps this in the iPhone Keychain.
 - For online rankings: your participation number, a best score waiting to be sent with its name and title, and the names you chose to hide.
 - The order of games in Popular on Home and the time of the next update.
 - If you share Nyani on social media for a Kitty Ticket: whether you received the ticket and which game you used it on. Nyani keeps this in the iPhone Keychain.
 - For games that raised Nyani's age rating: whether a parent's OK is needed, whether you asked, whether a parent said yes, or whether an adult acknowledged the update. Not your age or age range.
 
-Deleting the app deletes all of this except the invite key and the Kitty Ticket record, which iOS keeps in the Keychain. It does not remove your name or score from online rankings.
+Deleting the app deletes all of this except the invite key, the Kitty Ticket record and, on iOS 15, the first install date. iOS keeps these in the Keychain. Deleting the app does not remove your name or score from online rankings.
 
 ## Optional play counts
 
@@ -83,6 +84,7 @@ What passes through it while you are in a room:
 - Whether the host owns Nyani Plus, or can open a Plus game without it (for example, with a free match), so the other player can play in that room too.
 - The version numbers of the room messages and of each game's rules, so two different app versions don't start a game that would go out of step.
 - The list of games your version of Nyani has, so the host only picks a game both phones can play.
+- In 2.0.0 or later, the games in which you have unlocked Oni Cat, so the room can check that the other player has unlocked it too.
 - When the host creates a room, the host's invite key, so that a friend who joins can be counted for the host. The relay keeps only a one-way hash of it.
 - When a friend finishes their first game in a room, a DeviceCheck token from the friend's iPhone (see "Invite friends, get Plus").
 
@@ -90,7 +92,7 @@ What the relay keeps:
 
 - For each room: the room number, its state, when it was created, and hashed (not readable) seat tokens and room key. If the host's app sent an invite key, the room also keeps its hash and the answers to "was this friend counted". Names and stamps are relayed without being stored. The same applies to moves except for the temporary processing in older test builds described below.
 - A room nobody connects to is deleted about 10 minutes after it was created. Otherwise it is deleted within about 30 minutes after the last person disconnects.
-- Your IP address is used for 1 minute to limit how often rooms can be created or joined, how often invitations can be checked, how often a friend can be counted, and how often a player can be removed from a room.
+- Your IP address is used for 1 minute to limit how often rooms can be created or joined, how often the number of seats can be changed, how often invitations can be checked, how often a friend can be counted, and how often a player can be removed from a room.
 - Cloudflare, which hosts the relay, processes request data such as the time, the address requested and your IP address to deliver and protect the service, under [its own privacy policy](https://www.cloudflare.com/privacypolicy/). Any request logs we can access are kept for no more than 30 days and are used only to run the service and stop abuse.
 
 We do not connect any of this to your name, Apple ID, email address or contact details, use it for advertising, or share it beyond the services described here.
@@ -166,7 +168,7 @@ Apple gives developers aggregated reports, such as downloads, and crash reports 
 
 ## Your choices
 
-You can play without rooms. Sharing play counts is optional for every play mode. In 1.4.1, you can stop sharing at any time under Settings → Privacy Policy → Stop sharing play counts. In 1.4.0, use the play-count switch in Settings. If you don't want your name shown in a room, change it on your profile before you join. If you don't want your name and best score shown in a ranking, play Offline. To delete ranking records, open Settings and tap "Delete ranking records". Deleting the app removes everything stored on your iPhone except the invite key and the Kitty Ticket record in the Keychain. It does not remove your name or score from online rankings.
+You can play without rooms. Sharing play counts is optional for every play mode. In 1.4.1, you can stop sharing at any time under Settings → Privacy Policy → Stop sharing play counts. In 1.4.0, use the play-count switch in Settings. If you don't want your name shown in a room, change it on your profile before you join. If you don't want your name and best score shown in a ranking, play Offline. To delete ranking records, open Settings and tap "Delete ranking records". Deleting the app removes everything stored on your iPhone except the invite key, the Kitty Ticket record and, on iOS 15, the first install date, which stay in the Keychain. Deleting the app does not remove your name or score from online rankings.
 
 ## Age checks for games with a higher age rating
 
@@ -258,12 +260,13 @@ Nyani の提供者は Daiki Takatsuki です。連絡先: フォーム https://f
 - 同じ知らせを 2 度出さないための小さな印（Plus の案内や、招待のお礼をもう見たか、など）。
 - 招待の進み具合の写し（数えた友だちの人数と、あなたに渡されたオファーコード）。
 - 招待の鍵（「友だちを誘って Plus」を見てください）。iPhone のキーチェーンに置きます。
+- 2.0.0 以降の iOS 15 だけ: Nyani を初めてインストールした日時（無料期間を数えるため）。iPhone のキーチェーンに置きます。
 - オンラインのランキングの参加番号、送信を待っている最高点とその名前・二つ名、隠すことにした名前。
 - ホームの「人気」の並びと、次に更新する時刻。
 - Nyani を SNS で紹介するともらえる、にゃんこチケットの記録（受け取ったか、どのゲームに使ったか）。iPhone のキーチェーンに置きます。
 - Nyani の年齢区分を上げたゲームについて、おうちの人の OK が要るか、頼んだか、おうちの人が認めたか、大人が変更の知らせを確かめたか。年齢や年齢の範囲は置きません。
 
-アプリを削除すると、キーチェーンにある招待の鍵とにゃんこチケットの記録のほかは、すべて消えます。この 2 つは iOS がキーチェーンに残します。ランキングに出した名前と得点は、アプリを削除しても消えません。
+アプリを削除すると、キーチェーンにある招待の鍵、にゃんこチケットの記録、iOS 15 での初回インストールの日時のほかは、すべて消えます。これらは iOS がキーチェーンに残します。ランキングに出した名前と得点は、アプリを削除しても消えません。
 
 ### 任意の対局数集計
 
@@ -306,6 +309,7 @@ Nyani 1.4.1 からは、利用規約とプライバシーポリシーへの同�
 - 部屋主が Nyani Plus を持っているか、はじめの 1 局無料などで Plus がなくても開ける Plus のゲームがあるか（その部屋で相手も遊べるようにするため）。
 - 部屋の文の形の版と、ゲームの決まりの版（版の違う 2 台で対局がずれないようにするため）。
 - あなたの版の Nyani で遊べるゲームの一覧（部屋主が、2 台とも遊べるゲームだけを選べるようにするため）。
+- 2.0.0 以降では、鬼ねこを解放したゲームの一覧（相手も解放しているかを部屋で確かめるため）。
 - 部屋を作るときに送る、部屋主の招待の鍵（入ってきた友だちを部屋主の招待として数えるため）。中継は、元に戻せない形（ハッシュ）にして持ちます。
 - 友だちが部屋で初めての 1 局を終えたときに送る、友だちの iPhone の DeviceCheck の token（「友だちを誘って Plus」を見てください）。
 
@@ -313,7 +317,7 @@ Nyani 1.4.1 からは、利用規約とプライバシーポリシーへの同�
 
 - 部屋ごとに、部屋の番号・状態・作った時刻と、席の札と部屋の鍵のハッシュ（元に戻せない形）。部屋主のアプリが招待の鍵を送ったときは、そのハッシュと、友だちを数えたかどうかの答えも持ちます。名前とスタンプは受け渡すだけで、保存しません。対局の手も、下記の旧テスト版での一時処理を除いて保存しません。
 - 誰もつながらなかった部屋は、作ってから約 10 分で消えます。それ以外の部屋は、最後の人が切れてから約 30 分以内に消えます。
-- IP アドレスは、部屋を作る・入る回数、招待を問い合わせる回数、友だちを数える回数、部屋から相手を退出させる回数を制限するために、1 分間だけ使います。
+- IP アドレスは、部屋を作る・入る回数、部屋の人数を変える回数、招待を問い合わせる回数、友だちを数える回数、部屋から相手を退出させる回数を制限するために、1 分間だけ使います。
 - 中継を動かしている Cloudflare は、サービスを届けて守るために、時刻・宛先・IP アドレスなどのリクエストの情報を、[Cloudflare 自身のプライバシーポリシー](https://www.cloudflare.com/ja-jp/privacypolicy/) に沿って扱います。私たちが見られるリクエストの記録は 30 日以内とし、サービスを動かすことと悪用を止めることにだけ使います。
 
 これらを、あなたの名前・Apple ID・メールアドレス・連絡先と結びつけたり、広告に使ったり、ここで説明するサービス以外に渡したりすることはありません。
@@ -389,7 +393,7 @@ Apple は開発者に、ダウンロード数などの集計と、iPhone の設�
 
 ### 選べること
 
-部屋を使わずに遊ぶこともできます。対局数の集計への協力は、どの遊び方でも任意です。1.4.1 では「設定 → プライバシーポリシー → 集計への協力を停止」からいつでも停止できます。1.4.0 では設定の「遊ばれ方の集計に協力する」を使います。部屋で名前を出したくないときは、部屋に入る前にプロフィールで名前を変えてください。ランキングに名前と最高点を出したくないときは「オフライン」で遊んでください。載せた記録は「設定」の「ランキングの記録を削除」で消せます。アプリを削除すると、キーチェーンにある招待の鍵とにゃんこチケットの記録のほかは、iPhone に置いたものがすべて消えます。ランキングに出した名前と得点は消えません。
+部屋を使わずに遊ぶこともできます。対局数の集計への協力は、どの遊び方でも任意です。1.4.1 では「設定 → プライバシーポリシー → 集計への協力を停止」からいつでも停止できます。1.4.0 では設定の「遊ばれ方の集計に協力する」を使います。部屋で名前を出したくないときは、部屋に入る前にプロフィールで名前を変えてください。ランキングに名前と最高点を出したくないときは「オフライン」で遊んでください。載せた記録は「設定」の「ランキングの記録を削除」で消せます。アプリを削除すると、キーチェーンにある招待の鍵、にゃんこチケットの記録、iOS 15 での初回インストールの日時のほかは、iPhone に置いたものがすべて消えます。ランキングに出した名前と得点は消えません。
 
 ### 年齢区分を上げたゲームでの年齢の確認
 

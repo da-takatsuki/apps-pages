@@ -15,7 +15,7 @@ After you update to 2.0.0, everyone you play with in a room needs 2.0.0 or later
 
 **Game access without a subscription**
 
-- In both versions, Cat Survivor has a separate 168-hour window from your first App Store acquisition on iOS 16 or later, or your first installation on this device on iOS 15. If both the device record and installation date are missing on iOS 15, the first launch is used. Updating does not restart it. If the window ends or the date cannot be verified, you need Plus.
+- Cat Survivor has a separate 168-hour window. On iOS 16 or later, it starts from your first App Store acquisition, in both 1.8.0 and 2.0.0. On iOS 15, it is available in 2.0.0 only and starts from your first installation on this device. If both the device record and installation date are missing, the first launch is used. Updating does not restart it. If the window ends or the date cannot be verified, you need Plus.
 - In 2.0.0, Toy Soccer and Paint & Hide are each free for 168 hours. If there is a record of previous use on this device, the clock starts when you first open 2.0.0 or later. Otherwise it starts at the estimated time of installation, or first launch if that time is unavailable. After that, play with Plus or on the day the game is Today’s pick.
 - In 2.0.0, your first finished match in each Plus game is also free, including Cat Survivor. A match you quit does not count.
 
@@ -76,7 +76,7 @@ Open the Settings app on your iPhone, tap your name, then Subscriptions, and cho
 
 ### I bought something on another iPhone
 
-In Nyani, tap Restore purchase at the bottom of the Shop or on the Plus screen, using the Apple Account you bought with. The Shop is in the bottom menu. To open the Plus screen, tap Play on a Plus game, then "See Plus". This brings back Plus and Shop items. Treats are not restored this way.
+In Nyani, tap Restore purchase at the bottom of the Shop or on the Plus screen, using the Apple Account you bought with. The Shop is in the bottom menu. To open the Plus screen, tap Play on a Plus game, then "See Plus". If you can still use the free trial, tap the trial button instead. This brings back Plus and Shop items. Treats are not restored this way.
 
 ### What is the Shop?
 
@@ -118,7 +118,7 @@ Nyani 1.8.0は32作です。いつでも無料が13作、Nyani Plusの対象が1
 
 **購読しなくても遊べる期間**
 
-- 猫サバイバーは両バージョンとも、iOS 16以降はApp Storeでの初回取得、iOS 15はこの端末への初回インストールから168時間です。iOS 15で記録もインストール日時もない場合は初回起動から数えます。更新では延長されません。期間後や日時を確認できない場合はPlusが必要です。
+- 猫サバイバーには、別に168時間の無料期間があります。iOS 16以降は、1.8.0と2.0.0のどちらでもApp Storeでの初回取得から数えます。iOS 15は2.0.0だけが対象で、この端末への初回インストールから数えます。記録もインストール日時もない場合は初回起動から数えます。更新では延長されません。期間後や日時を確認できない場合はPlusが必要です。
 - 2.0.0のトイサッカーとぬりかくれんぼは、それぞれ168時間無料です。この端末に以前の利用記録がある場合は、2.0.0以降を初めて開いたときからです。記録がなければインストール相当の時刻から、その時刻が分からなければ初回起動から数えます。期間後はPlusで、または「今日の1本」の対象日に遊べます。
 - 2.0.0では、猫サバイバーを含むどのPlus対象作品も、はじめの1局を無料で遊べます。途中でやめた局は数えません。
 
@@ -179,7 +179,7 @@ iPhone の設定アプリで自分の名前を押し、「サブスクリプシ�
 
 #### ほかの iPhone で買った
 
-Nyani のストアのいちばん下か、Plus の画面で「購入を復元」を押してください。ストアは下のメニューにあります。Plus のゲームで「遊ぶ」→「Plus を見る」と押すと、Plus の画面が開きます。買ったときと同じ Apple アカウントを使ってください。Plus とストアの品が戻ります。おやつはこの方法では戻りません。
+Nyani のストアのいちばん下か、Plus の画面で「購入を復元」を押してください。ストアは下のメニューにあります。Plus のゲームで「遊ぶ」→「Plus を見る」と押すと、Plus の画面が開きます（無料のお試しを使える人には、代わりにお試しのボタンが出ます）。買ったときと同じ Apple アカウントを使ってください。Plus とストアの品が戻ります。おやつはこの方法では戻りません。
 
 #### ストアとは
 
@@ -221,7 +221,7 @@ Cuando actualices a la versión 2.0.0, todas las personas de la sala también ne
 
 ### ¿Cuándo puedo jugar sin suscribirme?
 
-- En ambas versiones, Cat Survivor tiene un periodo de 168 horas desde la primera adquisición en el App Store en iOS 16 o posterior, o desde la primera instalación en este dispositivo en iOS 15. Si en iOS 15 faltan el registro y la fecha de instalación, se usa el primer inicio. Una actualización no reinicia el periodo. Si ya terminó o no se puede verificar la fecha, necesitas Plus.
+- Cat Survivor tiene un periodo aparte de 168 horas. En iOS 16 o posterior empieza con la primera adquisición en el App Store, tanto en 1.8.0 como en 2.0.0. En iOS 15 solo existe en 2.0.0 y empieza con la primera instalación en este dispositivo. Si faltan el registro y la fecha de instalación, se usa el primer inicio. Una actualización no reinicia el periodo. Si ya terminó o no se puede verificar la fecha, necesitas Plus.
 - En 2.0.0, Toy Soccer y Paint & Hide incluyen 168 horas de acceso gratuito cada uno. Si ya usaste Nyani en este dispositivo y hay un registro, empiezan cuando abres la versión 2.0.0 o posterior por primera vez. Si no hay registro, se cuentan desde la hora estimada de instalación o, si se desconoce, desde el primer inicio. Después puedes jugar con Plus o cuando el juego sea la selección del día.
 - En 2.0.0, la primera partida que termines en cada juego de Plus también es gratis, incluido Cat Survivor. Las partidas que abandones no cuentan.
 
