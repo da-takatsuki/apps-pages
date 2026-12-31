@@ -9,7 +9,7 @@ Last updated: 2026-12-31
 
 [日本語はこちら](#日本語) · [Español: salas, avisos y clasificaciones](#salas-avisos-y-clasificaciones)
 
-Nyani is a set of two-player board games with cats. It has no account and no sign-in, it shows no ads, and it does not track you. This page explains, item by item, what stays on your iPhone, what leaves it, and how long anything is kept.
+Nyani is a collection of board, card and mini games with cats. It has no account and no sign-in, it shows no ads, and it does not track you. This page explains, item by item, what stays on your iPhone, what leaves it, and how long anything is kept.
 
 Nyani is published by Daiki Takatsuki. Contact: the feedback form at https://forms.gle/GqJSQ4cF1YpSt5vx5 (choose Nyani as the app).
 
@@ -28,19 +28,20 @@ Nyani is published by Daiki Takatsuki. Contact: the feedback form at https://for
 ## What stays on your iPhone
 
 - The cat you chose, the name and title you set, the collar charm your cat wears, and the accessories you chose for your cat.
-- Your settings for music, sound effects, vibration, music volume and sharing play counts. If you turn sharing on, the phone also temporarily stores counts waiting to be sent.
+- Your settings for music, sound effects, vibration, music and sound effects volume, and sharing play counts. If you turn sharing on, the phone also temporarily stores counts waiting to be sent.
 - Your game records. For each finished game: when it was played, which game, who you played (the other player's name and cat, or which neighbor cat) and the result. Nyani keeps the latest 5,000 games. The Records screen and the friend shown next to your cat on Home are made from these records. These detailed records stay on your phone. Opting in to play counts does not upload your game history.
 - When you last opened the app, so your cat can greet you after a while away.
 - Whether you own Nyani Plus, which Shop items you own and which treats you have given (a copy of what the App Store tells the app).
 - Small markers so the same notice is not shown twice (for example, that you have already seen the Plus offer or a thank-you for an invitation).
 - A copy of how your invitations are going: the number of friends counted and the offer codes given to you.
 - The invite key (see "Invite friends, get Plus"), kept in the iPhone Keychain.
+- On iOS 15 only, in 2.0.0 or later: the date and time you first installed Nyani, used to count free periods. Nyani keeps this in the iPhone Keychain.
 - For online rankings: your participation number, a best score waiting to be sent with its name and title, and the names you chose to hide.
 - The order of games in Popular on Home and the time of the next update.
 - If you share Nyani on social media for a Kitty Ticket: whether you received the ticket and which game you used it on. Nyani keeps this in the iPhone Keychain.
 - For games that raised Nyani's age rating: whether a parent's OK is needed, whether you asked, whether a parent said yes, or whether an adult acknowledged the update. Not your age or age range.
 
-Deleting the app deletes all of this except the invite key and the Kitty Ticket record, which iOS keeps in the Keychain. It does not remove your name or score from online rankings.
+Deleting the app deletes all of this except the invite key, the Kitty Ticket record and, on iOS 15, the first install date. iOS keeps these in the Keychain. Deleting the app does not remove your name or score from online rankings.
 
 ## Optional play counts
 
@@ -73,16 +74,17 @@ After you accept the terms and privacy policy, Nyani may contact our relay while
 
 ## Rooms (playing on two phones)
 
-To connect two phones, Nyani uses a relay server we run on Cloudflare Workers.
+To connect two phones, Nyani uses a relay server we run on Cloudflare Workers. In 2.0.0 or later, a Daifugo or Sevens room can connect up to four phones. In that case, "the other player" below means everyone else in the room.
 
 What passes through it while you are in a room:
 
 - The 6-digit room number, and the room key inside the QR code or link.
-- Your name, your title, the kind of cat you chose (including a coat bought in the Shop), its collar charm, and the accessories it wears (hat, face accessory, charm and where the hat sits), so the other player can see them. Before your name is sent, Nyani checks it against the name rules (up to 12 characters, no links, no runs of 4 or more digits) and masks inappropriate words. If your name breaks the rules, it is not sent, and the other player sees your title instead. The other player's iPhone checks it again when it arrives.
+- Your name, your title, the kind of cat you chose (including cats bought in the Shop), its collar charm, and the accessories it wears (hat, face accessory, charm and where the hat sits), so the other player can see them. Before your name is sent, Nyani checks it against the name rules (up to 12 characters, no links, no runs of 4 or more digits) and masks inappropriate words. If your name breaks the rules, it is not sent, and the other player sees your title instead. The other player's iPhone checks it again when it arrives.
 - The game and match format (Quick or Full) the host picked, each move, and the stamps you send (stamps are fixed pictures with fixed words; there is no free-text chat).
-- Whether the host owns Nyani Plus, so the other player can play the Plus games in that room.
+- Whether the host owns Nyani Plus, or can open a Plus game without it (for example, with a free match), so the other player can play in that room too.
 - The version numbers of the room messages and of each game's rules, so two different app versions don't start a game that would go out of step.
 - The list of games your version of Nyani has, so the host only picks a game both phones can play.
+- In 2.0.0 or later, the games in which you have unlocked Oni Cat, so the room can check that the other player has unlocked it too.
 - When the host creates a room, the host's invite key, so that a friend who joins can be counted for the host. The relay keeps only a one-way hash of it.
 - When a friend finishes their first game in a room, a DeviceCheck token from the friend's iPhone (see "Invite friends, get Plus").
 
@@ -90,18 +92,18 @@ What the relay keeps:
 
 - For each room: the room number, its state, when it was created, and hashed (not readable) seat tokens and room key. If the host's app sent an invite key, the room also keeps its hash and the answers to "was this friend counted". Names and stamps are relayed without being stored. The same applies to moves except for the temporary processing in older test builds described below.
 - A room nobody connects to is deleted about 10 minutes after it was created. Otherwise it is deleted within about 30 minutes after the last person disconnects.
-- Your IP address is used for 1 minute to limit how often rooms can be created or joined, how often invitations can be checked, how often a friend can be counted, and how often a player can be removed from a room.
+- Your IP address is used for 1 minute to limit how often rooms can be created or joined, how often the number of seats can be changed, how often invitations can be checked, how often a friend can be counted, and how often a player can be removed from a room.
 - Cloudflare, which hosts the relay, processes request data such as the time, the address requested and your IP address to deliver and protect the service, under [its own privacy policy](https://www.cloudflare.com/privacypolicy/). Any request logs we can access are kept for no more than 30 days and are used only to run the service and stop abuse.
 
 We do not connect any of this to your name, Apple ID, email address or contact details, use it for advertising, or share it beyond the services described here.
 
 ### Older test builds and room alerts
 
-App Store version 1.8.0 does not have room alerts. Some earlier test builds included a card game that is absent from the App Store versions of 1.8.0 and 1.9.0. In those test builds, both players must agree before our relay deals the cards in a two-player room. It temporarily holds the deck, both hands, actions and scores in memory to run the game and allow reconnection. Each phone gets its own cards and public information, including community cards, revealed hands and scores. It does not get the other player’s hidden cards or the undealt deck.
+App Store version 1.8.0 does not have room alerts. Some earlier test builds included a card game that is absent from the App Store versions of 1.8.0 and 2.0.0. In those test builds, both players must agree before our relay deals the cards in a two-player room. It temporarily holds the deck, both hands, actions and scores in memory to run the game and allow reconnection. Each phone gets its own cards and public information, including community cards, revealed hands and scores. It does not get the other player’s hidden cards or the undealt deck.
 
 The relay clears the table when a player leaves or is removed. The usual timeouts are 90 seconds for a pending offer, a disconnection or a rematch, and five minutes without progress while both players are connected in a match. We do not keep the table as a game history on the server. You can play without a room.
 
-In the standard 1.9.0 configuration, room alerts are local to your iPhone. Nyani does not register a push destination with the relay. The following applies only to internal TestFlight builds with push alerts enabled.
+In the App Store version of 2.0.0, room alerts are local to your iPhone. Nyani does not register a push destination with the relay. The following applies only to internal TestFlight builds with push alerts enabled.
 
 If you choose Room arrivals, confirm that you want notifications and allow them in iOS, leaving Nyani in the background while waiting as the host of a two-player room sends the room code, host credential, sequence number, Apple push notification token and language (English or Japanese) to our Cloudflare relay over HTTPS. When the other player connects, the relay sends the token and a fixed alert, sound setting and room-entry marker to Apple’s push service. The alert contains no names, room codes or cards.
 
@@ -166,7 +168,7 @@ Apple gives developers aggregated reports, such as downloads, and crash reports 
 
 ## Your choices
 
-You can play without rooms. Sharing play counts is optional for every play mode. In 1.4.1, you can stop sharing at any time under Settings → Privacy Policy → Stop sharing play counts. In 1.4.0, use the play-count switch in Settings. If you don't want your name shown in a room, change it on your profile before you join. If you don't want your name and best score shown in a ranking, play Offline. To delete ranking records, open Settings and tap "Delete ranking records". Deleting the app removes everything stored on your iPhone except the invite key and the Kitty Ticket record in the Keychain. It does not remove your name or score from online rankings.
+You can play without rooms. Sharing play counts is optional for every play mode. In 1.4.1, you can stop sharing at any time under Settings → Privacy Policy → Stop sharing play counts. In 1.4.0, use the play-count switch in Settings. If you don't want your name shown in a room, change it on your profile before you join. If you don't want your name and best score shown in a ranking, play Offline. To delete ranking records, open Settings and tap "Delete ranking records". Deleting the app removes everything stored on your iPhone except the invite key, the Kitty Ticket record and, on iOS 15, the first install date, which stay in the Keychain. Deleting the app does not remove your name or score from online rankings.
 
 ## Age checks for games with a higher age rating
 
@@ -198,11 +200,11 @@ The feedback form at https://forms.gle/GqJSQ4cF1YpSt5vx5 (choose Nyani as the ap
 
 Algunas versiones de prueba anteriores incluían un juego de cartas con una verificación de edad independiente. Los menores que necesitaban permiso de sus padres no podían jugar. La app no podía solicitar ese permiso ni usar el de otro juego.
 
-La versión 1.8.0 del App Store no incluye avisos de entrada. El juego de cartas mencionado no se incluye en las versiones 1.8.0 ni 1.9.0 del App Store. En esas versiones de prueba, cuando ambos jugadores aceptan, nuestro servidor en Cloudflare reparte las cartas. Durante la partida guarda en memoria la baraja, ambas manos, las jugadas y la puntuación para gestionar el juego y permitir la reconexión. Cada celular recibe sus cartas y los datos públicos, como las cartas comunitarias, las manos reveladas y la puntuación. No recibe las cartas ocultas del rival ni las que faltan por repartir.
+La versión 1.8.0 del App Store no incluye avisos de entrada. El juego de cartas mencionado no se incluye en las versiones 1.8.0 ni 2.0.0 del App Store. En esas versiones de prueba, cuando ambos jugadores aceptan, nuestro servidor en Cloudflare reparte las cartas. Durante la partida guarda en memoria la baraja, ambas manos, las jugadas y la puntuación para gestionar el juego y permitir la reconexión. Cada celular recibe sus cartas y los datos públicos, como las cartas comunitarias, las manos reveladas y la puntuación. No recibe las cartas ocultas del rival ni las que faltan por repartir.
 
 La mesa se borra si alguien sale o es expulsado. El plazo habitual es de 90 segundos para aceptar una propuesta, reconectarse o iniciar la revancha, o de cinco minutos sin avanzar si ambos siguen conectados durante la partida. El servidor no guarda la mesa como historial. También puedes jugar sin usar una sala.
 
-En la configuración normal de la versión 1.9.0, los avisos de entrada son locales y no se registra un destino de notificación en el servidor. Lo siguiente solo aplica a las pruebas internas de TestFlight con notificaciones push.
+En la versión 2.0.0 del App Store, los avisos de entrada son locales y no se registra un destino de notificación en el servidor. Lo siguiente solo aplica a las pruebas internas de TestFlight con notificaciones push.
 
 Si eliges Room arrivals, confirmas la recepción y das permiso en iOS, al dejar la app en segundo plano mientras esperas como anfitrión de una sala para dos, enviamos por HTTPS al servidor el código de sala, la credencial del anfitrión, un número de secuencia, el token de notificaciones de Apple y el idioma (inglés o japonés). Cuando la otra persona se conecta, el servidor envía al servicio de Apple el token, un mensaje fijo, la opción de sonido y un indicador de entrada. El aviso no incluye nombres, códigos ni cartas.
 
@@ -232,7 +234,7 @@ Después de aceptar las condiciones y la política de privacidad, Nyani puede co
 
 最終更新日: 2026-12-31
 
-Nyani は猫と遊ぶ 2 人用のボードゲーム集です。アカウントもサインインもなく、広告もトラッキングもありません。何が iPhone の中に残り、何が外へ出て、どのくらいの期間残るのかを、項目ごとに書きます。
+Nyani は、猫と遊ぶボードゲーム、カードゲーム、ミニゲームを集めたアプリです。アカウントもサインインもなく、広告もトラッキングもありません。何が iPhone の中に残り、何が外へ出て、どのくらいの期間残るのかを、項目ごとに書きます。
 
 Nyani の提供者は Daiki Takatsuki です。連絡先: フォーム https://forms.gle/GqJSQ4cF1YpSt5vx5 （アプリは Nyani を選んでください）
 
@@ -251,19 +253,20 @@ Nyani の提供者は Daiki Takatsuki です。連絡先: フォーム https://f
 ### iPhone の中に置くもの
 
 - 選んだ猫、決めた名前と二つ名、猫が着けている首輪のチャーム、猫に着せた小物。
-- BGM、効果音、振動、BGM の音量と、対局数の集計に協力するかどうかの設定。協力を選ぶと、送信待ちの局も一時保存します。
+- BGM、効果音、振動、BGM と効果音の音量と、対局数の集計に協力するかどうかの設定。協力を選ぶと、送信待ちの局も一時保存します。
 - 対局の成績。終わった 1 局ごとに、遊んだ日時、ゲーム、相手（相手の名前と猫、または近所のどの猫か）、勝敗を残します。残すのは新しいほうから 5,000 局までです。成績の画面と、ホームで猫の隣に出る友だちは、この成績から作ります。この詳しい成績は iPhone に残ります。集計に協力しても、成績をさかのぼって送ることはありません。
 - 最後にアプリを開いた時刻（しばらくぶりに開いたとき、猫があいさつするため）。
 - Nyani Plus を持っているか、どのストアの品を持っているか、どの応援のおやつを差し入れたか（App Store がアプリに伝えた内容の写し）。
 - 同じ知らせを 2 度出さないための小さな印（Plus の案内や、招待のお礼をもう見たか、など）。
 - 招待の進み具合の写し（数えた友だちの人数と、あなたに渡されたオファーコード）。
 - 招待の鍵（「友だちを誘って Plus」を見てください）。iPhone のキーチェーンに置きます。
+- 2.0.0 以降の iOS 15 だけ: Nyani を初めてインストールした日時（無料期間を数えるため）。iPhone のキーチェーンに置きます。
 - オンラインのランキングの参加番号、送信を待っている最高点とその名前・二つ名、隠すことにした名前。
 - ホームの「人気」の並びと、次に更新する時刻。
 - Nyani を SNS で紹介するともらえる、にゃんこチケットの記録（受け取ったか、どのゲームに使ったか）。iPhone のキーチェーンに置きます。
 - Nyani の年齢区分を上げたゲームについて、おうちの人の OK が要るか、頼んだか、おうちの人が認めたか、大人が変更の知らせを確かめたか。年齢や年齢の範囲は置きません。
 
-アプリを削除すると、キーチェーンにある招待の鍵とにゃんこチケットの記録のほかは、すべて消えます。この 2 つは iOS がキーチェーンに残します。ランキングに出した名前と得点は、アプリを削除しても消えません。
+アプリを削除すると、キーチェーンにある招待の鍵、にゃんこチケットの記録、iOS 15 での初回インストールの日時のほかは、すべて消えます。これらは iOS がキーチェーンに残します。ランキングに出した名前と得点は、アプリを削除しても消えません。
 
 ### 任意の対局数集計
 
@@ -296,16 +299,17 @@ Nyani 1.4.1 からは、利用規約とプライバシーポリシーへの同�
 
 ### 部屋（2 台で遊ぶ）
 
-2 台をつなぐために、私たちが Cloudflare Workers で動かしている中継サーバーを使います。
+2 台をつなぐために、私たちが Cloudflare Workers で動かしている中継サーバーを使います。2.0.0 以降の大富豪と七並べの部屋では、4 台までつなげます。そのとき、下で「相手」と書いたものは、部屋にいるほかの全員を指します。
 
 部屋にいるあいだに通るもの:
 
 - 6 桁の部屋の番号と、QR コードやリンクに入っている部屋の鍵。
-- 相手に見せるための、名前、二つ名、選んだ猫の種類（ストアで買った毛色を含みます）、首輪のチャーム、猫が身に着けている小物（帽子、顔まわりの小物、チャームと、帽子の位置）。名前は、送る前に名前の決まり（12 文字まで、リンクを含まない、4 桁以上の数字が並ばない）に通し、不適切な語を伏せ字にします。決まりに外れる名前は送らず、相手には二つ名が見えます。受けた相手の iPhone でも、もう一度同じ決まりに通します。
+- 相手に見せるための、名前、二つ名、選んだ猫の種類（ストアで買った猫を含みます）、首輪のチャーム、猫が身に着けている小物（帽子、顔まわりの小物、チャームと、帽子の位置）。名前は、送る前に名前の決まり（12 文字まで、リンクを含まない、4 桁以上の数字が並ばない）に通し、不適切な語を伏せ字にします。決まりに外れる名前は送らず、相手には二つ名が見えます。受けた相手の iPhone でも、もう一度同じ決まりに通します。
 - 部屋主が選んだゲームと対戦形式（サクッとか本格か）、1 手ずつの手、送ったスタンプ（スタンプは決まった絵と決まった言葉だけで、自由に書くチャットはありません）。
-- 部屋主が Nyani Plus を持っているか（その部屋で相手も Plus のゲームを遊べるようにするため）。
+- 部屋主が Nyani Plus を持っているか、はじめの 1 局無料などで Plus がなくても開ける Plus のゲームがあるか（その部屋で相手も遊べるようにするため）。
 - 部屋の文の形の版と、ゲームの決まりの版（版の違う 2 台で対局がずれないようにするため）。
 - あなたの版の Nyani で遊べるゲームの一覧（部屋主が、2 台とも遊べるゲームだけを選べるようにするため）。
+- 2.0.0 以降では、鬼ねこを解放したゲームの一覧（相手も解放しているかを部屋で確かめるため）。
 - 部屋を作るときに送る、部屋主の招待の鍵（入ってきた友だちを部屋主の招待として数えるため）。中継は、元に戻せない形（ハッシュ）にして持ちます。
 - 友だちが部屋で初めての 1 局を終えたときに送る、友だちの iPhone の DeviceCheck の token（「友だちを誘って Plus」を見てください）。
 
@@ -313,18 +317,18 @@ Nyani 1.4.1 からは、利用規約とプライバシーポリシーへの同�
 
 - 部屋ごとに、部屋の番号・状態・作った時刻と、席の札と部屋の鍵のハッシュ（元に戻せない形）。部屋主のアプリが招待の鍵を送ったときは、そのハッシュと、友だちを数えたかどうかの答えも持ちます。名前とスタンプは受け渡すだけで、保存しません。対局の手も、下記の旧テスト版での一時処理を除いて保存しません。
 - 誰もつながらなかった部屋は、作ってから約 10 分で消えます。それ以外の部屋は、最後の人が切れてから約 30 分以内に消えます。
-- IP アドレスは、部屋を作る・入る回数、招待を問い合わせる回数、友だちを数える回数、部屋から相手を退出させる回数を制限するために、1 分間だけ使います。
+- IP アドレスは、部屋を作る・入る回数、部屋の人数を変える回数、招待を問い合わせる回数、友だちを数える回数、部屋から相手を退出させる回数を制限するために、1 分間だけ使います。
 - 中継を動かしている Cloudflare は、サービスを届けて守るために、時刻・宛先・IP アドレスなどのリクエストの情報を、[Cloudflare 自身のプライバシーポリシー](https://www.cloudflare.com/ja-jp/privacypolicy/) に沿って扱います。私たちが見られるリクエストの記録は 30 日以内とし、サービスを動かすことと悪用を止めることにだけ使います。
 
 これらを、あなたの名前・Apple ID・メールアドレス・連絡先と結びつけたり、広告に使ったり、ここで説明するサービス以外に渡したりすることはありません。
 
 #### 旧テスト版の処理と入室通知
 
-App Store 版 1.8.0 には入室通知がありません。以前の一部のテスト版には、App Store 版 1.8.0 と 1.9.0 には含まれないカードゲームがありました。このゲームの 2 人部屋では、両者が同意すると、中継が札を配ります。試合を進め、再接続できるように、山札、双方の手札、操作、持ち点をメモリに一時的に置きます。各端末には本人の手札と、場の札、公開された手札、持ち点などの公開情報を送ります。相手の伏せ札と未配布の札は送りません。
+App Store 版 1.8.0 には入室通知がありません。以前の一部のテスト版には、App Store 版 1.8.0 と 2.0.0 には含まれないカードゲームがありました。このゲームの 2 人部屋では、両者が同意すると、中継が札を配ります。試合を進め、再接続できるように、山札、双方の手札、操作、持ち点をメモリに一時的に置きます。各端末には本人の手札と、場の札、公開された手札、持ち点などの公開情報を送ります。相手の伏せ札と未配布の札は送りません。
 
 退室や参加者の退出処理で卓を消します。提案中、切断後、再戦待ちは約 90 秒、両者が接続中の対戦では進行がないまま約 5 分で卓を閉じます。卓を対戦履歴として中継に保存しません。部屋を使わずに遊ぶこともできます。
 
-1.9.0 の通常版の設定では、入室通知は iPhone 内で行い、中継に通知先を登録しません。以下はプッシュ通知を有効にした TestFlight 内部テスト版だけの説明です。
+App Store 版 2.0.0 では、入室通知は iPhone 内で行い、中継に通知先を登録しません。以下はプッシュ通知を有効にした TestFlight 内部テスト版だけの説明です。
 
 「部屋への入室」を選んで受信を確定し、iPhone で通知を許可した場合、2 人部屋を作って相手を待っている間にアプリを離れると、部屋番号、部屋主の席を確認する札、送信順、Apple の通知先を示す端末トークン、通知の言語（日本語か英語）を、Cloudflare 上の中継に暗号化して送ります。相手が接続すると、中継から Apple の通知サービスに通知先と定型文、音の指定、入室を示す印を送ります。通知に名前、部屋番号、手札は入りません。
 
@@ -389,7 +393,7 @@ Apple は開発者に、ダウンロード数などの集計と、iPhone の設�
 
 ### 選べること
 
-部屋を使わずに遊ぶこともできます。対局数の集計への協力は、どの遊び方でも任意です。1.4.1 では「設定 → プライバシーポリシー → 集計への協力を停止」からいつでも停止できます。1.4.0 では設定の「遊ばれ方の集計に協力する」を使います。部屋で名前を出したくないときは、部屋に入る前にプロフィールで名前を変えてください。ランキングに名前と最高点を出したくないときは「オフライン」で遊んでください。載せた記録は「設定」の「ランキングの記録を削除」で消せます。アプリを削除すると、キーチェーンにある招待の鍵とにゃんこチケットの記録のほかは、iPhone に置いたものがすべて消えます。ランキングに出した名前と得点は消えません。
+部屋を使わずに遊ぶこともできます。対局数の集計への協力は、どの遊び方でも任意です。1.4.1 では「設定 → プライバシーポリシー → 集計への協力を停止」からいつでも停止できます。1.4.0 では設定の「遊ばれ方の集計に協力する」を使います。部屋で名前を出したくないときは、部屋に入る前にプロフィールで名前を変えてください。ランキングに名前と最高点を出したくないときは「オフライン」で遊んでください。載せた記録は「設定」の「ランキングの記録を削除」で消せます。アプリを削除すると、キーチェーンにある招待の鍵、にゃんこチケットの記録、iOS 15 での初回インストールの日時のほかは、iPhone に置いたものがすべて消えます。ランキングに出した名前と得点は消えません。
 
 ### 年齢区分を上げたゲームでの年齢の確認
 
