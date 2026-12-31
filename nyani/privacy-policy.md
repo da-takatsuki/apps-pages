@@ -59,7 +59,8 @@ In Cat Tiles, 2048, Solitaire and Cat Bubbles, you can choose Online to compare 
 - Nyani checks your name against the name rules before sending it, and the server checks it again. You can't play Online with a name that breaks the rules.
 - For each game, the server keeps an ID made from the identifier in Apple's proof and a secret key (so that each person has one place), your participation number, your best score, the name and title shown with it, the time of your last request to the minute, and the number of requests in that minute (to limit abuse). If we take a name down, we also keep an ID for that person so that their name stays off that game's ranking.
 - The server does not keep Apple's proof, your moves or your lower scores. Cloudflare uses your IP address to deliver requests. The ranking records do not include IP addresses.
-- We keep these records for as long as the ranking runs. Deleting Nyani does not remove your name or score from the ranking, and Nyani has no button that removes them. If you don't want them shown, play Offline.
+- We keep these records for as long as the ranking runs. To delete them, open Settings in Nyani, tap "Delete ranking records" and confirm. This deletes your records from the rankings of all four games. If we took your name down, we keep the ID that keeps it off the ranking. If you play Online again, your new score appears.
+- Deleting Nyani does not delete these records. Delete them in Settings before you delete Nyani. If you have already deleted Nyani, install it again with the same Apple Account and delete them in Settings. If you don't want your name and score shown, play Offline.
 - Tap a name in a ranking to report it or to hide it on your iPhone. We take down names that break the rules.
 
 ## Popular games on Home
@@ -165,7 +166,7 @@ Apple gives developers aggregated reports, such as downloads, and crash reports 
 
 ## Your choices
 
-You can play without rooms. Sharing play counts is optional for every play mode. In 1.4.1, you can stop sharing at any time under Settings → Privacy Policy → Stop sharing play counts. In 1.4.0, use the play-count switch in Settings. If you don't want your name shown in a room, change it on your profile before you join. If you don't want your name and best score shown in a ranking, play Offline. Deleting the app removes everything stored on your iPhone except the invite key and the Kitty Ticket record in the Keychain. It does not remove your name or score from online rankings.
+You can play without rooms. Sharing play counts is optional for every play mode. In 1.4.1, you can stop sharing at any time under Settings → Privacy Policy → Stop sharing play counts. In 1.4.0, use the play-count switch in Settings. If you don't want your name shown in a room, change it on your profile before you join. If you don't want your name and best score shown in a ranking, play Offline. To delete ranking records, open Settings and tap "Delete ranking records". Deleting the app removes everything stored on your iPhone except the invite key and the Kitty Ticket record in the Keychain. It does not remove your name or score from online rankings.
 
 ## Age checks for games with a higher age rating
 
@@ -219,7 +220,7 @@ Al jugar en Online, Nyani envía a nuestro servidor en Cloudflare el juego, la p
 
 Por cada juego, el servidor guarda un identificador creado con esa prueba y una clave secreta, el número de participación, la mejor puntuación con su nombre y título, la hora de la última solicitud (con precisión de minutos) y el número de solicitudes en ese minuto para evitar abusos. Si retiramos un nombre, también guardamos un identificador de esa persona para que su nombre no vuelva a aparecer en esa clasificación. No guarda la prueba de Apple, tus jugadas ni las puntuaciones más bajas. Los registros de la clasificación no incluyen direcciones IP.
 
-Los datos se conservan mientras exista la clasificación. Borrar la app no los elimina y la app no tiene ningún botón para hacerlo. Si no quieres que aparezcan, juega en Offline. Toca un nombre en la clasificación para denunciarlo u ocultarlo en tu iPhone.
+Los datos se conservan mientras exista la clasificación. Para eliminarlos, abre Settings en Nyani, toca Delete ranking records y confirma. Se borran tus registros de las clasificaciones de los cuatro juegos. Si retiramos tu nombre, conservamos el identificador que evita que vuelva a aparecer. Borrar la app no elimina los datos. Si ya la borraste, instálala de nuevo con la misma Cuenta de Apple y elimínalos en Settings. Si no quieres que aparezcan, juega en Offline. Toca un nombre en la clasificación para denunciarlo u ocultarlo en tu iPhone.
 
 ### Juegos populares en la pantalla de inicio
 
@@ -281,7 +282,8 @@ Nyani 1.4.1 からは、利用規約とプライバシーポリシーへの同�
 - 名前は送る前に名前の決まりに通し、サーバーでももう一度確かめます。決まりに外れる名前では「オンライン」で遊べません。
 - サーバーには、ゲームごとに、Apple の証明に入っている識別子と秘密の鍵から作った ID（1 人の順位を 1 つにするため）、参加番号、最高点、一緒に出す名前と二つ名、最後に通信した時刻（分まで）、その 1 分間の通信の回数（悪用を防ぐため）を残します。私たちが名前を外した人については、その後もランキングに名前を出さないための ID も残します。
 - Apple の証明、1 手ずつの手、最高点より低い得点は残しません。Cloudflare は通信を届けるために IP アドレスを使いますが、ランキングの記録に IP アドレスは保存しません。
-- 記録は、ランキングを続けているあいだ残します。アプリを削除しても、ランキングの名前と得点は消えません。アプリの中に、これらを消す操作はありません。名前と得点を出したくないときは「オフライン」で遊んでください。
+- 記録は、ランキングを続けているあいだ残します。消すには、Nyani の「設定」にある「ランキングの記録を削除」を押し、確認の窓で「削除する」を押してください。4 つのゲームのランキングから、あなたの記録がすべて消えます。私たちが名前を外した人については、名前を出さないための ID だけが残ります。もう一度「オンライン」で遊ぶと、新しい得点が載ります。
+- アプリを削除しても、ランキングの記録は消えません。アプリを削除する前に「設定」から消してください。もうアプリを削除してしまったときは、同じ Apple Account で入れ直すと「設定」から消せます。名前と得点を出したくないときは「オフライン」で遊んでください。
 - ランキングで名前を押すと、その名前を通報するか、自分の iPhone で隠すかを選べます。決まりに外れる名前は、私たちがランキングから外します。
 
 ### ホームの人気のゲーム
@@ -387,7 +389,7 @@ Apple は開発者に、ダウンロード数などの集計と、iPhone の設�
 
 ### 選べること
 
-部屋を使わずに遊ぶこともできます。対局数の集計への協力は、どの遊び方でも任意です。1.4.1 では「設定 → プライバシーポリシー → 集計への協力を停止」からいつでも停止できます。1.4.0 では設定の「遊ばれ方の集計に協力する」を使います。部屋で名前を出したくないときは、部屋に入る前にプロフィールで名前を変えてください。ランキングに名前と最高点を出したくないときは「オフライン」で遊んでください。アプリを削除すると、キーチェーンにある招待の鍵とにゃんこチケットの記録のほかは、iPhone に置いたものがすべて消えます。ランキングに出した名前と得点は消えません。
+部屋を使わずに遊ぶこともできます。対局数の集計への協力は、どの遊び方でも任意です。1.4.1 では「設定 → プライバシーポリシー → 集計への協力を停止」からいつでも停止できます。1.4.0 では設定の「遊ばれ方の集計に協力する」を使います。部屋で名前を出したくないときは、部屋に入る前にプロフィールで名前を変えてください。ランキングに名前と最高点を出したくないときは「オフライン」で遊んでください。載せた記録は「設定」の「ランキングの記録を削除」で消せます。アプリを削除すると、キーチェーンにある招待の鍵とにゃんこチケットの記録のほかは、iPhone に置いたものがすべて消えます。ランキングに出した名前と得点は消えません。
 
 ### 年齢区分を上げたゲームでの年齢の確認
 

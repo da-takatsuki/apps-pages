@@ -48,7 +48,7 @@ Yes. Choose "With a neighbor cat" and play against Kitten (easy), Stray (normal)
 
 ### What are online rankings?
 
-In versions with online rankings, choose "Online" in Cat Tiles, 2048, Solitaire or Cat Bubbles to compare your best score with other players. Your name, title and best score appear in that game's ranking, and people around the world who also chose "Online" in that game can see them. Deleting the app does not remove them. If you don't want to appear, choose "Offline". Tap a name in the ranking to report it or hide it on your iPhone. The [Privacy Policy](privacy-policy.html#online-rankings) explains what is sent and how long it is kept.
+In versions with online rankings, choose "Online" in Cat Tiles, 2048, Solitaire or Cat Bubbles to compare your best score with other players. Your name, title and best score appear in that game's ranking, and people around the world who also chose "Online" in that game can see them. To delete them, open Settings and tap "Delete ranking records". Deleting the app does not remove them. If you don't want to appear, choose "Offline". Tap a name in the ranking to report it or hide it on your iPhone. The [Privacy Policy](privacy-policy.html#online-rankings) explains what is sent and how long it is kept.
 
 ### Where is my record?
 
@@ -148,7 +148,7 @@ Nyani 1.8.0は32作です。いつでも無料が13作、Nyani Plusの対象が1
 
 #### オンラインのランキングとは
 
-オンラインのランキングがある版で、ねこタイル、2048、ソリティア、ねこしゃぼんの「オンライン」を選ぶと、ほかの人と最高点を競えます。名前、二つ名、最高点がそのゲームのランキングに載り、同じゲームで「オンライン」を選んだ世界中の人に見えます。載った名前と得点は、アプリを削除しても消えません。載せたくないときは「オフライン」を選んでください。ランキングで名前を押すと、その名前を通報したり、自分の iPhone で隠したりできます。送る内容と残す期間は[プライバシーポリシー](privacy-policy.html#オンラインのランキング)をご覧ください。
+オンラインのランキングがある版で、ねこタイル、2048、ソリティア、ねこしゃぼんの「オンライン」を選ぶと、ほかの人と最高点を競えます。名前、二つ名、最高点がそのゲームのランキングに載り、同じゲームで「オンライン」を選んだ世界中の人に見えます。載った記録は「設定」の「ランキングの記録を削除」で消せます。アプリを削除しただけでは消えません。載せたくないときは「オフライン」を選んでください。ランキングで名前を押すと、その名前を通報したり、自分の iPhone で隠したりできます。送る内容と残す期間は[プライバシーポリシー](privacy-policy.html#オンラインのランキング)をご覧ください。
 
 #### 成績はどこに残りますか
 
