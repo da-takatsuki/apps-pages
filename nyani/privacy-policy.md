@@ -5,7 +5,7 @@ title: Nyani Privacy Policy
 
 # Nyani Privacy Policy
 
-Last updated: 2026-12-31
+Last updated: 2027-01-02
 
 [日本語はこちら](#日本語) · [Español: salas, avisos y clasificaciones](#salas-avisos-y-clasificaciones)
 
@@ -20,7 +20,7 @@ Nyani is published by Daiki Takatsuki. Contact: the feedback form at https://for
 - Rooms (two phones) pass game messages through our small relay server so the two phones can reach each other. **In a room, your name is sent to the other player** after Nyani checks it against the name rules and masks inappropriate words. The relay passes it on and does not store it.
 - In versions with online rankings, choosing Online shows your name, title and best score to people around the world who also chose Online in that game. Our ranking server keeps them (see "Online rankings").
 - In versions with Popular on Home, Nyani may contact our relay while Home is visible to update the list (see "Popular games on Home").
-- The relay keeps short-lived room records and invitation records to run the service and prevent abuse. If you opt in to sharing play counts, the relay counts how often each game is played.
+- The relay keeps short-lived room records and invitation records to run the service and prevent abuse. If you opt in to sharing play counts, the relay counts how often each game is played. In builds with Play again, it also keeps a mailbox number for your iPhone so that friends can call you.
 - Nyani Plus, Shop items and the treats are sold by Apple. Nyani only learns what you own.
 - There is no analytics SDK, no crash-reporting SDK, no advertising and no tracking.
 - For a game that raised Nyani's age rating, Nyani may ask Apple for your age range. It is used on your iPhone only, and it is not stored or sent anywhere (see "Age checks for games with a higher age rating").
@@ -97,6 +97,31 @@ What the relay keeps:
 
 We do not connect any of this to your name, Apple ID, email address or contact details, use it for advertising, or share it beyond the services described here.
 
+### Play again (calling a friend)
+
+Play again is only in internal TestFlight builds for now. App Store version 2.0.0 does not have it.
+
+When you finish a game in a room, you and the people you played with appear in each other's Play again list. You can then call each other without sending a room number. In a three- or four-player room, this applies to everyone who finished the game.
+
+What stays on your iPhone:
+
+- The people in your Play again list, up to 50: their name, their cat, when you last played, and the secret your iPhone uses to call them.
+- A random key that Nyani makes for this feature.
+- If you choose Notify me: the names and cat pictures shown in call alerts. Nyani deletes them when you turn call alerts off or remove the person.
+
+What the relay keeps:
+
+- A mailbox number for your iPhone and the last day it was used. The number is calculated from the key and is not connected to your name or Apple ID.
+- A mark for each person who can call you, up to 50. The marks are one-way hashes, so the relay cannot tell who they are. Removing someone from the list deletes their mark.
+- If you choose Notify me: your Apple push notification token. The relay deletes it when you turn off Calls from friends or when Apple says it no longer works.
+- Each call: the room number and the room key. The relay deletes them after 10 minutes, when the call is canceled or when you join the room. For about a minute, it also keeps the time of the last alert so that one person cannot send alerts back to back.
+
+If you do not use Nyani for 180 days, the relay deletes all of this. The same applies if you delete the app. The relay does not keep names, cats or moves for this feature. Your IP address is used for 1 minute to limit how often calls can be made.
+
+When a friend calls while Nyani is closed, the relay sends your token, the name of a fixed message and the caller's mark to Apple's push service. It does not send names or room numbers. Your iPhone adds the friend's name and cat to the alert.
+
+You can turn call alerts off at any time under Settings → Notifications → Calls from friends. To stop someone from calling you, tap the … button next to Play again and remove them. We do not tell them.
+
 ### Older test builds and room alerts
 
 App Store version 1.8.0 does not have room alerts. Some earlier test builds included a card game that is absent from the App Store versions of 1.8.0 and 2.0.0. In those test builds, both players must agree before our relay deals the cards in a two-player room. It temporarily holds the deck, both hands, actions and scores in memory to run the game and allow reconnection. Each phone gets its own cards and public information, including community cards, revealed hands and scores. It does not get the other player’s hidden cards or the undealt deck.
@@ -107,7 +132,7 @@ In the App Store version of 2.0.0, room alerts are local to your iPhone. Nyani d
 
 If you choose Room arrivals, confirm that you want notifications and allow them in iOS, leaving Nyani in the background while waiting as the host of a two-player room sends the room code, host credential, sequence number, Apple push notification token and language (English or Japanese) to our Cloudflare relay over HTTPS. When the other player connects, the relay sends the token and a fixed alert, sound setting and room-entry marker to Apple’s push service. The alert contains no names, room codes or cards.
 
-The relay keeps the destination with the waiting connection for one alert within ten minutes of room creation. After an unexpected disconnect it can remain usable in memory for up to 60 seconds within that window. The relay clears it on use, successful cancellation, host reconnection or room cleanup. Expired entries are unusable and may be cleared on the next room event. We do not keep a separate notification database or retry failed deliveries.
+The relay keeps the destination with the waiting connection for one alert within ten minutes of room creation. After an unexpected disconnect it can remain usable in memory for up to 60 seconds within that window. The relay clears it on use, successful cancellation, host reconnection or room cleanup. Expired entries are unusable and may be cleared on the next room event. For Room arrivals, we do not keep a separate notification database or retry failed deliveries.
 
 Turn off Room arrivals in Nyani under Settings → Notifications or disable Nyani notifications in iOS. Returning to the app or leaving the room requests cancellation. Delivery and cancellation can fail. Alerts already sent to Apple cannot be recalled.
 
@@ -208,9 +233,23 @@ En la versión 2.0.0 del App Store, los avisos de entrada son locales y no se re
 
 Si eliges Room arrivals, confirmas la recepción y das permiso en iOS, al dejar la app en segundo plano mientras esperas como anfitrión de una sala para dos, enviamos por HTTPS al servidor el código de sala, la credencial del anfitrión, un número de secuencia, el token de notificaciones de Apple y el idioma (inglés o japonés). Cuando la otra persona se conecta, el servidor envía al servicio de Apple el token, un mensaje fijo, la opción de sonido y un indicador de entrada. El aviso no incluye nombres, códigos ni cartas.
 
-El destino se conserva con la conexión para un solo aviso durante los primeros diez minutos desde que se crea la sala. Si se pierde la conexión, puede seguir disponible en memoria hasta 60 segundos dentro de ese plazo. Se borra al usarlo, confirmar la cancelación, reconectarse el anfitrión o limpiar la sala. Una vez vencido, ya no se usa y puede borrarse en el siguiente evento. No guardamos una base de datos de avisos ni reintentamos el envío.
+El destino se conserva con la conexión para un solo aviso durante los primeros diez minutos desde que se crea la sala. Si se pierde la conexión, puede seguir disponible en memoria hasta 60 segundos dentro de ese plazo. Se borra al usarlo, confirmar la cancelación, reconectarse el anfitrión o limpiar la sala. Una vez vencido, ya no se usa y puede borrarse en el siguiente evento. Para los avisos de entrada, no guardamos una base de datos ni reintentamos el envío.
 
 Puedes desactivar Room arrivals en Settings → Notifications o apagar las notificaciones de Nyani en iOS. Al volver a la app o salir de la sala se solicita la cancelación. El envío o la cancelación pueden fallar y no se pueden retirar avisos ya enviados a Apple.
+
+### Play again: llamar a una amistad
+
+Por ahora, Play again solo está en las pruebas internas de TestFlight. La versión 2.0.0 del App Store no lo incluye.
+
+Al terminar una partida en una sala, tú y las personas con quienes jugaste aparecen en la lista Play again de cada quien. Así pueden llamarse sin enviar un número de sala.
+
+En tu iPhone se guardan hasta 50 personas de esa lista, con su nombre, su gato, la fecha de la última partida y la clave para llamarlas. También se guarda una clave aleatoria creada por Nyani y, si eliges Notify me, los nombres y las imágenes de gatos que aparecen en los avisos.
+
+El servidor guarda un número de buzón para tu iPhone y el último día de uso. Guarda además una marca irreversible por cada persona que puede llamarte, hasta 50. Si eliges Notify me, conserva tu token de notificaciones de Apple hasta que desactives Calls from friends o Apple indique que ya no sirve. El número y la clave de la sala de cada llamada se borran después de 10 minutos, al cancelarla o al entrar en la sala. Si no usas Nyani durante 180 días, se borra todo. El servidor no guarda nombres, gatos ni jugadas para esta función.
+
+Si alguien te llama con Nyani cerrada, el servidor envía al servicio de Apple tu token, el nombre de un mensaje fijo y la marca de quien llama. No envía nombres ni números de sala. Tu iPhone añade el nombre y el gato al aviso.
+
+Puedes desactivar los avisos en Settings → Notifications → Calls from friends. Para que alguien deje de llamarte, toca el botón … junto a Play again y quítalo de la lista.
 
 ### Clasificaciones en línea
 
@@ -232,7 +271,7 @@ Después de aceptar las condiciones y la política de privacidad, Nyani puede co
 
 ## 日本語
 
-最終更新日: 2026-12-31
+最終更新日: 2027-01-02
 
 Nyani は、猫と遊ぶボードゲーム、カードゲーム、ミニゲームを集めたアプリです。アカウントもサインインもなく、広告もトラッキングもありません。何が iPhone の中に残り、何が外へ出て、どのくらいの期間残るのかを、項目ごとに書きます。
 
@@ -245,7 +284,7 @@ Nyani の提供者は Daiki Takatsuki です。連絡先: フォーム https://f
 - 部屋（2 台で遊ぶ）では、2 台がつながるために、私たちの小さな中継サーバーを通して対局の文を受け渡します。**部屋では、あなたの名前を相手に送ります。** 送る前に名前の決まりに通し、不適切な語は伏せ字にします。中継は名前を相手に届け、保存しません。
 - オンラインのランキングがある版で「オンライン」を選ぶと、名前、二つ名、最高点が、同じゲームで「オンライン」を選んだ世界中の人に見えます。これらは私たちのランキングのサーバーに残ります（「オンラインのランキング」を見てください）。
 - ホームに「人気」が出る版では、その並びを更新するため、ホームの表示中に私たちの中継に接続することがあります（「ホームの人気のゲーム」を見てください）。
-- 中継には、サービスの運用と悪用の防止に使う短い期間の部屋の記録と、招待の記録が残ります。対局数の集計への協力を選ぶと、中継でゲームごとに遊ばれた回数を数えます。
+- 中継には、サービスの運用と悪用の防止に使う短い期間の部屋の記録と、招待の記録が残ります。対局数の集計への協力を選ぶと、中継でゲームごとに遊ばれた回数を数えます。「また遊ぶ」があるバージョンでは、友だちが呼べるように、あなたの iPhone の受け取り口の番号も残ります。
 - Nyani Plus、ストアの品、応援のおやつを販売するのは Apple です。Nyani が知るのは、何を持っているかだけです。
 - 分析・クラッシュ報告・広告・トラッキングのための SDK は入っていません。
 - Nyani の年齢区分を上げたゲームでは、Apple に年齢の範囲を尋ねることがあります。答えは iPhone の中だけで使い、保存も送信もしません（「年齢区分を上げたゲームでの年齢の確認」を見てください）。
@@ -322,6 +361,31 @@ Nyani 1.4.1 からは、利用規約とプライバシーポリシーへの同�
 
 これらを、あなたの名前・Apple ID・メールアドレス・連絡先と結びつけたり、広告に使ったり、ここで説明するサービス以外に渡したりすることはありません。
 
+#### また遊ぶ（友だちを呼ぶ）
+
+「また遊ぶ」は、いまは TestFlight 内部テスト版にだけあります。App Store 版 2.0.0 にはありません。
+
+部屋で 1 局を終えると、いっしょに遊んだ人がおたがいの「また遊ぶ」に並び、部屋の番号を送らなくても呼べるようになります。3〜4 人の部屋では、1 局を終えた全員が並びます。
+
+iPhone の中に置くもの:
+
+- 「また遊ぶ」に並ぶ人（50 人まで）の名前、猫の姿、最後に遊んだ日時、その人を呼ぶための合言葉。
+- この機能のために Nyani が作る、乱数の鍵。
+- 「知らせて」を選んだ場合は、通知に出す友だちの名前と猫の絵。設定で通知を切るか、その人を一覧からはずすと消えます。
+
+中継に残るもの:
+
+- あなたの iPhone の受け取り口の番号と、最後に使った日。番号は上の鍵から計算したもので、名前や Apple ID とは結びつきません。
+- あなたを呼べる人の印（50 人まで）。元に戻せない形（ハッシュ）なので、中継にはだれのことか分かりません。一覧からはずすと消えます。
+- 「知らせて」を選んだ場合は、Apple の通知先を示す端末トークン。設定の「友だちからの呼び出し」を切ったときと、もう届かないと Apple から知らされたときに消えます。
+- 呼び出しごとの、部屋の番号と部屋の鍵。10 分たったとき、呼び出しを取り消したとき、部屋に入ったときに消えます。同じ人からの通知が続かないように、最後に通知した時刻も 1 分ほど残します。
+
+Nyani を 180 日間使わなければ、これらはすべて消えます。アプリを削除した場合も同じです。この機能のために、名前、猫、対局の手を中継に残すことはありません。IP アドレスは呼び出しの回数を制限するために 1 分間だけ使います。
+
+Nyani を閉じているときに呼ばれると、中継は Apple の通知サービスに、端末トークン、決まった文の名前、呼んだ人の印を送ります。名前と部屋の番号は送りません。通知に出る友だちの名前と猫の絵は、あなたの iPhone の中で入れます。
+
+通知は Nyani の「設定」→「通知」→「友だちからの呼び出し」でいつでも切れます。「また遊ぶ」の横の「…」から人をはずすと、その人からの呼び出しは届かなくなります。はずしたことは相手に知らせません。
+
 #### 旧テスト版の処理と入室通知
 
 App Store 版 1.8.0 には入室通知がありません。以前の一部のテスト版には、App Store 版 1.8.0 と 2.0.0 には含まれないカードゲームがありました。このゲームの 2 人部屋では、両者が同意すると、中継が札を配ります。試合を進め、再接続できるように、山札、双方の手札、操作、持ち点をメモリに一時的に置きます。各端末には本人の手札と、場の札、公開された手札、持ち点などの公開情報を送ります。相手の伏せ札と未配布の札は送りません。
@@ -332,7 +396,7 @@ App Store 版 2.0.0 では、入室通知は iPhone 内で行い、中継に通�
 
 「部屋への入室」を選んで受信を確定し、iPhone で通知を許可した場合、2 人部屋を作って相手を待っている間にアプリを離れると、部屋番号、部屋主の席を確認する札、送信順、Apple の通知先を示す端末トークン、通知の言語（日本語か英語）を、Cloudflare 上の中継に暗号化して送ります。相手が接続すると、中継から Apple の通知サービスに通知先と定型文、音の指定、入室を示す印を送ります。通知に名前、部屋番号、手札は入りません。
 
-通知先は待機中の接続に紐づけ、部屋を作ってから最長 10 分間、1 回だけ使います。突然切断された場合も、この期限内で最長 60 秒、メモリ上の通知先を使えることがあります。送信開始、解除の受付、部屋主の再接続、部屋の整理時に登録を消します。期限切れの登録は使わず、次の入室や整理時に消すことがあります。通知先を別の台帳に残したり、送信に失敗した通知を再送したりしません。
+通知先は待機中の接続に紐づけ、部屋を作ってから最長 10 分間、1 回だけ使います。突然切断された場合も、この期限内で最長 60 秒、メモリ上の通知先を使えることがあります。送信開始、解除の受付、部屋主の再接続、部屋の整理時に登録を消します。期限切れの登録は使わず、次の入室や整理時に消すことがあります。入室の通知では、通知先を別の台帳に残したり、送信に失敗した通知を再送したりしません。
 
 Nyani の「設定」→「通知」→「部屋への入室」、または iPhone の通知設定で停止できます。アプリに戻ったときや退室時にも解除を依頼します。通信状態によっては通知や解除が届かず、すでに Apple に渡った通知は取り消せません。
 
